@@ -1,7 +1,50 @@
 {
- "generated": "2026-11-25",
- "latest": "v2.1.332",
+ "generated": "2026-11-30",
+ "latest": "v2.1.333",
  "releases": [
+  {
+   "version": "v2.1.333",
+   "label": "CC v2.1.333",
+   "date": "2026-11-30",
+   "id": "rel-2-1-333",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1",
+     "html": "<code>CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1</code> env var — stop a slow PowerShell parser before its retry starts, so the two don't run together"
+    },
+    {
+     "tag": "CHG",
+     "item": "/code-review",
+     "html": "<code>/code-review</code> — a local review now also follows a <code>REVIEW.md</code> on your repository's default branch; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude plugin validate",
+     "html": "<code>claude plugin validate</code> — adds a <code>Runs</code> list naming the commands and servers a plugin's or marketplace's own files name; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS",
+     "html": "<code>CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS</code> — SDK sessions now end background commands, Monitors, and wakeups once the host is gone and no subagent is running; this variable at <code>0</code> opts out, and <code>stream-json</code> output adds <code>keep_alive</code> lines; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/team-onboarding",
+     "html": "<code>/team-onboarding</code> — on Team and Enterprise plans, now offers team sharing only in a session on your claude.ai login; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/plugin list",
+     "html": "<code>/plugin list</code> — <code>/plugin</code> now has a Built-in tab listing built-in plugins by group, with plain names and a mark on the ones your organization's settings lock on or off; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "crossSessionInbound",
+     "html": "<code>crossSessionInbound</code> — now also notices when a held message expires unanswered; noted on the existing row"
+    }
+   ]
+  },
   {
    "version": "v2.1.332",
    "label": "CC v2.1.332",
