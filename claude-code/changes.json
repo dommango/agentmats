@@ -1,7 +1,55 @@
 {
- "generated": "2026-11-30",
- "latest": "v2.1.333",
+ "generated": "2026-12-01",
+ "latest": "v2.1.334",
  "releases": [
+  {
+   "version": "v2.1.334",
+   "label": "CC v2.1.334",
+   "date": "2026-12-01",
+   "id": "rel-2-1-334",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "/model [model]",
+     "html": "<code>/model [model]</code> — a search box appears in the picker once the list has more than 25 models, matching names and model IDs; open it with <code>↓</code> then <code>s</code>, or a number key; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude self-hosted-runner orchestrator",
+     "html": "<code>claude self-hosted-runner orchestrator</code> — <code>--health-host 127.0.0.1</code> binds the health and metrics pages to a specific host instead of all interfaces; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "modelPricing",
+     "html": "<code>modelPricing</code> — adds <code>cacheWrite5m</code>, <code>cacheWrite1h</code>, and (Haiku 5.5 only) <code>longPrompt</code> rates, with matching <code>pricing.overrides</code> keys on the gateway; old keys still work; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/code-review [level] [pr#]",
+     "html": "<code>/code-review [level] [pr#]</code> — a local review now also follows a <code>REVIEW.md</code> in a folder above a committed change, not only the repository root; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "--system-prompt",
+     "html": "<code>--system-prompt</code> — a <code>__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__</code> line now gets its own cache breakpoint on Bedrock, Agent Platform, Foundry, gateways, or with experimental betas off; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/config",
+     "html": "<code>/config</code> — a new row shows and lets you change the auto-compact window size that <code>/autocompact</code> uses; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "PostToolUse",
+     "html": "<code>PostToolUse</code> — a managed hook now gets an explicit error when a tool can't use its rewrite, instead of a silent drop; return the tool's own output shape to keep it; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_AUTO_COMPACT_WINDOW",
+     "html": "<code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> — left unset, the auto window is moving to near 400K on most current 1M-context models, including <code>-p</code> and SDK runs (rolling out); noted on the existing row"
+    }
+   ]
+  },
   {
    "version": "v2.1.333",
    "label": "CC v2.1.333",
