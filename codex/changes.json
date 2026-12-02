@@ -1,7 +1,40 @@
 {
- "generated": "2026-11-24",
- "latest": "v0.172.0",
+ "generated": "2026-12-02",
+ "latest": "v0.173.0",
  "releases": [
+  {
+   "version": "v0.173.0",
+   "label": "Codex CLI v0.173.0",
+   "date": "2026-12-02",
+   "id": "rel-0-173-0",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "tui.status_line",
+     "html": "<code>tui.status_line</code> (<code>card-settings</code>) — an item can align left, center or right, or spread across the terminal width"
+    },
+    {
+     "tag": "CHG",
+     "item": "/statusline",
+     "html": "<code>/statusline</code> (<code>card-keys</code>) — adds choosing alignment for an item, or spreading items across the terminal width"
+    },
+    {
+     "tag": "ADD",
+     "item": "hooks.<Event>[].hooks[].onFailure",
+     "html": "<code>hooks.&lt;Event&gt;[].hooks[].onFailure</code> (<code>card-hooks</code>) — a synchronous command or MCP tool hook can set this to <code>block</code>, stopping a failed <code>PreToolUse</code> check from letting the tool run; <code>unverified</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "/daemon",
+     "html": "<code>/daemon</code> (<code>card-slash-tools</code>) — release notes: administrators can block scheduled and manual daemon updates by setting <code>features.daemon_updates</code> to <code>false</code>; <code>unverified</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "requirements.toml",
+     "html": "<code>requirements.toml</code> (<code>card-settings</code>) — adds a <code>[config_server]</code> table, with a nested <code>[config_server.oauth]</code> for self-host configuration servers that require sign-in"
+    }
+   ]
+  },
   {
    "version": "v0.172.0",
    "label": "Codex CLI v0.172.0",
