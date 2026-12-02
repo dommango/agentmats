@@ -1,7 +1,95 @@
 {
- "generated": "2026-11-27",
- "latest": "v0.23.5",
+ "generated": "2026-12-02",
+ "latest": "v0.23.6",
  "releases": [
+  {
+   "version": "v0.23.6",
+   "label": "Hermes Agent v0.23.6",
+   "date": "2026-12-02",
+   "id": "rel-0-23-6",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "/backup",
+     "html": "<code>/backup</code> — consolidates <code>/snapshot</code>, <code>/snap</code>, <code>/export</code> and <code>/import</code> into one command with <code>snapshot</code>, <code>export</code> and <code>import</code> subcommands"
+    },
+    {
+     "tag": "DEL",
+     "item": "/export",
+     "html": "<code>/export</code> no longer runs as a standalone command; typing it prints a pointer at <code>/backup export</code> instead"
+    },
+    {
+     "tag": "DEL",
+     "item": "/import",
+     "html": "<code>/import</code> no longer runs as a standalone command; typing it prints a pointer at <code>/backup import</code> instead"
+    },
+    {
+     "tag": "CHG",
+     "item": "/verbose",
+     "html": "<code>/verbose</code> — absorbs <code>/focus</code>, and gains TUI-only <code>details</code> and <code>density</code> subcommand forms"
+    },
+    {
+     "tag": "DEL",
+     "item": "/focus",
+     "html": "<code>/focus</code> no longer runs as a standalone command; typing it prints a pointer at <code>/verbose focus</code> instead"
+    },
+    {
+     "tag": "CHG",
+     "item": "/goal",
+     "html": "<code>/goal</code> — gains <code>add</code>, <code>subgoals</code> and <code>remove</code> subcommands for extra criteria, previously the separate <code>/subgoal</code> command"
+    },
+    {
+     "tag": "DEL",
+     "item": "/subgoal",
+     "html": "<code>/subgoal</code> no longer runs as a standalone command; typing it prints a pointer at <code>/goal add</code> instead"
+    },
+    {
+     "tag": "CHG",
+     "item": "/resume",
+     "html": "<code>/resume</code> — becomes the one way back into an earlier conversation, absorbing <code>/sessions</code>, <code>/session</code> and <code>/switch</code>"
+    },
+    {
+     "tag": "DEL",
+     "item": "/sessions",
+     "html": "<code>/sessions</code> no longer runs as a standalone command, along with <code>/session</code> and <code>/switch</code>; typing it prints a pointer at <code>/resume</code> instead"
+    },
+    {
+     "tag": "CHG",
+     "item": "/loop",
+     "html": "<code>/loop</code> — gains <code>--forever</code> (removes the run cap) and <code>--later</code> (holds the first run one interval instead of firing immediately)"
+    },
+    {
+     "tag": "DEL",
+     "item": "/heartbeat",
+     "html": "<code>/heartbeat</code> no longer runs as a standalone command, along with <code>/hb</code>; use <code>/loop &lt;prompt&gt; --later --forever</code> instead"
+    },
+    {
+     "tag": "ADD",
+     "item": "/model",
+     "html": "<code>/model</code> — flag <code>--runtime [auto|codex_app_server|on|off]</code> toggles an optional Codex app-server runtime for OpenAI/Codex models and compatible custom providers"
+    },
+    {
+     "tag": "CHG",
+     "item": "credential pool strategies",
+     "html": "<code>credential pool strategies</code> — agent-CLI provider plugins (Claude Code is the documented example) can pool several logins in one profile, rotated with the same strategies"
+    },
+    {
+     "tag": "DEL",
+     "item": "hermes memory",
+     "html": "<code>hermes memory</code> drops the ByteRover and RetainDB providers; Honcho, OpenViking, Mem0, Hindsight, Holographic, Supermemory and Memori remain"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "Plugin installs and package-manager passes run faster"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v0.23.6 is a rollup patch release covering 2,533 non-merge commits and 586 merged PRs since v0.23.5; curated notes for the rest of this window ship with v0.24.0"
+    }
+   ]
+  },
   {
    "version": "v0.23.5",
    "label": "Hermes Agent v0.23.5",

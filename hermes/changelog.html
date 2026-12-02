@@ -161,8 +161,38 @@
 
             <div class="change-section">
                 <h3>Content / Hermes Agent Releases</h3>
-                <!-- November 2026 -->
+                <!-- December 2026 -->
                 <details class="month-group" open>
+                    <summary>December 2026 <span class="version-date">v0.23.6</span> <span class="month-count">1 release</span></summary>
+                    <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-23-6">Hermes Agent v0.23.6 <span class="version-date">2026-12-02</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/backup</code> — consolidates <code>/snapshot</code>, <code>/snap</code>, <code>/export</code> and <code>/import</code> into one command with <code>snapshot</code>, <code>export</code> and <code>import</code> subcommands</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/export</code> no longer runs as a standalone command; typing it prints a pointer at <code>/backup export</code> instead</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/import</code> no longer runs as a standalone command; typing it prints a pointer at <code>/backup import</code> instead</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/verbose</code> — absorbs <code>/focus</code>, and gains TUI-only <code>details</code> and <code>density</code> subcommand forms</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/focus</code> no longer runs as a standalone command; typing it prints a pointer at <code>/verbose focus</code> instead</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/goal</code> — gains <code>add</code>, <code>subgoals</code> and <code>remove</code> subcommands for extra criteria, previously the separate <code>/subgoal</code> command</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/subgoal</code> no longer runs as a standalone command; typing it prints a pointer at <code>/goal add</code> instead</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/resume</code> — becomes the one way back into an earlier conversation, absorbing <code>/sessions</code>, <code>/session</code> and <code>/switch</code></span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/sessions</code> no longer runs as a standalone command, along with <code>/session</code> and <code>/switch</code>; typing it prints a pointer at <code>/resume</code> instead</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/loop</code> — gains <code>--forever</code> (removes the run cap) and <code>--later</code> (holds the first run one interval instead of firing immediately)</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/heartbeat</code> no longer runs as a standalone command, along with <code>/hb</code>; use <code>/loop &lt;prompt&gt; --later --forever</code> instead</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/model</code> — flag <code>--runtime [auto|codex_app_server|on|off]</code> toggles an optional Codex app-server runtime for OpenAI/Codex models and compatible custom providers</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>credential pool strategies</code> — agent-CLI provider plugins (Claude Code is the documented example) can pool several logins in one profile, rotated with the same strategies</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>hermes memory</code> drops the ByteRover and RetainDB providers; Honcho, OpenViking, Mem0, Hindsight, Holographic, Supermemory and Memori remain</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">Plugin installs and package-manager passes run faster</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v0.23.6 is a rollup patch release covering 2,533 non-merge commits and 586 merged PRs since v0.23.5; curated notes for the rest of this window ship with v0.24.0</span></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </details>
+
+                <!-- November 2026 -->
+                <details class="month-group">
                     <summary>November 2026 <span class="version-date">v0.22.6 – v0.23.5</span> <span class="month-count">8 releases</span></summary>
                     <div class="month-content">
 
@@ -415,7 +445,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-11-16<br>
+            Template v1.0 · Content synced 2026-12-02<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>
