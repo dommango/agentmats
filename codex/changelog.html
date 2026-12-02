@@ -161,8 +161,27 @@
 
             <div class="change-section">
                 <h3>Content / Codex CLI Releases</h3>
-                <!-- November 2026 -->
+                <!-- December 2026 -->
                 <details class="month-group" open>
+                    <summary>December 2026 <span class="version-date">v0.173.0</span> <span class="month-count">1 release</span></summary>
+                    <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-173-0">Codex CLI v0.173.0 <span class="version-date">2026-12-02</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>tui.status_line</code> (<code>card-settings</code>) — an item can align left, center or right, or spread across the terminal width</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/statusline</code> (<code>card-keys</code>) — adds choosing alignment for an item, or spreading items across the terminal width</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>hooks.&lt;Event&gt;[].hooks[].onFailure</code> (<code>card-hooks</code>) — a synchronous command or MCP tool hook can set this to <code>block</code>, stopping a failed <code>PreToolUse</code> check from letting the tool run; <code>unverified</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/daemon</code> (<code>card-slash-tools</code>) — release notes: administrators can block scheduled and manual daemon updates by setting <code>features.daemon_updates</code> to <code>false</code>; <code>unverified</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>requirements.toml</code> (<code>card-settings</code>) — adds a <code>[config_server]</code> table, with a nested <code>[config_server.oauth]</code> for self-host configuration servers that require sign-in</span></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </details>
+
+                <!-- November 2026 -->
+                <details class="month-group">
                     <summary>November 2026 <span class="version-date">v0.172.0</span> <span class="month-count">8 releases</span></summary>
                     <div class="month-content">
 
@@ -426,7 +445,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-11-24<br>
+            Template v1.0 · Content synced 2026-12-02<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by OpenAI.
             Condensed from the official docs; always confirm against
             <a href="https://developers.openai.com/codex" target="_blank" rel="noopener noreferrer">developers.openai.com/codex</a>.</span><br>
