@@ -1,7 +1,58 @@
 {
- "generated": "2026-12-01",
- "latest": "v2.1.334",
+ "generated": "2026-12-03",
+ "latest": "v2.1.335",
  "releases": [
+  {
+   "version": "v2.1.335",
+   "label": "CC v2.1.335",
+   "date": "2026-12-03",
+   "id": "rel-2-1-335",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "/access",
+     "html": "<code>/access</code> — read-only list of the verification programs your account is in, such as the Cyber Verification Program; requires a Claude subscription"
+    },
+    {
+     "tag": "ADD",
+     "item": "Interrupt",
+     "html": "<code>Interrupt</code> — new hook event; fires when a turn is interrupted and names whether a person, another session, or the system stopped it"
+    },
+    {
+     "tag": "ADD",
+     "item": "disableWindowsBashCommandSplit",
+     "html": "<code>disableWindowsBashCommandSplit</code> — new Windows managed setting; on Pro/Max, keeps long Bash commands in one argument instead of splitting them, so a long one may fail instead"
+    },
+    {
+     "tag": "ADD",
+     "item": "claude mcp add --web",
+     "html": "<code>claude mcp add --web</code> — adds a remote MCP server as a claude.ai connector from your terminal, on paid plans; noted on the existing <code>claude mcp list/add/remove</code> row",
+     "row": "i-claude-mcp-list-add-remove"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude --desktop",
+     "html": "<code>claude --desktop</code> — now available on Linux desktops too; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/desktop",
+     "html": "<code>/desktop</code> — now available on Linux desktops too; noted on the existing row"
+    },
+    {
+     "tag": "ADD",
+     "item": "/claude-api harness-audit",
+     "html": "<code>/claude-api harness-audit</code> — finds agent harness code written for older models and proposes fixes as a diff; noted on the existing <code>/claude-api</code> row",
+     "row": "i-claude-api"
+    },
+    {
+     "tag": "ADD",
+     "item": "/claude-api prompt-audit",
+     "html": "<code>/claude-api prompt-audit</code> — flags broad ask-first rules, always-delegate instructions, and lines that treat earlier answers as done; noted on the existing <code>/claude-api</code> row",
+     "row": "i-claude-api"
+    }
+   ]
+  },
   {
    "version": "v2.1.334",
    "label": "CC v2.1.334",
