@@ -163,8 +163,22 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334</span> <span class="month-count">1 release</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.335</span> <span class="month-count">2 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-335">CC v2.1.335 <span class="version-date">2026-12-03</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/access</code> — read-only list of the verification programs your account is in, such as the Cyber Verification Program; requires a Claude subscription</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Interrupt</code> — new hook event; fires when a turn is interrupted and names whether a person, another session, or the system stopped it</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>disableWindowsBashCommandSplit</code> — new Windows managed setting; on Pro/Max, keeps long Bash commands in one argument instead of splitting them, so a long one may fail instead</span></li>
+                                <li data-row="i-claude-mcp-list-add-remove"><span class="tag tag-add">ADD</span><span class="entry"><code>claude mcp add --web</code> — adds a remote MCP server as a claude.ai connector from your terminal, on paid plans; noted on the existing <code>claude mcp list/add/remove</code> row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>claude --desktop</code> — now available on Linux desktops too; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/desktop</code> — now available on Linux desktops too; noted on the existing row</span></li>
+                                <li data-row="i-claude-api"><span class="tag tag-add">ADD</span><span class="entry"><code>/claude-api harness-audit</code> — finds agent harness code written for older models and proposes fixes as a diff; noted on the existing <code>/claude-api</code> row</span></li>
+                                <li data-row="i-claude-api"><span class="tag tag-add">ADD</span><span class="entry"><code>/claude-api prompt-audit</code> — flags broad ask-first rules, always-delegate instructions, and lines that treat earlier answers as done; noted on the existing <code>/claude-api</code> row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-334">CC v2.1.334 <span class="version-date">2026-12-01</span></h3>
@@ -2012,7 +2026,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.2 · Content synced 2026-12-01<br>
+            Template v1.2 · Content synced 2026-12-03<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Anthropic.
             Condensed from the official docs; always confirm against
             <a href="https://code.claude.com/docs" target="_blank" rel="noopener noreferrer">code.claude.com/docs</a>.</span><br>
