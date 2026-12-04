@@ -1,7 +1,76 @@
 {
- "generated": "2026-12-02",
- "latest": "v0.173.0",
+ "generated": "2026-12-04",
+ "latest": "v0.174.0",
  "releases": [
+  {
+   "version": "v0.174.0",
+   "label": "Codex CLI v0.174.0",
+   "date": "2026-12-04",
+   "id": "rel-0-174-0",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "--cloud",
+     "html": "<code>--cloud</code> (<code>card-cli</code>) — opens the session on Codex Cloud directly from <code>codex</code> or <code>codex resume</code>"
+    },
+    {
+     "tag": "ADD",
+     "item": "--env <ENV_ID>",
+     "html": "<code>--env &lt;ENV_ID&gt;</code> (<code>card-cli</code>) — picks a saved Cloud environment to use when starting a thread with <code>--cloud</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "codex cloud",
+     "html": "<code>codex cloud</code> (<code>card-cli</code>) — after a disconnect, the terminal recovers missed replies, preserves your draft and queued messages until history catches up, and reconnects with <code>Ctrl+R</code> if needed"
+    },
+    {
+     "tag": "FIX",
+     "item": "codex resume",
+     "html": "<code>codex resume</code> (<code>card-cli</code>) — read-only chats now keep their restrictions across repeated resumes"
+    },
+    {
+     "tag": "FIX",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — new chats honor configured approval policies, and resuming or forking now inherits the saved approval policy and reviewer"
+    },
+    {
+     "tag": "CHG",
+     "item": "codex login",
+     "html": "<code>codex login</code> (<code>card-cli</code>) — terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default"
+    },
+    {
+     "tag": "CHG",
+     "item": "/status",
+     "html": "<code>/status</code> (<code>card-slash-core</code>) — opens a tabbed report covering live usage, rate limits and the chat's confirmed permissions"
+    },
+    {
+     "tag": "CHG",
+     "item": "/config",
+     "html": "<code>/config</code> (<code>card-slash-core</code>) — adds choosing Auto, Concise, Detailed or None reasoning-summary style for new chats, under Sessions"
+    },
+    {
+     "tag": "CHG",
+     "item": "/diff",
+     "html": "<code>/diff</code> (<code>card-slash-core</code>) — can open beside the chat, and highlights the entire cited line range when opening a file citation"
+    },
+    {
+     "tag": "CHG",
+     "item": "/tui",
+     "html": "<code>/tui</code> (<code>card-keys</code>) — previews local Markdown images directly in replies on supported terminals"
+    },
+    {
+     "tag": "CHG",
+     "item": "codex agents",
+     "html": "<code>codex agents</code> (<code>card-cli</code>) — browses local and connected Cloud tasks together, and can dock and resize this task list beside a full-screen chat via <code>features.tui_workspace</code>",
+     "row": "i-codex-agents"
+    },
+    {
+     "tag": "CHG",
+     "item": "features.tui_workspace",
+     "html": "<code>features.tui_workspace</code> (<code>card-settings</code>) — also lets the Agent Command Center task list dock and resize beside a full-screen chat"
+    }
+   ]
+  },
   {
    "version": "v0.173.0",
    "label": "Codex CLI v0.173.0",
