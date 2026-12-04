@@ -163,8 +163,24 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.335</span> <span class="month-count">2 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.336</span> <span class="month-count">3 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-336">CC v2.1.336 <span class="version-date">2026-12-03</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_WEBFETCH_SILENCE_MS</code> — caps how long WebFetch waits with no data arriving before failing, instead of a minute or more; <code>0</code> turns the cap off</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS</code> — caps how long the retry watchdog lets a subagent wait out a per-model usage limit instead of sleeping until it resets</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</code> — lengthens the default time limit of background shell commands in Agent SDK and cloud sessions; foreground timeouts are unaffected</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>allowedAdminConsoleOrgUUIDs</code> — managed setting that applies an Enterprise Admin Console organization's settings after sign-in; unlike <code>forceLoginOrgUUID</code>, still allows API keys and tokens</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>claude plugin validate</code> — warns on files in a plugin's <code>bin/</code> folder, which claude.ai refuses; <code>--strict</code> now fails on it; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/model [model]</code> — the picker now leaves out retired models, except the one currently in use; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>disableWindowsBashCommandSplit</code> — the Windows Bash fixes it governs, Pro/Max only in v2.1.335, now also apply on Team, Enterprise and API keys; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/install-github-app</code> — commit messages it generates no longer have quotation marks around them; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin list</code> — stops offering Configure for a plugin option whose one choice is already the default, unless the plugin has command hooks; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/dataviz</code> — marks a chart drawn from made-up values as simulated on the chart itself, and keeps a bar's end label to one number</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-335">CC v2.1.335 <span class="version-date">2026-12-03</span></h3>

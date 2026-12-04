@@ -1,7 +1,65 @@
 {
  "generated": "2026-12-03",
- "latest": "v2.1.335",
+ "latest": "v2.1.336",
  "releases": [
+  {
+   "version": "v2.1.336",
+   "label": "CC v2.1.336",
+   "date": "2026-12-03",
+   "id": "rel-2-1-336",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_WEBFETCH_SILENCE_MS",
+     "html": "<code>CLAUDE_CODE_WEBFETCH_SILENCE_MS</code> — caps how long WebFetch waits with no data arriving before failing, instead of a minute or more; <code>0</code> turns the cap off"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS",
+     "html": "<code>CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS</code> — caps how long the retry watchdog lets a subagent wait out a per-model usage limit instead of sleeping until it resets"
+    },
+    {
+     "tag": "ADD",
+     "item": "BASH_DEFAULT_BACKGROUND_TIMEOUT_MS",
+     "html": "<code>BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</code> — lengthens the default time limit of background shell commands in Agent SDK and cloud sessions; foreground timeouts are unaffected"
+    },
+    {
+     "tag": "ADD",
+     "item": "allowedAdminConsoleOrgUUIDs",
+     "html": "<code>allowedAdminConsoleOrgUUIDs</code> — managed setting that applies an Enterprise Admin Console organization's settings after sign-in; unlike <code>forceLoginOrgUUID</code>, still allows API keys and tokens"
+    },
+    {
+     "tag": "ADD",
+     "item": "claude plugin validate",
+     "html": "<code>claude plugin validate</code> — warns on files in a plugin's <code>bin/</code> folder, which claude.ai refuses; <code>--strict</code> now fails on it; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/model [model]",
+     "html": "<code>/model [model]</code> — the picker now leaves out retired models, except the one currently in use; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "disableWindowsBashCommandSplit",
+     "html": "<code>disableWindowsBashCommandSplit</code> — the Windows Bash fixes it governs, Pro/Max only in v2.1.335, now also apply on Team, Enterprise and API keys; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/install-github-app",
+     "html": "<code>/install-github-app</code> — commit messages it generates no longer have quotation marks around them; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/plugin list",
+     "html": "<code>/plugin list</code> — stops offering Configure for a plugin option whose one choice is already the default, unless the plugin has command hooks; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "/dataviz",
+     "html": "<code>/dataviz</code> — marks a chart drawn from made-up values as simulated on the chart itself, and keeps a bar's end label to one number"
+    }
+   ]
+  },
   {
    "version": "v2.1.335",
    "label": "CC v2.1.335",
