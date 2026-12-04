@@ -1,7 +1,61 @@
 {
- "generated": "2026-11-26",
- "latest": "v2.8.1",
+ "generated": "2026-12-03",
+ "latest": "v2.9.0",
  "releases": [
+  {
+   "version": "v2.9.0",
+   "label": "Kimi Code v2.9.0",
+   "date": "2026-12-03",
+   "id": "rel-2-9-0",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "/worktree",
+     "html": "<code>/worktree</code> / <code>kimi -w</code> &mdash; manage Git worktrees from the TUI, or start a session in a fresh managed worktree from the CLI"
+    },
+    {
+     "tag": "ADD",
+     "item": "/workspace",
+     "html": "<code>/workspace</code> &mdash; switch between your personal and business Kimi Code workspaces"
+    },
+    {
+     "tag": "CHG",
+     "item": "tui_mode",
+     "html": "<code>tui_mode</code> &mdash; <code>fullscreen</code> is now the default UI layout; switch back to Regular from the TUI mode setting in <code>/settings</code>"
+    },
+    {
+     "tag": "ADD",
+     "item": "wheel_scroll_lines",
+     "html": "<code>wheel_scroll_lines</code> &mdash; new <code>tui.toml</code> setting for mouse-wheel scroll speed in fullscreen mode; <code>\"auto\"</code> speeds up automatically when scrolling fast"
+    },
+    {
+     "tag": "ADD",
+     "item": "Ctrl-F",
+     "html": "<code>Ctrl-F</code> / <code>/find</code> &mdash; search the current conversation in fullscreen mode"
+    },
+    {
+     "tag": "CHG",
+     "item": "[mcp] default_deferred",
+     "html": "<code>[mcp] default_deferred</code> &mdash; now defaults to <code>true</code>; every MCP server&rsquo;s tools load on demand unless disabled per server or here"
+    },
+    {
+     "tag": "CHG",
+     "item": "/lab",
+     "html": "<code>/lab</code> &mdash; renamed from <code>/experiments</code> / <code>/experimental</code>, which remain aliases, with refined options and interactions"
+    },
+    {
+     "tag": "FIX",
+     "item": "loop_control.compaction_trigger_ratio",
+     "html": "<code>loop_control.compaction_trigger_ratio</code> &mdash; fixed automatic compaction being discarded and the turn ending as cancelled when set below <code>0.85</code>",
+     "row": "i-loop-control"
+    },
+    {
+     "tag": "FIX",
+     "item": "/undo",
+     "html": "<code>/undo</code> &mdash; fixed it failing right after a turn, and follow-up prompts duplicated, misassigned, or reappearing, when reopening or forking an older session"
+    }
+   ]
+  },
   {
    "version": "v2.8.1",
    "label": "Kimi Code v2.8.1",

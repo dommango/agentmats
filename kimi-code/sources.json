@@ -39,15 +39,15 @@
     "config-files.md documents nested TOML tables ([models.\"<alias>\"], [[hooks]], [[permission.rules]], etc.) whose leaf keys only ever appear dotted under their table in this inventory; a bare leaf name (e.g. \"command\") is only valid in that dotted form"
   ],
   "inventory": {
-    "source": "https://moonshotai.github.io/kimi-code/en/reference/slash-commands.md, https://moonshotai.github.io/kimi-code/en/reference/kimi-command.md, https://moonshotai.github.io/kimi-code/en/configuration/config-files.md, https://moonshotai.github.io/kimi-code/en/configuration/env-vars.md, https://moonshotai.github.io/kimi-code/en/customization/hooks.md, https://moonshotai.github.io/kimi-code/en/customization/skills.md, https://moonshotai.github.io/kimi-code/en/guides/remote-environment.md, https://moonshotai.github.io/kimi-code/en/guides/interaction.md",
-    "fetched": "2026-11-20",
+    "source": "https://moonshotai.github.io/kimi-code/en/reference/slash-commands.md, https://moonshotai.github.io/kimi-code/en/reference/kimi-command.md, https://moonshotai.github.io/kimi-code/en/reference/keyboard.md, https://moonshotai.github.io/kimi-code/en/configuration/config-files.md, https://moonshotai.github.io/kimi-code/en/configuration/env-vars.md, https://moonshotai.github.io/kimi-code/en/customization/hooks.md, https://moonshotai.github.io/kimi-code/en/customization/skills.md, https://moonshotai.github.io/kimi-code/en/guides/remote-environment.md, https://moonshotai.github.io/kimi-code/en/guides/interaction.md, https://moonshotai.github.io/kimi-code/en/guides/worktrees.md",
+    "fetched": "2026-12-04",
     "note": "Extracted from the vendor's own reference/configuration/customization docs (raw .md). release-notes/changelog.md was used only to confirm the current release, never as a source of surface facts.",
     "slash": [
-      "/login", "/logout", "/provider", "/model", "/secondary-model", "/subagent-model",
-      "/settings", "/config", "/experiments", "/experimental", "/permission", "/editor", "/theme",
-      "/new", "/clear", "/sessions", "/resume", "/tasks", "/task", "/fork", "/title", "/rename",
+      "/login", "/logout", "/workspace", "/provider", "/model", "/secondary-model", "/subagent-model",
+      "/settings", "/config", "/lab", "/experiments", "/experimental", "/permission", "/editor", "/theme",
+      "/new", "/clear", "/sessions", "/resume", "/worktree", "/tasks", "/task", "/fork", "/title", "/rename",
       "/compact", "/undo", "/reload", "/reload-tui", "/init",
-      "/export-md", "/export", "/export-debug-zip", "/copy", "/add-dir", "/web",
+      "/export-md", "/export", "/export-debug-zip", "/copy", "/find", "/add-dir", "/web",
       "/yolo", "/yes", "/auto", "/plan", "/plan clear",
       "/swarm", "/goal", "/goal status", "/goal pause", "/goal resume", "/goal cancel",
       "/goal replace", "/goal next", "/goal next manage",
@@ -108,7 +108,7 @@
       "disable_feedback_survey",
       "editor.command", "notifications.enabled", "notifications.notification_condition",
       "upgrade.auto_install", "status_line.items", "status_line.command",
-      "workspace.additional_dir", "tui_mode"
+      "workspace.additional_dir", "tui_mode", "wheel_scroll_lines"
     ],
     "hooks": [
       "UserPromptSubmit", "UserPromptQueued", "PreToolUse", "PostToolUse",
