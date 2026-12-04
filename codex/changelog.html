@@ -163,8 +163,26 @@
                 <h3>Content / Codex CLI Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.173.0</span> <span class="month-count">1 release</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.174.0</span> <span class="month-count">2 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-174-0">Codex CLI v0.174.0 <span class="version-date">2026-12-04</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>--cloud</code> (<code>card-cli</code>) — opens the session on Codex Cloud directly from <code>codex</code> or <code>codex resume</code></span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>--env &lt;ENV_ID&gt;</code> (<code>card-cli</code>) — picks a saved Cloud environment to use when starting a thread with <code>--cloud</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>codex cloud</code> (<code>card-cli</code>) — after a disconnect, the terminal recovers missed replies, preserves your draft and queued messages until history catches up, and reconnects with <code>Ctrl+R</code> if needed</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>codex resume</code> (<code>card-cli</code>) — read-only chats now keep their restrictions across repeated resumes</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>codex exec</code> (<code>card-cli</code>) — new chats honor configured approval policies, and resuming or forking now inherits the saved approval policy and reviewer</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>codex login</code> (<code>card-cli</code>) — terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/status</code> (<code>card-slash-core</code>) — opens a tabbed report covering live usage, rate limits and the chat's confirmed permissions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/config</code> (<code>card-slash-core</code>) — adds choosing Auto, Concise, Detailed or None reasoning-summary style for new chats, under Sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/diff</code> (<code>card-slash-core</code>) — can open beside the chat, and highlights the entire cited line range when opening a file citation</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/tui</code> (<code>card-keys</code>) — previews local Markdown images directly in replies on supported terminals</span></li>
+                                <li data-row="i-codex-agents"><span class="tag tag-change">CHG</span><span class="entry"><code>codex agents</code> (<code>card-cli</code>) — browses local and connected Cloud tasks together, and can dock and resize this task list beside a full-screen chat via <code>features.tui_workspace</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>features.tui_workspace</code> (<code>card-settings</code>) — also lets the Agent Command Center task list dock and resize beside a full-screen chat</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-0-173-0">Codex CLI v0.173.0 <span class="version-date">2026-12-02</span></h3>
@@ -445,7 +463,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-02<br>
+            Template v1.0 · Content synced 2026-12-04<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by OpenAI.
             Condensed from the official docs; always confirm against
             <a href="https://developers.openai.com/codex" target="_blank" rel="noopener noreferrer">developers.openai.com/codex</a>.</span><br>
