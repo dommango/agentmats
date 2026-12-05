@@ -1,7 +1,69 @@
 {
- "generated": "2026-12-03",
- "latest": "v2.1.336",
+ "generated": "2026-12-04",
+ "latest": "v2.1.337",
  "releases": [
+  {
+   "version": "v2.1.337",
+   "label": "CC v2.1.337",
+   "date": "2026-12-04",
+   "id": "rel-2-1-337",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "built_in",
+     "html": "<code>built_in</code> (MCP server detail) — new field on the MCP server details hooks receive; Claude Desktop sets it on its own servers, some of which run commands or control the computer"
+    },
+    {
+     "tag": "ADD",
+     "item": "leftArrowOpensAgents",
+     "html": "<code>leftArrowOpensAgents</code> — given its first placemat row: turn off the <code>←</code> shortcut, which now opens agent view on the first press right after you empty the prompt or move through prompt history, instead of needing a second press"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1",
+     "html": "<code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code> — opt out of <code>claude -p</code> and SDK runs ending with <code>is_error: true</code> and exit 1 when auto mode couldn't check an action"
+    },
+    {
+     "tag": "ADD",
+     "item": "git@",
+     "html": "Type or paste a <code>git@</code>, <code>https://</code>, or <code>owner/repo</code> address into <code>/plugin install</code> to install straight from it and use it right away; noted on the existing <code>/plugin install &lt;name&gt;</code> row",
+     "row": "i-plugin-install-name"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude plugin configure <plugin>",
+     "html": "<code>claude plugin configure &lt;plugin&gt;</code> — now refuses an option for a plugin your organization blocks; noted on the existing row",
+     "row": "i-claude-plugin-configure-plugin"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude plugin install --config",
+     "html": "<code>claude plugin install --config</code> — now refuses an option for a plugin your organization blocks; noted on the existing <code>claude plugin install &lt;plugin&gt;</code> row",
+     "row": "i-claude-plugin-install-plugin"
+    },
+    {
+     "tag": "CHG",
+     "item": "/plugin install",
+     "html": "<code>/plugin install</code> — now refuses an option for a plugin your organization blocks; noted on the existing <code>/plugin install &lt;name&gt;</code> row",
+     "row": "i-plugin-install-name"
+    },
+    {
+     "tag": "CHG",
+     "item": "context: fork",
+     "html": "<code>context: fork</code> — Desktop, cloud and Remote Control sessions can now also put a running skill into the background with a \"Run in background\" control, except on third-party providers; <code>background: false</code> keeps it in the conversation even then; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "deniedMcpServers",
+     "html": "<code>deniedMcpServers</code> — <code>allowedMcpServers</code> no longer blocks Claude Code's own Artifacts server; this setting and your organization's Artifacts setting still can; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude self-hosted-runner orchestrator",
+     "html": "<code>claude self-hosted-runner orchestrator</code> — a session re-opened with nothing to run is now released at <code>--release-idle-session-min</code> if that is sooner; a <code>ready_idle_sessions</code> metric counts such sessions; noted on the existing row"
+    }
+   ]
+  },
   {
    "version": "v2.1.336",
    "label": "CC v2.1.336",

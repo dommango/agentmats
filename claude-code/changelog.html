@@ -163,8 +163,24 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.336</span> <span class="month-count">3 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.337</span> <span class="month-count">4 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-337">CC v2.1.337 <span class="version-date">2026-12-04</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>built_in</code> (MCP server detail) — new field on the MCP server details hooks receive; Claude Desktop sets it on its own servers, some of which run commands or control the computer</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>leftArrowOpensAgents</code> — given its first placemat row: turn off the <code>←</code> shortcut, which now opens agent view on the first press right after you empty the prompt or move through prompt history, instead of needing a second press</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code> — opt out of <code>claude -p</code> and SDK runs ending with <code>is_error: true</code> and exit 1 when auto mode couldn't check an action</span></li>
+                                <li data-row="i-plugin-install-name"><span class="tag tag-add">ADD</span><span class="entry">Type or paste a <code>git@</code>, <code>https://</code>, or <code>owner/repo</code> address into <code>/plugin install</code> to install straight from it and use it right away; noted on the existing <code>/plugin install &lt;name&gt;</code> row</span></li>
+                                <li data-row="i-claude-plugin-configure-plugin"><span class="tag tag-change">CHG</span><span class="entry"><code>claude plugin configure &lt;plugin&gt;</code> — now refuses an option for a plugin your organization blocks; noted on the existing row</span></li>
+                                <li data-row="i-claude-plugin-install-plugin"><span class="tag tag-change">CHG</span><span class="entry"><code>claude plugin install --config</code> — now refuses an option for a plugin your organization blocks; noted on the existing <code>claude plugin install &lt;plugin&gt;</code> row</span></li>
+                                <li data-row="i-plugin-install-name"><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin install</code> — now refuses an option for a plugin your organization blocks; noted on the existing <code>/plugin install &lt;name&gt;</code> row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>context: fork</code> — Desktop, cloud and Remote Control sessions can now also put a running skill into the background with a "Run in background" control, except on third-party providers; <code>background: false</code> keeps it in the conversation even then; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>deniedMcpServers</code> — <code>allowedMcpServers</code> no longer blocks Claude Code's own Artifacts server; this setting and your organization's Artifacts setting still can; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>claude self-hosted-runner orchestrator</code> — a session re-opened with nothing to run is now released at <code>--release-idle-session-min</code> if that is sooner; a <code>ready_idle_sessions</code> metric counts such sessions; noted on the existing row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-336">CC v2.1.336 <span class="version-date">2026-12-03</span></h3>
@@ -2042,7 +2058,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.2 · Content synced 2026-12-03<br>
+            Template v1.2 · Content synced 2026-12-04<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Anthropic.
             Condensed from the official docs; always confirm against
             <a href="https://code.claude.com/docs" target="_blank" rel="noopener noreferrer">code.claude.com/docs</a>.</span><br>
