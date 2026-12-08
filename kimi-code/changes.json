@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-03",
- "latest": "v2.9.0",
+ "generated": "2026-12-07",
+ "latest": "v2.9.1",
  "releases": [
+  {
+   "version": "v2.9.1",
+   "label": "Kimi Code v2.9.1",
+   "date": "2026-12-07",
+   "id": "rel-2-9-1",
+   "entries": [
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "Invalid tool call arguments now surface as a failed tool result instead of retrying transparently or ending the turn with a provider error, keeping the failed call and its token usage visible in the conversation"
+    },
+    {
+     "tag": "FIX",
+     "item": "[providers.\"<id>\"]",
+     "html": "<code>[providers.\"&lt;id&gt;\"]</code> &mdash; preserve custom extension fields returned by OpenAI-compatible third-party providers, fixing HTTP 400 errors on follow-up requests after tool calls"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "Fix model requests failing with HTTP 400 when an MCP server or registered tool provides an empty or untyped parameter schema"
+    }
+   ]
+  },
   {
    "version": "v2.9.0",
    "label": "Kimi Code v2.9.0",
