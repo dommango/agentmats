@@ -40,8 +40,8 @@
   ],
   "inventory": {
     "source": "https://moonshotai.github.io/kimi-code/en/reference/slash-commands.md, https://moonshotai.github.io/kimi-code/en/reference/kimi-command.md, https://moonshotai.github.io/kimi-code/en/reference/keyboard.md, https://moonshotai.github.io/kimi-code/en/configuration/config-files.md, https://moonshotai.github.io/kimi-code/en/configuration/env-vars.md, https://moonshotai.github.io/kimi-code/en/customization/hooks.md, https://moonshotai.github.io/kimi-code/en/customization/skills.md, https://moonshotai.github.io/kimi-code/en/guides/remote-environment.md, https://moonshotai.github.io/kimi-code/en/guides/interaction.md, https://moonshotai.github.io/kimi-code/en/guides/worktrees.md",
-    "fetched": "2026-12-04",
-    "note": "Extracted from the vendor's own reference/configuration/customization docs (raw .md). release-notes/changelog.md was used only to confirm the current release, never as a source of surface facts.",
+    "fetched": "2026-12-07",
+    "note": "Extracted from the vendor's own reference/configuration/customization docs (raw .md). release-notes/changelog.md was used only to confirm the current release, never as a source of surface facts. 2026-12-07 re-check of config-files.md/env-vars.md found database.search and database.global_search (and their KIMI_CODE_SEARCH_WORKER / KIMI_CODE_GLOBAL_SEARCH env equivalents) now removed and ignored with a warning — dropped from the settings list below; only database.base remains live.",
     "slash": [
       "/login", "/logout", "/workspace", "/provider", "/model", "/secondary-model", "/subagent-model",
       "/settings", "/config", "/lab", "/experiments", "/experimental", "/permission", "/editor", "/theme",
@@ -89,7 +89,7 @@
       "tools.enabled", "tools.disabled",
       "read.default_max_chars", "read.max_chars",
       "image.max_edge_px", "image.read_byte_budget",
-      "database.base", "database.search", "database.global_search",
+      "database.base",
       "watch.enabled",
       "environments.default", "environments.<id>.type", "environments.<id>.host",
       "environments.<id>.container", "environments.<id>.context",
