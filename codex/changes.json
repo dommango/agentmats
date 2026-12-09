@@ -1,7 +1,70 @@
 {
- "generated": "2026-12-04",
- "latest": "v0.174.0",
+ "generated": "2026-12-09",
+ "latest": "v0.175.0",
  "releases": [
+  {
+   "version": "v0.175.0",
+   "label": "Codex CLI v0.175.0",
+   "date": "2026-12-09",
+   "id": "rel-0-175-0",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — accepts <code>--cloud</code> (with <code>--env &lt;ENV_ID&gt;</code>) to run Cloud tasks from scripts, resume Cloud threads, and output results as JSON"
+    },
+    {
+     "tag": "CHG",
+     "item": "--cloud",
+     "html": "<code>--cloud</code> (<code>card-cli</code>) — also accepted by <code>codex exec</code> for the same scripted Cloud runs"
+    },
+    {
+     "tag": "DEL",
+     "item": "codex cloud",
+     "html": "<code>codex cloud</code> (<code>card-cli</code>) — removed; its interactive Cloud browsing moves to <code>codex agents</code> and the <code>--cloud</code>/<code>--env</code> flow on <code>codex</code>, <code>codex resume</code> and <code>codex exec</code>"
+    },
+    {
+     "tag": "DEL",
+     "item": "codex apply",
+     "html": "<code>codex apply</code> (<code>card-cli</code>) — removed; <code>codex exec --cloud</code> replaces it for non-interactive Cloud runs"
+    },
+    {
+     "tag": "CHG",
+     "item": "-c, --config <key=value>",
+     "html": "<code>-c, --config &lt;key=value&gt;</code> (<code>card-cli</code>) — deprecated for new settings and limited to legacy keys; use a dedicated flag or <code>config.toml</code> instead"
+    },
+    {
+     "tag": "FIX",
+     "item": "--approve-for-me",
+     "html": "<code>--approve-for-me</code> (<code>card-cli</code>) — no longer carries over to conversations opened with <code>/new</code> or <code>/resume</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "/diff",
+     "html": "<code>/diff</code> (<code>card-slash-core</code>) — shows staged, unstaged and untracked changes across the whole worktree, including from subdirectories"
+    },
+    {
+     "tag": "CHG",
+     "item": "/status",
+     "html": "<code>/status</code> (<code>card-slash-core</code>) — adds rate limits reported by custom model providers"
+    },
+    {
+     "tag": "CHG",
+     "item": "/keymap",
+     "html": "<code>/keymap</code> (<code>card-keys</code>) — supports Unicode characters in configured shortcuts, with a shortcut guide covering modifier combinations and action labels"
+    },
+    {
+     "tag": "ADD",
+     "item": ".codex-plugin/plugin.json",
+     "html": "<code>.codex-plugin/plugin.json</code> (<code>card-hooks</code>) — Agent Plugins can override their default hook declarations here, through the same trust review as other non-managed hooks"
+    },
+    {
+     "tag": "ADD",
+     "item": "tui.max_conversation_width",
+     "html": "<code>tui.max_conversation_width</code> (<code>card-settings</code>) — caps conversation and prompt width on wide terminals; <code>unverified</code>"
+    }
+   ]
+  },
   {
    "version": "v0.174.0",
    "label": "Codex CLI v0.174.0",
