@@ -4,7 +4,14 @@
   <link href="https://dommango.github.io/agentmats/codex/"/>
   <link rel="self" href="https://dommango.github.io/agentmats/codex/feed.xml"/>
   <id>https://dommango.github.io/agentmats/codex/</id>
-  <updated>2026-12-04T09:00:00Z</updated>
+  <updated>2026-12-09T09:00:00Z</updated>
+  <entry>
+    <title>Codex CLI v0.175.0 — 11 placemat changes</title>
+    <id>https://dommango.github.io/agentmats/codex/changelog.html#rel-0-175-0</id>
+    <link href="https://dommango.github.io/agentmats/codex/changelog.html#rel-0-175-0"/>
+    <updated>2026-12-09T09:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;codex exec&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — accepts &lt;code&gt;--cloud&lt;/code&gt; (with &lt;code&gt;--env &amp;lt;ENV_ID&amp;gt;&lt;/code&gt;) to run Cloud tasks from scripts, resume Cloud threads, and output results as JSON&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;--cloud&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — also accepted by &lt;code&gt;codex exec&lt;/code&gt; for the same scripted Cloud runs&lt;/li&gt;&lt;li&gt;&lt;b&gt;DEL&lt;/b&gt; &lt;code&gt;codex cloud&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — removed; its interactive Cloud browsing moves to &lt;code&gt;codex agents&lt;/code&gt; and the &lt;code&gt;--cloud&lt;/code&gt;/&lt;code&gt;--env&lt;/code&gt; flow on &lt;code&gt;codex&lt;/code&gt;, &lt;code&gt;codex resume&lt;/code&gt; and &lt;code&gt;codex exec&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;DEL&lt;/b&gt; &lt;code&gt;codex apply&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — removed; &lt;code&gt;codex exec --cloud&lt;/code&gt; replaces it for non-interactive Cloud runs&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;-c, --config &amp;lt;key=value&amp;gt;&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — deprecated for new settings and limited to legacy keys; use a dedicated flag or &lt;code&gt;config.toml&lt;/code&gt; instead&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; &lt;code&gt;--approve-for-me&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — no longer carries over to conversations opened with &lt;code&gt;/new&lt;/code&gt; or &lt;code&gt;/resume&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/diff&lt;/code&gt; (&lt;code&gt;card-slash-core&lt;/code&gt;) — shows staged, unstaged and untracked changes across the whole worktree, including from subdirectories&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/status&lt;/code&gt; (&lt;code&gt;card-slash-core&lt;/code&gt;) — adds rate limits reported by custom model providers&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/keymap&lt;/code&gt; (&lt;code&gt;card-keys&lt;/code&gt;) — supports Unicode characters in configured shortcuts, with a shortcut guide covering modifier combinations and action labels&lt;/li&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;.codex-plugin/plugin.json&lt;/code&gt; (&lt;code&gt;card-hooks&lt;/code&gt;) — Agent Plugins can override their default hook declarations here, through the same trust review as other non-managed hooks&lt;/li&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;tui.max_conversation_width&lt;/code&gt; (&lt;code&gt;card-settings&lt;/code&gt;) — caps conversation and prompt width on wide terminals; &lt;code&gt;unverified&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Codex CLI v0.174.0 — 12 placemat changes</title>
     <id>https://dommango.github.io/agentmats/codex/changelog.html#rel-0-174-0</id>
@@ -137,12 +144,5 @@
     <link href="https://dommango.github.io/agentmats/codex/changelog.html#rel-0-157-0"/>
     <updated>2026-09-25T09:00:00Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/import&lt;/code&gt; (&lt;code&gt;card-slash-tools&lt;/code&gt;) — now works in remote and local background-server sessions, not just plain interactive ones&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;codex app-server&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — can now start automatically for qualifying interactive sessions, with a recovery prompt when existing settings are incompatible&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Codex CLI v0.156.0 — 5 placemat changes</title>
-    <id>https://dommango.github.io/agentmats/codex/changelog.html#rel-0-156-0</id>
-    <link href="https://dommango.github.io/agentmats/codex/changelog.html#rel-0-156-0"/>
-    <updated>2026-09-22T09:00:00Z</updated>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;/tui&lt;/code&gt; (&lt;code&gt;card-keys&lt;/code&gt;) — fullscreen terminal transcript interface with transcript search, mouse selection and right-click copying; &lt;code&gt;unverified&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;/daemon&lt;/code&gt; (&lt;code&gt;card-slash-tools&lt;/code&gt;) — updates the local background-server daemon from the TUI; &lt;code&gt;unverified&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;--no-daemon&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — opts a run out of the shared background-server daemon; &lt;code&gt;unverified&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;--worktree&lt;/code&gt; (&lt;code&gt;card-cli&lt;/code&gt;) — worktree sessions are now enabled by default, with browsing and status filtering added to the agent command center&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/usage&lt;/code&gt; (&lt;code&gt;card-slash-tools&lt;/code&gt;) — the usage view now also surfaces plugin and skill activity alongside token totals&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

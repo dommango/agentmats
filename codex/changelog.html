@@ -163,8 +163,25 @@
                 <h3>Content / Codex CLI Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.174.0</span> <span class="month-count">2 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.175.0</span> <span class="month-count">3 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-175-0">Codex CLI v0.175.0 <span class="version-date">2026-12-09</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>codex exec</code> (<code>card-cli</code>) — accepts <code>--cloud</code> (with <code>--env &lt;ENV_ID&gt;</code>) to run Cloud tasks from scripts, resume Cloud threads, and output results as JSON</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--cloud</code> (<code>card-cli</code>) — also accepted by <code>codex exec</code> for the same scripted Cloud runs</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>codex cloud</code> (<code>card-cli</code>) — removed; its interactive Cloud browsing moves to <code>codex agents</code> and the <code>--cloud</code>/<code>--env</code> flow on <code>codex</code>, <code>codex resume</code> and <code>codex exec</code></span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>codex apply</code> (<code>card-cli</code>) — removed; <code>codex exec --cloud</code> replaces it for non-interactive Cloud runs</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>-c, --config &lt;key=value&gt;</code> (<code>card-cli</code>) — deprecated for new settings and limited to legacy keys; use a dedicated flag or <code>config.toml</code> instead</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>--approve-for-me</code> (<code>card-cli</code>) — no longer carries over to conversations opened with <code>/new</code> or <code>/resume</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/diff</code> (<code>card-slash-core</code>) — shows staged, unstaged and untracked changes across the whole worktree, including from subdirectories</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/status</code> (<code>card-slash-core</code>) — adds rate limits reported by custom model providers</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/keymap</code> (<code>card-keys</code>) — supports Unicode characters in configured shortcuts, with a shortcut guide covering modifier combinations and action labels</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>.codex-plugin/plugin.json</code> (<code>card-hooks</code>) — Agent Plugins can override their default hook declarations here, through the same trust review as other non-managed hooks</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>tui.max_conversation_width</code> (<code>card-settings</code>) — caps conversation and prompt width on wide terminals; <code>unverified</code></span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-0-174-0">Codex CLI v0.174.0 <span class="version-date">2026-12-04</span></h3>
@@ -463,7 +480,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-04<br>
+            Template v1.0 · Content synced 2026-12-09<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by OpenAI.
             Condensed from the official docs; always confirm against
             <a href="https://developers.openai.com/codex" target="_blank" rel="noopener noreferrer">developers.openai.com/codex</a>.</span><br>
