@@ -163,8 +163,24 @@
                 <h3>Content / Hermes Agent Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.23.6</span> <span class="month-count">1 release</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.0.0</span> <span class="month-count">2 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-0-0">Hermes Agent v1.0.0 — The Olympus Release <span class="version-date">2026-12-08</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/reload</code> — gains <code>mcp</code> and <code>skills</code> subcommand forms (asks first on <code>mcp</code>, since reloading invalidates the prompt cache)</span></li>
+                                <li><span class="tag tag-remove">DEL</span><span class="entry"><code>/reload-mcp</code> and <code>/reload-skills</code> no longer run as standalone commands; typing either prints a pointer at <code>/reload mcp</code> or <code>/reload skills</code> instead</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/mcp</code> — CLI picker for configured and plugin MCP servers: inspect, toggle tools live, reconnect, enable/disable a server, and sign in or out of an OAuth server</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>delegation.max_iterations</code> settings key — step cap for a subagent, unlimited by default; a positive integer restores a limit</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>delegation.auto_resume</code> settings key — opt-in, unattended resumption of a subagent stopped by a limit, restart or crash, at most twice each</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>prompt_caching.cache_ttl</code> settings key — self-managed prompt-cache lifetime, default <code>auto</code>; pin it to <code>5m</code>/<code>1h</code> or turn it off</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>display.program_status</code> and <code>display.program_resume</code> settings keys — OSC 7501/7577 terminal-integration reports (program status, session resume across restarts), both on by default</span></li>
+                                <li data-row="i-hermes-plugins"><span class="tag tag-add">ADD</span><span class="entry"><code>hermes plugins validate &lt;dir&gt;</code> and <code>hermes plugins show &lt;name&gt;</code> report whether a plugin runs in the host process, and why not</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">Claude Mythos 5.2, Claude Fable 5.2, MiniMax-M4, MiniMax-M3.1-Flash and Amazon Ergo 1.0 join the model pickers, alongside the local-catalog Qwen4 35B-A3B</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v1.0.0 — The Olympus Release — jumps straight from v0.23.6 with no v0.24.0; its own notes cover a large Desktop, Webapp and messaging-platform surface outside this placemat's CLI/TUI coding scope</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-0-23-6">Hermes Agent v0.23.6 <span class="version-date">2026-12-02</span></h3>
@@ -445,7 +461,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-02<br>
+            Template v1.0 · Content synced 2026-12-08<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>
