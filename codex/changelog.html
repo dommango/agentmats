@@ -163,8 +163,19 @@
                 <h3>Content / Codex CLI Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.175.0</span> <span class="month-count">3 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.177.1</span> <span class="month-count">7 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-177-1">Codex CLI v0.176.0–v0.177.1 <span class="version-date">2026-12-11</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>approvals_reviewer</code> (<code>card-settings</code>) — approval requests now go directly to the user by default; <code>auto_review</code> still uses the reviewer subagent</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>config_tools</code> (<code>card-settings</code>) — lets you edit and approve proposed reasoning effort and subagent limits, for the session or as saved defaults; <code>unverified</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>codex exec</code> (<code>card-cli</code>) — <code>--json</code> now reports message phases and subagent creation events</span></li>
+                                <li data-row="i-plugins"><span class="tag tag-change">CHG</span><span class="entry"><code>/plugins</code> (<code>card-slash-tools</code>) — searches installed plugins in Cloud, with autocomplete mentions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/vim</code> (<code>card-keys</code>) — adds numeric counts such as <code>3w</code> and <code>2dd</code>, plus new <code>P</code>, <code>X</code> and <code>S</code> bindings</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-0-175-0">Codex CLI v0.175.0 <span class="version-date">2026-12-09</span></h3>
@@ -179,7 +190,7 @@
                                 <li><span class="tag tag-change">CHG</span><span class="entry"><code>/status</code> (<code>card-slash-core</code>) — adds rate limits reported by custom model providers</span></li>
                                 <li><span class="tag tag-change">CHG</span><span class="entry"><code>/keymap</code> (<code>card-keys</code>) — supports Unicode characters in configured shortcuts, with a shortcut guide covering modifier combinations and action labels</span></li>
                                 <li><span class="tag tag-add">ADD</span><span class="entry"><code>.codex-plugin/plugin.json</code> (<code>card-hooks</code>) — Agent Plugins can override their default hook declarations here, through the same trust review as other non-managed hooks</span></li>
-                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>tui.max_conversation_width</code> (<code>card-settings</code>) — caps conversation and prompt width on wide terminals; <code>unverified</code></span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>tui.max_conversation_width</code> (<code>card-settings</code>) — caps conversation and prompt width on wide terminals</span></li>
                             </ul>
                         </div>
 
@@ -480,7 +491,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-09<br>
+            Template v1.0 · Content synced 2026-12-11<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by OpenAI.
             Condensed from the official docs; always confirm against
             <a href="https://developers.openai.com/codex" target="_blank" rel="noopener noreferrer">developers.openai.com/codex</a>.</span><br>
