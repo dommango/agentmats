@@ -116,7 +116,10 @@ shipped. Step 12 closes this issue once a later run reaches a source again.
   this holds permanently.
 - **NEVER poll PyPI.** The `hermes-agent` package lags badly behind the releases.
 - **The docs site 404s on `.md`.** Fetch markdown from the in-repo mirror at
-  `raw.githubusercontent.com/NousResearch/hermes-agent/main/website/docs/<path>.md`.
+  `raw.githubusercontent.com/NousResearch/hermes-agent/main/apps/docs/content/en/<path>.md`
+  (moved from `website/docs/` in the v1.0.1-era Fumadocs/Next.js rebuild; a handful of
+  pages — `user-guide/configuration`, `user-guide/cli`, `user-guide/sessions`,
+  `user-guide/tui`, `user-guide/features/tool-gateway` — are `.mdx` instead).
 - **Release notes are narrative essays** covering hundreds of commits, with no curated
   changelog file. Summarize, and extract only what touches the scoped surface.
 - **`llms-full.txt` is about 3.7 MB — never ingest it whole.** Use `/docs/llms.txt` to
