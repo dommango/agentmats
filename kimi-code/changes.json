@@ -1,7 +1,55 @@
 {
- "generated": "2026-12-07",
- "latest": "v2.9.1",
+ "generated": "2026-12-10",
+ "latest": "v2.10.0",
  "releases": [
+  {
+   "version": "v2.10.0",
+   "label": "Kimi Code v2.10.0",
+   "date": "2026-12-10",
+   "id": "rel-2-10-0",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "[background]",
+     "html": "<code>[background]</code> &mdash; Tower can batch-schedule subagents via scripts (experimental) to cut token usage"
+    },
+    {
+     "tag": "CHG",
+     "item": "[watch]",
+     "html": "<code>[watch]</code> &mdash; also reloads <code>[[hooks]]</code> changes without needing <code>/reload</code> or <code>/plugins reload</code>"
+    },
+    {
+     "tag": "FIX",
+     "item": "/compact",
+     "html": "<code>/compact</code> &mdash; fixed occasional failures compacting long conversations"
+    },
+    {
+     "tag": "FIX",
+     "item": "/sessions",
+     "html": "<code>/sessions</code> &mdash; fixed occasional failures resuming older sessions that had images, videos, or audio"
+    },
+    {
+     "tag": "FIX",
+     "item": "[background]",
+     "html": "<code>[background]</code> &mdash; fixed tasks that kept running when stopped immediately after approving a command or sending a message"
+    },
+    {
+     "tag": "FIX",
+     "item": "[background]",
+     "html": "<code>[background]</code> &mdash; fixed MCP servers and background command processes that kept running after exiting the CLI"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "Fixed valid config.toml configurations causing errors during sign-in, sign-out, or workspace switching, and service configurations being removed on sign-out"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "Fixed multiple Windows compatibility issues across sign-in, path completion, worktree cleanup, and status line commands"
+    }
+   ]
+  },
   {
    "version": "v2.9.1",
    "label": "Kimi Code v2.9.1",

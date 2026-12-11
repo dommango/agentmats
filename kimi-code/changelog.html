@@ -163,8 +163,22 @@
                 <h3>Content / Kimi Code Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.9.0 – v2.9.1</span> <span class="month-count">2 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.9.0 – v2.10.0</span> <span class="month-count">3 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-10-0">Kimi Code v2.10.0 <span class="version-date">2026-12-10</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>[background]</code> &mdash; Tower can batch-schedule subagents via scripts (experimental) to cut token usage</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>[watch]</code> &mdash; also reloads <code>[[hooks]]</code> changes without needing <code>/reload</code> or <code>/plugins reload</code></span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/compact</code> &mdash; fixed occasional failures compacting long conversations</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/sessions</code> &mdash; fixed occasional failures resuming older sessions that had images, videos, or audio</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>[background]</code> &mdash; fixed tasks that kept running when stopped immediately after approving a command or sending a message</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>[background]</code> &mdash; fixed MCP servers and background command processes that kept running after exiting the CLI</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">Fixed valid config.toml configurations causing errors during sign-in, sign-out, or workspace switching, and service configurations being removed on sign-out</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">Fixed multiple Windows compatibility issues across sign-in, path completion, worktree cleanup, and status line commands</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-9-1">Kimi Code v2.9.1 <span class="version-date">2026-12-07</span></h3>
