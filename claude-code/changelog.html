@@ -163,8 +163,41 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.337</span> <span class="month-count">4 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.341</span> <span class="month-count">7 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-341">CC v2.1.341 <span class="version-date">2026-12-09</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>customHeadersHelper</code> — run a command that generates rotating HTTP headers for model requests, for a gateway that needs a short-lived token</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>sandbox.credentials.preset</code> — choose whether the sandbox hides common credential locations such as <code>~/.ssh</code> and <code>~/.aws</code>; set to <code>"none"</code> to stop hiding them, since sandboxed commands no longer read saved SSH, cloud, and similar logins by default</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>sandbox.filesystem.allowRead</code> — given its first placemat row: re-opens reading inside a region <code>denyRead</code> blocks or that's hidden by default; real and already documented in settings-reference.md, but missed by earlier passes</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>projects["&lt;path&gt;"].hasTrustDialogAccepted</code> — given its first placemat row: accept a project's folder-trust prompt in advance in <code>~/.claude.json</code>, the prompt demo mode and background sessions now show</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>--allow-account-switch</code> — given its first placemat row: lets <code>claude -p</code> continue on another account's or API key's session instead of stopping to ask (rolling out)</span></li>
+                                <li data-row="i-claude-p-q"><span class="tag tag-change">CHG</span><span class="entry"><code>claude -p "q"</code> — now stops before continuing another account's or API key's session on a different login (rolling out); <code>--allow-account-switch</code> or <code>CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1</code> lets it continue; noted on the existing row</span></li>
+                                <li data-row="i-claude-self-hosted-runner-orchestrator"><span class="tag tag-change">CHG</span><span class="entry"><code>claude self-hosted-runner orchestrator</code> — added a <code>/readyz</code> page, and metrics for refused model requests and for how sessions are released; noted on the existing row</span></li>
+                                <li data-row="i-claude-mcp-list-add-remove"><span class="tag tag-change">CHG</span><span class="entry"><code>--callback-port</code> — MCP sign-in now picks its own local callback port; set this if your provider accepts only one; noted on the existing <code>claude mcp list/add/remove</code> row</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-340">CC v2.1.340 <span class="version-date">2026-12-08</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>lockedEffortLevel</code> — managed setting that locks the effort level users in your organization can pick</span></li>
+                                <li data-row="i-claude-auth-login-logout"><span class="tag tag-change">CHG</span><span class="entry"><code>claude auth login/logout</code> — organizations on Vertex AI managed in Anthropic's Enterprise Admin Console can now sign in with Google instead of their own gcloud credentials; noted on the existing row</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-339">CC v2.1.339 <span class="version-date">2026-12-07</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG</code> — turns off the "This session belongs to another account" dialog entirely; the dialog itself also gained a "don't ask again" choice</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>remoteControlAtStartup</code> — given its first placemat row: connects Remote Control automatically when a session starts, skipping the new ask-before-turning-on-by-default prompt</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>disableRemoteControl</code> — given its first placemat row: turns off Remote Control everywhere it can start; real and already documented, but missed by earlier passes</span></li>
+                                <li data-row="i-plugin-install-name"><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin install &lt;name&gt;@&lt;marketplace&gt;</code> — now installs at user scope right away when you type it, instead of opening the details screen first; noted on the existing <code>/plugin install &lt;name&gt;</code> row</span></li>
+                                <li data-row="i-permissions-blockreadsoutsideworkingdirectories"><span class="tag tag-remove">DEL</span><span class="entry"><code>permissions.blockReadsOutsideWorkingDirectories</code> — removed auto mode's one-time prompt before its first read outside the working directories; this setting still blocks such reads on its own; noted on the existing row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-337">CC v2.1.337 <span class="version-date">2026-12-04</span></h3>
