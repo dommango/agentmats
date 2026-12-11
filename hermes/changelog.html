@@ -163,8 +163,24 @@
                 <h3>Content / Hermes Agent Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.0.0</span> <span class="month-count">2 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.0.2</span> <span class="month-count">4 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-0-2">Hermes Agent v1.0.2 <span class="version-date">2026-12-11</span></h3>
+                            <ul class="change-list">
+                                <li data-row="i-hermes-backup"><span class="tag tag-change">CHG</span><span class="entry"><code>hermes import</code> — a memory provider's files outside the home restore only once its plugin loads, so a fresh machine's first import may need to run twice; <code>--keep-host</code> takes its own undo-point backup first</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v1.0.2 ships the desktop builds v1.0.1 left out and rolls in later fixes; curated notes for this window ship with v1.1.0</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-0-1">Hermes Agent v1.0.1 <span class="version-date">2026-12-11</span></h3>
+                            <ul class="change-list">
+                                <li data-row="i-hermes-mcp"><span class="tag tag-remove">DEL</span><span class="entry"><code>hermes mcp</code> — <code>install</code>, <code>catalog</code> and <code>picker</code> subcommands are removed along with the MCP catalog; each now prints the <code>hermes mcp add</code> command to use instead, and <code>install</code> exits 1</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v1.0.1 is a patch release rolling up about 311 merged PRs since v1.0.0, covering the CLI, installers, the Microsoft Store app, Docker and Hermes Cloud; curated notes for this window ship with v1.1.0</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-1-0-0">Hermes Agent v1.0.0 — The Olympus Release <span class="version-date">2026-12-08</span></h3>
@@ -461,7 +477,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-08<br>
+            Template v1.0 · Content synced 2026-12-11<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>

@@ -1,7 +1,45 @@
 {
- "generated": "2026-12-08",
- "latest": "v1.0.0",
+ "generated": "2026-12-11",
+ "latest": "v1.0.2",
  "releases": [
+  {
+   "version": "v1.0.2",
+   "label": "Hermes Agent v1.0.2",
+   "date": "2026-12-11",
+   "id": "rel-1-0-2",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "hermes import",
+     "html": "<code>hermes import</code> — a memory provider's files outside the home restore only once its plugin loads, so a fresh machine's first import may need to run twice; <code>--keep-host</code> takes its own undo-point backup first",
+     "row": "i-hermes-backup"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.0.2 ships the desktop builds v1.0.1 left out and rolls in later fixes; curated notes for this window ship with v1.1.0"
+    }
+   ]
+  },
+  {
+   "version": "v1.0.1",
+   "label": "Hermes Agent v1.0.1",
+   "date": "2026-12-11",
+   "id": "rel-1-0-1",
+   "entries": [
+    {
+     "tag": "DEL",
+     "item": "hermes mcp",
+     "html": "<code>hermes mcp</code> — <code>install</code>, <code>catalog</code> and <code>picker</code> subcommands are removed along with the MCP catalog; each now prints the <code>hermes mcp add</code> command to use instead, and <code>install</code> exits 1",
+     "row": "i-hermes-mcp"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.0.1 is a patch release rolling up about 311 merged PRs since v1.0.0, covering the CLI, installers, the Microsoft Store app, Docker and Hermes Cloud; curated notes for this window ship with v1.1.0"
+    }
+   ]
+  },
   {
    "version": "v1.0.0",
    "label": "Hermes Agent v1.0.0 — The Olympus Release",
