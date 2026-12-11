@@ -1,7 +1,41 @@
 {
- "generated": "2026-12-09",
- "latest": "v0.175.0",
+ "generated": "2026-12-11",
+ "latest": "v0.177.1",
  "releases": [
+  {
+   "version": "v0.177.1",
+   "label": "Codex CLI v0.176.0–v0.177.1",
+   "date": "2026-12-11",
+   "id": "rel-0-177-1",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "approvals_reviewer",
+     "html": "<code>approvals_reviewer</code> (<code>card-settings</code>) — approval requests now go directly to the user by default; <code>auto_review</code> still uses the reviewer subagent"
+    },
+    {
+     "tag": "ADD",
+     "item": "config_tools",
+     "html": "<code>config_tools</code> (<code>card-settings</code>) — lets you edit and approve proposed reasoning effort and subagent limits, for the session or as saved defaults; <code>unverified</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — <code>--json</code> now reports message phases and subagent creation events"
+    },
+    {
+     "tag": "CHG",
+     "item": "/plugins",
+     "html": "<code>/plugins</code> (<code>card-slash-tools</code>) — searches installed plugins in Cloud, with autocomplete mentions",
+     "row": "i-plugins"
+    },
+    {
+     "tag": "CHG",
+     "item": "/vim",
+     "html": "<code>/vim</code> (<code>card-keys</code>) — adds numeric counts such as <code>3w</code> and <code>2dd</code>, plus new <code>P</code>, <code>X</code> and <code>S</code> bindings"
+    }
+   ]
+  },
   {
    "version": "v0.175.0",
    "label": "Codex CLI v0.175.0",
@@ -61,7 +95,7 @@
     {
      "tag": "ADD",
      "item": "tui.max_conversation_width",
-     "html": "<code>tui.max_conversation_width</code> (<code>card-settings</code>) — caps conversation and prompt width on wide terminals; <code>unverified</code>"
+     "html": "<code>tui.max_conversation_width</code> (<code>card-settings</code>) — caps conversation and prompt width on wide terminals"
     }
    ]
   },
