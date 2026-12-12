@@ -163,8 +163,38 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.341</span> <span class="month-count">7 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.346</span> <span class="month-count">9 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-346">CC v2.1.346 <span class="version-date">2026-12-11</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>sandbox.allowNewRepositories</code> — macOS setting letting sandboxed commands clone or create git repositories inside your project</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>sandbox.allowManagedExcludedCommandsOnly</code> — managed setting restricting who may add to <code>sandbox.excludedCommands</code> to admins only</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>claude plugin uninstall</code> — given its first placemat row: now warns, with what to do next, when a removed plugin's saved options or secrets may not have been deleted</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING</code> — given its first placemat row: controls whether tool call inputs stream from the API as Claude generates them, instead of only after it finishes</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>OTEL_LOG_SYSTEM_PROMPTS</code> — puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default</span></li>
+                                <li data-row="i-sandbox-bwrappath"><span class="tag tag-change">CHG</span><span class="entry"><code>sandbox.bwrapPath</code> / <code>sandbox.socatPath</code> — the sandbox now starts your system's <code>bwrap</code> and <code>socat</code> even if another one comes first on <code>PATH</code> (Linux, breaking); these settings pick a different one; noted on the existing row</span></li>
+                                <li data-row="i-claude-plugin-validate"><span class="tag tag-change">CHG</span><span class="entry"><code>claude plugin validate</code> — files in a plugin's <code>bin/</code> folder are now reported as a note instead of a warning; <code>--strict</code> no longer fails on them; existing note rewritten</span></li>
+                                <li data-row="i-claude-mcp-list-add-remove"><span class="tag tag-change">CHG</span><span class="entry"><code>claude mcp get</code> — also hides secret header and environment values, such as <code>Authorization</code> tokens, for servers you add yourself; scripts that read them now get <code>[REDACTED]</code>; noted on the existing row</span></li>
+                                <li data-row="i-otel-log-user-prompts"><span class="tag tag-change">CHG</span><span class="entry"><code>OTEL_LOG_TOOL_DETAILS</code> — now also puts the names of the tools offered to the model on trace spans; noted on the existing row</span></li>
+                                <li data-row="i-claude-code-attribution-header"><span class="tag tag-change">CHG</span><span class="entry"><code>CLAUDE_CODE_ATTRIBUTION_HEADER</code> — set to <code>0</code>, also leaves out the new <code>cc_entrypoint</code> field in <code>metadata.user_id</code> on requests through an LLM gateway; noted on the existing row</span></li>
+                                <li data-row="i-claude-code-disable-shell-head-start"><span class="tag tag-change">CHG</span><span class="entry"><code>CLAUDE_CODE_DISABLE_SHELL_HEAD_START</code> — the shell/PowerShell head start it turns off now also covers Bedrock, Vertex, Foundry, and sessions with telemetry off; noted on the existing row</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-345">CC v2.1.345 <span class="version-date">2026-12-10</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>permissions.webFetchAllowRulesSkipAsk</code> — managed setting letting WebFetch skip asking on sites your own allow rule names, even if a broader rule asks about all others</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>model</code> / <code>context_window.context_window_size</code> — now sent to tool, permission, and Stop hooks too, not only <code>SessionStart</code></span></li>
+                                <li data-row="i-release-notes"><span class="tag tag-change">CHG</span><span class="entry"><code>/release-notes</code> renamed to <code>/changelog</code>, which also shows what's new since your last update and can be searched; the old name still works as an alias</span></li>
+                                <li data-row="i-workflows"><span class="tag tag-change">CHG</span><span class="entry"><code>/workflows</code> — press <code>p</code> to resume a workflow that failed or that you stopped; agents that had already finished don't run again; noted on the existing row</span></li>
+                                <li data-row="i-fast-on-off"><span class="tag tag-change">CHG</span><span class="entry"><code>/fast [on/off]</code> — subscribers now see a notice that Fast mode draws from usage credits, at startup and in <code>/fast</code> itself; noted on the existing row</span></li>
+                                <li data-row="i-claude-auth-login-logout"><span class="tag tag-change">CHG</span><span class="entry"><code>claude auth login/logout</code> — Enterprise Admin Console organizations can now sign in with Workforce Identity on Vertex AI or Microsoft Entra ID on Foundry, replacing gcloud or az credentials; noted on the existing row</span></li>
+                                <li data-row="i-claude-code-disable-refusal-fallback"><span class="tag tag-change">CHG</span><span class="entry"><code>CLAUDE_CODE_DISABLE_REFUSAL_FALLBACK</code> — the automatic model switch it pairs with now also covers messages that safeguards flag as cryptanalysis: Fable 5.2 to Fable 5.1, Opus 5.5 to Opus 5; noted on the existing row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-341">CC v2.1.341 <span class="version-date">2026-12-09</span></h3>
@@ -1944,7 +1974,7 @@
                         <h3 id="rel-2-1-92">CC v2.1.92 <span class="version-date">2026-04-04</span></h3>
                         <ul class="change-list">
                             <li><span class="tag tag-add">ADD</span><span class="entry"><code>forceRemoteSettingsRefresh</code> JSON setting — Block startup until remote managed settings are freshly fetched; fail-closed on fetch failure</span></li>
-                            <li><span class="tag tag-add">ADD</span><span class="entry"><code>/release-notes</code> slash command — Interactive version picker for release notes</span></li>
+                            <li data-row="i-release-notes"><span class="tag tag-add">ADD</span><span class="entry"><code>/release-notes</code> slash command — Interactive version picker for release notes</span></li>
                             <li><span class="tag tag-add">ADD</span><span class="entry"><code>--remote-control-session-name-prefix</code> CLI flag — Custom hostname prefix for Remote Control session names</span></li>
                             <li data-row="i-usage"><span class="tag tag-change">CHG</span><span class="entry"><code>/cost</code> — Description updated to reflect per-model and cache-hit breakdown</span></li>
                             <li data-row="i-config"><span class="tag tag-remove">DEL</span><span class="entry"><code>/vim</code> slash command removed — toggle vim mode via <code>/config</code> &rarr; Editor mode</span></li>
