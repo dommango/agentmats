@@ -1,7 +1,124 @@
 {
- "generated": "2026-12-09",
- "latest": "v2.1.341",
+ "generated": "2026-12-11",
+ "latest": "v2.1.346",
  "releases": [
+  {
+   "version": "v2.1.346",
+   "label": "CC v2.1.346",
+   "date": "2026-12-11",
+   "id": "rel-2-1-346",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "sandbox.allowNewRepositories",
+     "html": "<code>sandbox.allowNewRepositories</code> — macOS setting letting sandboxed commands clone or create git repositories inside your project"
+    },
+    {
+     "tag": "ADD",
+     "item": "sandbox.allowManagedExcludedCommandsOnly",
+     "html": "<code>sandbox.allowManagedExcludedCommandsOnly</code> — managed setting restricting who may add to <code>sandbox.excludedCommands</code> to admins only"
+    },
+    {
+     "tag": "ADD",
+     "item": "claude plugin uninstall",
+     "html": "<code>claude plugin uninstall</code> — given its first placemat row: now warns, with what to do next, when a removed plugin's saved options or secrets may not have been deleted"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING",
+     "html": "<code>CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING</code> — given its first placemat row: controls whether tool call inputs stream from the API as Claude generates them, instead of only after it finishes"
+    },
+    {
+     "tag": "ADD",
+     "item": "OTEL_LOG_SYSTEM_PROMPTS",
+     "html": "<code>OTEL_LOG_SYSTEM_PROMPTS</code> — puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
+    },
+    {
+     "tag": "CHG",
+     "item": "sandbox.bwrapPath",
+     "html": "<code>sandbox.bwrapPath</code> / <code>sandbox.socatPath</code> — the sandbox now starts your system's <code>bwrap</code> and <code>socat</code> even if another one comes first on <code>PATH</code> (Linux, breaking); these settings pick a different one; noted on the existing row",
+     "row": "i-sandbox-bwrappath"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude plugin validate",
+     "html": "<code>claude plugin validate</code> — files in a plugin's <code>bin/</code> folder are now reported as a note instead of a warning; <code>--strict</code> no longer fails on them; existing note rewritten",
+     "row": "i-claude-plugin-validate"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude mcp get",
+     "html": "<code>claude mcp get</code> — also hides secret header and environment values, such as <code>Authorization</code> tokens, for servers you add yourself; scripts that read them now get <code>[REDACTED]</code>; noted on the existing row",
+     "row": "i-claude-mcp-list-add-remove"
+    },
+    {
+     "tag": "CHG",
+     "item": "OTEL_LOG_TOOL_DETAILS",
+     "html": "<code>OTEL_LOG_TOOL_DETAILS</code> — now also puts the names of the tools offered to the model on trace spans; noted on the existing row",
+     "row": "i-otel-log-user-prompts"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_ATTRIBUTION_HEADER",
+     "html": "<code>CLAUDE_CODE_ATTRIBUTION_HEADER</code> — set to <code>0</code>, also leaves out the new <code>cc_entrypoint</code> field in <code>metadata.user_id</code> on requests through an LLM gateway; noted on the existing row",
+     "row": "i-claude-code-attribution-header"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
+     "html": "<code>CLAUDE_CODE_DISABLE_SHELL_HEAD_START</code> — the shell/PowerShell head start it turns off now also covers Bedrock, Vertex, Foundry, and sessions with telemetry off; noted on the existing row",
+     "row": "i-claude-code-disable-shell-head-start"
+    }
+   ]
+  },
+  {
+   "version": "v2.1.345",
+   "label": "CC v2.1.345",
+   "date": "2026-12-10",
+   "id": "rel-2-1-345",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "permissions.webFetchAllowRulesSkipAsk",
+     "html": "<code>permissions.webFetchAllowRulesSkipAsk</code> — managed setting letting WebFetch skip asking on sites your own allow rule names, even if a broader rule asks about all others"
+    },
+    {
+     "tag": "ADD",
+     "item": "model",
+     "html": "<code>model</code> / <code>context_window.context_window_size</code> — now sent to tool, permission, and Stop hooks too, not only <code>SessionStart</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "/release-notes",
+     "html": "<code>/release-notes</code> renamed to <code>/changelog</code>, which also shows what's new since your last update and can be searched; the old name still works as an alias",
+     "row": "i-release-notes"
+    },
+    {
+     "tag": "CHG",
+     "item": "/workflows",
+     "html": "<code>/workflows</code> — press <code>p</code> to resume a workflow that failed or that you stopped; agents that had already finished don't run again; noted on the existing row",
+     "row": "i-workflows"
+    },
+    {
+     "tag": "CHG",
+     "item": "/fast [on/off]",
+     "html": "<code>/fast [on/off]</code> — subscribers now see a notice that Fast mode draws from usage credits, at startup and in <code>/fast</code> itself; noted on the existing row",
+     "row": "i-fast-on-off"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude auth login/logout",
+     "html": "<code>claude auth login/logout</code> — Enterprise Admin Console organizations can now sign in with Workforce Identity on Vertex AI or Microsoft Entra ID on Foundry, replacing gcloud or az credentials; noted on the existing row",
+     "row": "i-claude-auth-login-logout"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_DISABLE_REFUSAL_FALLBACK",
+     "html": "<code>CLAUDE_CODE_DISABLE_REFUSAL_FALLBACK</code> — the automatic model switch it pairs with now also covers messages that safeguards flag as cryptanalysis: Fable 5.2 to Fable 5.1, Opus 5.5 to Opus 5; noted on the existing row",
+     "row": "i-claude-code-disable-refusal-fallback"
+    }
+   ]
+  },
   {
    "version": "v2.1.341",
    "label": "CC v2.1.341",
@@ -5034,7 +5151,8 @@
     {
      "tag": "ADD",
      "item": "/release-notes",
-     "html": "<code>/release-notes</code> slash command — Interactive version picker for release notes"
+     "html": "<code>/release-notes</code> slash command — Interactive version picker for release notes",
+     "row": "i-release-notes"
     },
     {
      "tag": "ADD",
