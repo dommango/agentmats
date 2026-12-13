@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-11",
- "latest": "v1.0.2",
+ "generated": "2026-12-12",
+ "latest": "v1.0.3",
  "releases": [
+  {
+   "version": "v1.0.3",
+   "label": "Hermes Agent v1.0.3",
+   "date": "2026-12-12",
+   "id": "rel-1-0-3",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "compression.prepare_ahead",
+     "html": "<code>compression.prepare_ahead</code> — on by default; preparing the next compaction summary in the background, which <code>/compress</code> reuses, is no longer opt-in"
+    },
+    {
+     "tag": "CHG",
+     "item": "/goal",
+     "html": "<code>/goal</code> — a <code>needs_user</code> blocker is re-checked automatically a few minutes later in the classic CLI and resumes the goal once a check finds it cleared"
+    },
+    {
+     "tag": "CHG",
+     "item": "hermes plugins",
+     "html": "<code>hermes plugins</code> — an updated plugin reloads right away: its MCP servers and skills reach open chats, and its tools load in new sessions"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "openai/gpt-6.3-astra joins the OpenRouter and Nous Portal model pickers"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.0.3 is a patch release rolling up about 372 merged PRs since v1.0.2, covering the desktop apps, Microsoft Store app, CLI, and Docker/Hermes Cloud; curated notes for this window ship with v1.1.0"
+    }
+   ]
+  },
   {
    "version": "v1.0.2",
    "label": "Hermes Agent v1.0.2",
