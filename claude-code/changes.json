@@ -1,7 +1,101 @@
 {
- "generated": "2026-12-11",
- "latest": "v2.1.346",
+ "generated": "2026-12-14",
+ "latest": "v2.1.347",
  "releases": [
+  {
+   "version": "v2.1.347",
+   "label": "CC v2.1.347",
+   "date": "2026-12-14",
+   "id": "rel-2-1-347",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "/eval-builder [question]",
+     "html": "<code>/eval-builder [question]</code> — test <code>/code-review</code> against your repository's past bugs and tune <code>REVIEW.md</code> from the results, or test a Claude Approvals custom classifier"
+    },
+    {
+     "tag": "ADD",
+     "item": "inferenceIdpOidc",
+     "html": "<code>inferenceIdpOidc</code> — managed setting letting developers sign in to your LLM gateway through your own identity provider, with no <code>apiKeyHelper</code> script"
+    },
+    {
+     "tag": "ADD",
+     "item": "disableDirectMcpSkills",
+     "html": "<code>disableDirectMcpSkills</code> — managed setting turning skills from MCP servers (beta), other than connectors, on or off for your organization"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1",
+     "html": "<code>CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1</code> — drops the extra beta header that Bedrock, Google Cloud and Claude apps gateway requests now carry, for a proxy that refuses it"
+    },
+    {
+     "tag": "ADD",
+     "item": "/claude-approvals [what to change or explain]",
+     "html": "<code>/claude-approvals [what to change or explain]</code> — given its first placemat row: edit, explain, or tune a Claude Approvals policy file or classifier; real since v2.1.331, missed by earlier passes"
+    },
+    {
+     "tag": "ADD",
+     "item": "/motion [brief]",
+     "html": "<code>/motion [brief]</code> — given its first placemat row: make a new Claude Motion animation artifact from your brief; real since v2.1.323, missed by earlier passes"
+    },
+    {
+     "tag": "ADD",
+     "item": "/whiteboard [brief]",
+     "html": "<code>/whiteboard [brief]</code> — given its first placemat row: make a new Claude Whiteboards artifact from your brief; real since v2.1.323, missed by earlier passes"
+    },
+    {
+     "tag": "ADD",
+     "item": "/ship [level] [pr] [+bot]",
+     "html": "<code>/ship [level] [pr] [+bot]</code> — given its first placemat row: commit and push your work, open a PR if none exists, then review and watch it; real and pre-existing, missed by earlier passes"
+    },
+    {
+     "tag": "ADD",
+     "item": "/steward [pr] [+bot]",
+     "html": "<code>/steward [pr] [+bot]</code> — given its first placemat row: watch an open PR and push fixes for review feedback and failing checks, skipping the review <code>/ship</code> runs first; real and pre-existing, missed by earlier passes"
+    },
+    {
+     "tag": "ADD",
+     "item": "/tags [tag=value...|clear]",
+     "html": "<code>/tags [tag=value...|clear]</code> — given its first placemat row: choose up to five of your admin's usage tags for an Enterprise session; real since v2.1.345, missed by earlier passes"
+    },
+    {
+     "tag": "CHG",
+     "item": "/code-review [level] [pr#]",
+     "html": "<code>/code-review [level] [pr#]</code> — with no target, now reviews only the current branch of a Graphite or git-town stack; review everything with <code>origin/main...HEAD plus uncommitted changes</code>. Findings about security or your <code>REVIEW.md</code> are labeled; the Important label is gone, since an unlabeled finding is now important; noted on the existing row",
+     "row": "i-code-review-level-pr"
+    },
+    {
+     "tag": "CHG",
+     "item": "/remote-control <message>",
+     "html": "<code>/remote-control &lt;message&gt;</code> — now turns Remote Control on and sends that message to Claude in one step; name the session with <code>/rename</code>. <code>/remote-control off</code> turns it off; noted on the existing row",
+     "row": "i-remote-control"
+    },
+    {
+     "tag": "CHG",
+     "item": "/logout",
+     "html": "<code>/logout</code> / <code>claude auth logout</code> — now ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers; noted on the existing <code>/logout</code> row",
+     "row": "i-logout"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude --desktop",
+     "html": "<code>claude --desktop</code> / <code>/desktop</code> — now available signed in with an API key or a Console account, not only a claude.ai subscription; <code>/desktop</code> asks before it copies your session to Claude Desktop; noted on both existing rows",
+     "row": "i-claude-desktop"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_DISABLE_MCP_TASKS",
+     "html": "MCP tasks now also run in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; noted on the existing <code>CLAUDE_CODE_DISABLE_MCP_TASKS</code> row",
+     "row": "i-claude-code-disable-mcp-tasks"
+    },
+    {
+     "tag": "CHG",
+     "item": "$N",
+     "html": "A <code>$N</code> written right after one or two capital letters, such as <code>ID$1</code>, now stays as written instead of being substituted; use <code>$ARGUMENTS[1]</code> there instead; noted on the existing <code>$ARGUMENTS</code> row",
+     "row": "i-arguments"
+    }
+   ]
+  },
   {
    "version": "v2.1.346",
    "label": "CC v2.1.346",
