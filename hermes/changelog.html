@@ -163,8 +163,19 @@
                 <h3>Content / Hermes Agent Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.0.3</span> <span class="month-count">5 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.0.4</span> <span class="month-count">6 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-0-4">Hermes Agent v1.0.4 <span class="version-date">2026-12-14</span></h3>
+                            <ul class="change-list">
+                                <li data-row="i-security-require-https-downloads"><span class="tag tag-add">ADD</span><span class="entry"><code>security.require_https_downloads</code> settings key — also refuses the plain-http package registry, failing a download with <code>refusing non-https url</code> instead of using it</span></li>
+                                <li data-row="i-plugins-auto-apply"><span class="tag tag-add">ADD</span><span class="entry"><code>plugins.auto_apply</code> settings key — catalog plugin re-pins now apply automatically on a schedule (<code>plugins.auto_update_check_hours</code>, default 24h); <code>hermes plugins auto-update off</code> turns it off</span></li>
+                                <li data-row="i-compress"><span class="tag tag-change">CHG</span><span class="entry"><code>/compress</code> gains a Responses-API compaction trigger for models that use that API</span></li>
+                                <li data-row="i-hermes-config"><span class="tag tag-change">CHG</span><span class="entry"><code>hermes config</code> — a cross-process lock now serializes concurrent writes to <code>config.yaml</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v1.0.4 is a patch release rolling up about 146 merged PRs since v1.0.3, covering the desktop apps, Microsoft Store app, CLI, and Docker/Hermes Cloud; curated notes for this window ship with v1.1.0</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-1-0-3">Hermes Agent v1.0.3 <span class="version-date">2026-12-12</span></h3>
@@ -488,7 +499,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-12<br>
+            Template v1.0 · Content synced 2026-12-14<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>
