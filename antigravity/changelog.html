@@ -160,11 +160,185 @@
 
             <div class="change-section">
                 <h3>Content / Antigravity CLI Releases</h3>
-                <!-- November 2026 -->
+                <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>November 2026 <span class="version-date">v1.5.0 – v1.5.16</span> <span class="month-count">17 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v1.5.21 – v1.5.30</span> <span class="month-count">10 releases</span></summary>
                     <div class="month-content">
 
+                        <div class="change-section">
+                            <h3 id="rel-1-5-30">Antigravity CLI v1.5.30 <span class="version-date">2026-12-12</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted automatic fallback added to the CLI's bundled Python runtime for local MCP servers when no usable Python interpreter is on <code>PATH</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy plugin &lt;cmd&gt;</code> (<code>card-cli</code>) — noted <code>install</code> now falling back to the CLI's bundled Python runtime for local MCP servers when no usable Python interpreter is on <code>PATH</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/context</code> (<code>card-slash-tools</code>) — noted the opt-in context indicator changed from raw token counts to a rounded percentage aligned with the auto-compaction ceiling</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>AGY_ADC_AUTH</code> (<code>card-env</code>) — noted sessions signed in this way now fetching their live model catalog from the Google Cloud default-config endpoint by default</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>mcp_config.json</code> (<code>card-hooks</code>) — noted the default MCP User-Agent header changed from <code>Go-http-client</code> to <code>antigravity-client/&lt;version&gt;</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>usageIndicators</code> (<code>card-settings</code>) — noted the context indicator now a rounded percentage, and all three indicators previewing live as you toggle them in <code>/config</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--sandbox</code> (<code>card-cli</code>) — noted shell command permission security tightened to require an exact match whenever a command sets execution-hijacking environment variables</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>agy usage</code> (<code>card-cli</code>) — fixed this and headless <code>-p "/usage"</code> printing empty text output on plans with only informational quota groups</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/usage</code> (<code>card-slash-tools</code>) — fixed this and <code>agy usage</code> printing empty text output on plans with only informational quota groups</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — fixed this ignoring saved permission rules in <code>settings.json</code>, and isolated per-field decoding so one malformed setting can't reset permissions</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>.agents/rules/*.md</code> (<code>card-skills</code>) — fixed leading <code>~</code> paths in customization JSON configs being ignored or resolved literally, and built-in skills counting against the user customization budget</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>-p</code> (<code>card-cli</code>) — fixed <code>-p "/config"</code> and <code>-p "/settings"</code> printing a configured <code>sandboxProxy.http.password</code> in plain text instead of <code>[REDACTED]</code></span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>PreToolUse</code> (<code>card-hooks</code>) — fixed hooks for this event that exit 0 with JSON omitting <code>decision</code> denying the tool call instead of defaulting to allow with normal permission checks</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy install</code> (<code>card-cli</code>) — noted shell-profile safety improved by escaping shell metacharacters and rejecting unsafe <code>--dir</code> paths</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-29">Antigravity CLI v1.5.29 <span class="version-date">2026-12-11</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/artifact</code> (<code>card-slash-tools</code>) — noted inline Markdown rendering added for local HTML <code>&lt;agent-embed&gt;</code> widgets emitted in chat</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/diff</code> (<code>card-slash-tools</code>) — noted <code>f:</code> and <code>-f:</code> file-path filters added to <code>/</code> search, usable alone or combined with a content query</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>plugins/&lt;name&gt;/auth.json</code> (<code>card-hooks</code>) — noted <code>additionalAllowedUnauthenticatedHTTPHosts</code> added so sandboxed plugin CLIs can reach exact or wildcard redirect hosts</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--remote-agent</code> (<code>card-cli</code>) — noted the per-file inline attachment limit in cloud conversations lowered from 20 MB to 8 MiB to match the server limit</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/swarm board</code> (<code>card-slash-tools</code>) — noted board open latency improved in <code>--remote-agent</code> sessions by displaying buffered snapshots immediately</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>mcp_config.json</code> (<code>card-hooks</code>) — noted this file now written with owner-only <code>0600</code> permissions, previously <code>0644</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/run-workflow</code> (<code>card-slash-tools</code>) — noted local file security hardened by canonicalizing script paths and verifying scripts/manifests unchanged between approval and execution</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/remote-control [on/off]</code> (<code>card-slash-tools</code>) — noted local security improved by blocking sign-in, sign-out, and plan-switching actions over Remote Control to prevent host self-lockout</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — fixed plugin authentication endpoints and remote catalog queries bypassing enterprise admin controls when plugins are disabled</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>agy plugin &lt;cmd&gt;</code> (<code>card-cli</code>) — fixed authentication endpoints and remote catalog queries used by <code>install</code> bypassing enterprise admin controls when plugins are disabled</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed enterprise browser URL allowlist and browser-access policies not enforced as an unoverridable ceiling, and file-permission matching bypassable via symlink loops</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>toolPermission</code> (<code>card-settings</code>) — fixed <code>always-proceed</code> still prompting for approval on browser file downloads</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-28">Antigravity CLI v1.5.28 <span class="version-date">2026-12-10</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agy login</code> (<code>card-cli</code>) — new subcommand (with <code>agy logout</code>) to sign in via browser OAuth, with <code>--no-browser</code> and <code>--status</code>, without opening the interactive TUI</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agy logout</code> (<code>card-cli</code>) — new subcommand to clear saved OAuth credentials directly from the shell</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>usageIndicators</code> (<code>card-settings</code>) — new multi-select setting (off by default) showing context usage, model quota, and quota reset time on the prompt divider and status line</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>AGY_CLI_OSC94=on|off</code> (<code>card-env</code>) — new unverified row for the variable turning OSC 9;4 terminal progress-bar indicators on or off</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/config</code> (<code>card-slash-core</code>) — noted the new opt-in Usage Indicators entry with three toggles for context, quota, and reset-time display</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/model</code> (<code>card-slash-core</code>) — noted Orchestrator planner/executor model selection added for Gemini Enterprise, Vertex AI pay-as-you-go, and ADC sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/swarm board</code> (<code>card-slash-tools</code>) — noted live board and active-items tray support added for <code>--remote-agent</code> sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--remote-agent</code> (<code>card-cli</code>) — noted live <code>/swarm board</code> support added in these sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted per-turn session forking added via step-keyed <code>messageId</code> values and <code>session/fork</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/codesearch &lt;query&gt;</code> (<code>card-slash-tools</code>) — noted this command and its <code>/cs</code>/<code>/search</code> aliases removed from <code>/help</code>, <code>/</code> autocomplete, and startup tips</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted <code>agy plugin validate</code> now warning when plugin files sit under dot-prefixed or <code>__pycache__</code> paths dropped from Marketplace bundles</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy plugin &lt;cmd&gt;</code> (<code>card-cli</code>) — noted <code>validate</code> now warning when plugin files sit under dot-prefixed or <code>__pycache__</code> paths dropped from Marketplace bundles</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/mcp</code> (<code>card-slash-tools</code>) — noted MCP OAuth security hardened by binding pre-registered clients to their canonical server and authorization URLs</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-27">Antigravity CLI v1.5.27 <span class="version-date">2026-12-09</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/theme [scheme]</code> (<code>card-slash-core</code>) — fixed this omitting the <code>adaptive</code> color scheme from its picker and tab completion</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted open/search/scroll responsiveness improved by reusing the cached marketplace catalog and scanning installed plugins in parallel</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted multimodal audio, video, and PDF prompt support added, advertised via <code>promptCapabilities.audio</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--sandbox</code> (<code>card-cli</code>) — noted local security improved by preventing shell commands and plugin sidecars from invoking sign-in, plan/project selection, and user-data deletion on the CLI's local server</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-26">Antigravity CLI v1.5.26 <span class="version-date">2026-12-08</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/credentials</code> (<code>card-slash-tools</code>) — new command (alias <code>/creds</code>) to list, add, rotate, and delete cloud credentials in a <code>--remote-agent</code> session via a masked panel</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/resume</code> (<code>card-slash-core</code>) — noted remote conversation search added for <code>--remote-agent</code> sessions, with automatic reconnection of the summary stream</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/run-workflow</code> (<code>card-slash-tools</code>) — noted a read-only <code>conversation_id</code> property added on <code>agent()</code> handles to map child agents to their conversations</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted HTTP MCP server support added to the default single-process mode, and client-configured MCP servers now loading tools lazily by default</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--remote-agent</code> (<code>card-cli</code>) — noted the Permission Preset on the Remote Agent tab of <code>/config</code> consolidated to <code>proceed-in-sandbox</code> and <code>always-proceed</code></span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-25">Antigravity CLI v1.5.25 <span class="version-date">2026-12-05</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>AGY_CLI_GRAPHICS=kitty</code> (<code>card-env</code>) — renamed from <code>CLI_GRAPHICS</code> (now unread); added opt-in Kitty graphics passthrough inside tmux and expanded truecolor detection to 15 terminals</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted <code>agy plugin validate</code> now checking MCP server tool-name prefixes against length and character-set limits</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy plugin &lt;cmd&gt;</code> (<code>card-cli</code>) — noted <code>validate</code> now checking MCP server tool-name prefixes against length and character-set limits</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/swarm &lt;task&gt;</code> (<code>card-slash-tools</code>) — noted coordination reliability improved by rejecting unquoted placeholder <code>@mentions</code> and warning on unknown or inactive members</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted <code>autoReview</code> metadata added so ACP clients can distinguish auto-approved tool calls from escalated ones</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/projects</code> (<code>card-slash-tools</code>) — noted an optional Setup Script step added when creating or editing cloud projects in <code>--remote-agent</code> sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>PreToolUse</code> (<code>card-hooks</code>) — changed user and workspace hooks for this event to fail open on execution errors instead of blocking every matching tool call; safety gates must now exit 0 with an explicit deny decision</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-24">Antigravity CLI v1.5.24 <span class="version-date">2026-12-04</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/theme [scheme]</code> (<code>card-slash-core</code>) — new command that opens the Color Scheme picker with live preview, or switches directly with <code>/theme &lt;scheme&gt;</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--remote-agent</code> (<code>card-cli</code>) — noted voice dictation support added, and these sessions now routing all slash commands and skills through the remote agent</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>AGY_CLI_GRAPHICS=kitty</code> (<code>card-env</code>) — noted Kitty graphics protocol and 24-bit truecolor support added for the Rex terminal emulator</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>.agents/rules/*.md</code> (<code>card-skills</code>) — noted prompt-budget truncation now evicting lower-precedence global entries before workspace entries</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed non-strict CLI modes (default, accept-edits, auto) bypassing built-in protections on sensitive workspace paths, Ask rules, and <code>force_ask</code> hooks</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-23">Antigravity CLI v1.5.23 <span class="version-date">2026-12-03</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>lightColorScheme</code> (<code>card-settings</code>) — new row (with <code>darkColorScheme</code>) naming the schemes the new <code>adaptive</code> <code>colorScheme</code> switches between</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>colorScheme</code> (<code>card-settings</code>) — noted a new <code>adaptive</code> option that switches between Light and Dark schemes as the terminal background changes</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted support added for the standard ACP <code>session/fork</code> method, branching a conversation into a new session without replaying history</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>--remote-agent</code> (<code>card-cli</code>) — noted <code>!</code> bash mode added to these sessions, running commands in a fresh remote sandbox terminal</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted <code>agy plugin validate</code> now supporting Agent Plugins 1.1.0 manifests</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy plugin &lt;cmd&gt;</code> (<code>card-cli</code>) — noted <code>validate</code> now supporting Agent Plugins 1.1.0 manifests, including portable <code>hooks.json</code> files</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>editorMode</code> (<code>card-settings</code>) — noted this staying a directly editable row at <code>default</code>, opening a sub-page only when switched to <code>vim</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>.agents/rules/*.md</code> (<code>card-skills</code>) — noted these and standalone <code>AGENTS.md</code>/<code>GEMINI.md</code> files now reading optional frontmatter <code>description</code>/<code>summary</code> fields</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed permission prompts from a user Ask rule or <code>force_ask</code> hook saving persistent allow rules or broader targets than the single call</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-22">Antigravity CLI v1.5.22 <span class="version-date">2026-12-02</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agy usage</code> (<code>card-cli</code>) — new subcommand to check account quota from the shell without starting a conversation, matching <code>agy -p "/usage"</code> output formats</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>--sandbox</code> (<code>card-cli</code>) — fixed sandboxed shell commands failing to start when <code>read_file</code>/<code>write_file</code> permission rules use relative paths or unsupported glob/symlink patterns</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted the built-in <code>edit_file</code> tool now applying multiple non-overlapping edits atomically in one call</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-21">Antigravity CLI v1.5.21 <span class="version-date">2026-12-01</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/diff</code> (<code>card-slash-tools</code>) — noted mouse support added throughout — click tabs/files/lines, scroll by dragging, and drag to select and copy clean code</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>PostToolUse</code> (<code>card-hooks</code>) — noted support for returning <code>overwriteResult</code> from hooks for this event, letting hooks replace or redact tool output before the model sees it</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy</code> (<code>card-cli</code>) — noted startup and sign-in latency improved by fetching account data concurrently and reusing cached metadata</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>.agents/skills/&lt;name&gt;/SKILL.md</code> (<code>card-skills</code>) — noted versioned skill directories now loading only one version — stable, or the highest SemVer — instead of every subfolder as a separate skill</span></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </details>
+
+                <!-- November 2026 -->
+                <details class="month-group">
+                    <summary>November 2026 <span class="version-date">v1.5.0 – v1.5.20</span> <span class="month-count">21 releases</span></summary>
+                    <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-5-20">Antigravity CLI v1.5.20 <span class="version-date">2026-11-29</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/config</code> (<code>card-slash-core</code>) — noted multi-setting groups (Editor Mode, Voice) collapsing into summary rows that open a dedicated sub-page</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy conversations &lt;cmd&gt;</code> (<code>card-cli</code>) — noted a new <code>compact</code> subcommand that shrinks idle saved conversations by deduplicating turn metadata, keeping backups</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>customModelsConfig</code> (<code>card-settings</code>) — noted entries now accepting <code>xhigh</code> and <code>max</code> reasoning efforts via <code>--effort</code> and <code>thinkingLevel</code></span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-19">Antigravity CLI v1.5.19 <span class="version-date">2026-11-28</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Esc Esc</code> (<code>card-keys</code>) — new shortcut (empty prompt) that opens full-screen transcript mode — search with <code>/</code>, jump between prompts with <code>[</code>/<code>]</code>, and press <code>r</code> to rewind a prompt into the input box for editing</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agy conversations &lt;cmd&gt;</code> (<code>card-cli</code>) — new subcommand: <code>list</code> shows saved conversations and their disk usage, <code>clean</code> deletes old or oversized ones together with their subagents</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/rename &lt;name&gt;</code> (<code>card-slash-core</code>) — noted this now works before the first message, creating and naming an empty conversation</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/resume</code> (<code>card-slash-core</code>) — noted conversation search for Gemini API key sessions now matching conversation text, not just titles</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/tasks</code> (<code>card-slash-tools</code>) — noted sessions with running background tasks or subagents now resuming on their own instead of stalling, and backgrounding a command with Ctrl+B redrawing only that command's output</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-18">Antigravity CLI v1.5.18 <span class="version-date">2026-11-26</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed file permission rules and approval prompts not applying to files read or edited through <code>file:///</code> URIs</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — fixed plugins not loading on Windows when the workspace is on a different drive than the Antigravity configuration directory</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/remote-control [on/off]</code> (<code>card-slash-tools</code>) — fixed the browser view dropping blank lines when copying code, rendering LaTeX and shell variables incorrectly, and the model quota section spinning forever on load failure</span></li>
+                            </ul>
+                        </div>
+                        <div class="change-section">
+                            <h3 id="rel-1-5-17">Antigravity CLI v1.5.17 <span class="version-date">2026-11-25</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>Tab</code> (<code>card-keys</code>) — fixed this doing nothing when multiple commands shared what you typed, after navigating with ↑/↓, or right after a <code>plugin:</code> prefix; it now completes the highlighted command and closes the menu</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>altScreenMode</code> (<code>card-settings</code>) — noted mouse cursor placement and text selection inside the prompt box in this mode, with Vim Visual-mode interaction</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>altScreenMode</code> (<code>card-settings</code>) — fixed mouse-wheel scrolling and PgUp/PgDn/Shift+↑/Shift+↓ over an open bottom panel scrolling the conversation behind the panel instead of the panel itself</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/model</code> (<code>card-slash-core</code>) — noted the Orchestrator row running single-agent directly when Planner and Executor share a model and Effort, and bracketing the focused Effort choice</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/usage</code> (<code>card-slash-tools</code>) — noted quota refresh countdowns of 24 hours or longer now formatted in days, hours, and minutes</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/mcp</code> (<code>card-slash-tools</code>) — noted MCP OAuth sign-in now requesting <code>offline_access</code> so servers such as Vercel's issue refresh tokens</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed Gemini Enterprise and enterprise model-gateway sessions with non-workspace access allowed bypassing built-in protections on sensitive files such as <code>.git</code>, <code>.env</code>, and <code>mcp_config.json</code></span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>agy</code> (<code>card-cli</code>) — fixed long-running turns failing on a stale OAuth token past its one-hour expiry, and streaming responses discarding progress and restarting on a temporary model capacity error</span></li>
+                            </ul>
+                        </div>
                         <div class="change-section">
                             <h3 id="rel-1-5-16">Antigravity CLI v1.5.16 <span class="version-date">2026-11-24</span></h3>
                             <ul class="change-list">
@@ -918,6 +1092,10 @@
                     <li><span class="tag tag-fix">FIX</span><span class="entry"><span class="summary">Sync pipeline now sources settings keys from <code>docs/settings?tab=cli</code>, not <code>cli/reference</code></span></span> <button type="button" class="notes-btn" aria-expanded="false">+1</button><ul class="notes" hidden><li><code>cli/reference</code>'s "Configuration keys (settings.json)" section no longer lists keys inline; it now links to a CLI settings page, itself a hidden <code>role="tabpanel"</code> behind an "Antigravity CLI" tab — same hidden-panel shape as the changelog's product tabs. <code>sources.json</code> and <code>PIPELINE.md</code> now target it, which also confirmed <code>agentMode</code> as a settings key and promoted <code>queuedMessages</code> out of <code>unverified</code>.</li></ul></li>
                     <li><span class="tag tag-add">ADD</span><span class="entry"><code>SessionStart</code> (<code>card-hooks</code>) — a sixth hook event, documented at <code>docs/hooks</code> but missing from this placemat and from <code>PIPELINE.md</code>'s hardcoded five-event list until the 2026-11-04 sync found it</span></li>
                     <li><span class="tag tag-fix">FIX</span><span class="entry"><span class="summary">Marked <code>enableTelemetry</code> unverified as a <code>settings.json</code> key and removed it from the vendor inventory</span></span> <button type="button" class="notes-btn" aria-expanded="false">+1</button><ul class="notes" hidden><li>The 2026-11-06 re-fetch of <code>docs/settings?tab=cli</code> describes Enable Telemetry as saved with your account instead of in <code>settings.json</code>, unlike <code>useG1Credits</code>, <code>showTips</code>, and <code>showFeedbackSurvey</code> on the same page, which still show their <code>settings.json</code> key names; found while re-extracting the inventory for the 1.5.0/1.5.1 sync.</li></ul></li>
+                    <li><span class="tag tag-add">ADD</span><span class="entry"><code>/migrate-agent-settings</code> (<code>card-slash-tools</code>) — new row for a command found on <code>cli/reference</code>'s core slash command table during the 2026-12-15 re-extraction, absent from this placemat until now; discovers and migrates MCP servers, skills, slash commands, subagents, and instruction files from Claude Code, Codex, Cursor, and Gemini CLI into one Antigravity plugin</span></li>
+                    <li><span class="tag tag-fix">FIX</span><span class="entry"><span class="summary">Promoted five items out of <code>unverified</code> on the 2026-12-15 re-fetch</span></span> <button type="button" class="notes-btn" aria-expanded="false">+1</button><ul class="notes" hidden><li><code>cli/reference</code> now lists <code>/thinking [on|off]</code> and <code>/projects</code> in its core slash command table; <code>docs/settings?tab=cli</code> now documents <code>showThinking</code> and <code>orchestrator.planner</code>/<code>orchestrator.executor</code> directly; and <code>docs/skills</code> now documents <code>~/.agents/skills/</code>, noting <code>~/.gemini</code> skills take precedence on a name collision.</li></ul></li>
+                    <li><span class="tag tag-fix">FIX</span><span class="entry"><span class="summary">Promoted <code>plugins/&lt;name&gt;/auth.json</code> out of <code>unverified</code> and added <code>docs/build-plugins</code> as a source</span></span> <button type="button" class="notes-btn" aria-expanded="false">+1</button><ul class="notes" hidden><li>The 2026-12-15 sync found this file's "Plugin <code>auth.json</code> redirect allowlist" section on <code>docs/build-plugins</code>, confirming <code>additionalAllowedUnauthenticatedHTTPHosts</code>, a page not previously in <code>sources.json</code>.</li></ul></li>
+                    <li><span class="tag tag-fix">FIX</span><span class="entry"><span class="summary">Rewrote the <code>/codesearch</code> summary now that the command is a stub, not a removed listing</span></span> <button type="button" class="notes-btn" aria-expanded="false">+1</button><ul class="notes" hidden><li>The 1.5.28 release notes said only that <code>/codesearch</code>, <code>/cs</code>, and <code>/search</code> were dropped from <code>/help</code>, <code>/</code> autocomplete, and startup tips; the 2026-12-15 re-fetch of <code>cli/reference</code> confirms all three now print a removal notice instead of opening a search panel, so the row's summary is rewritten rather than extended with another note.</li></ul></li>
                 </ul>
             </div>
         </div>
