@@ -1,7 +1,44 @@
 {
- "generated": "2026-12-12",
- "latest": "v1.0.3",
+ "generated": "2026-12-14",
+ "latest": "v1.0.4",
  "releases": [
+  {
+   "version": "v1.0.4",
+   "label": "Hermes Agent v1.0.4",
+   "date": "2026-12-14",
+   "id": "rel-1-0-4",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "security.require_https_downloads",
+     "html": "<code>security.require_https_downloads</code> settings key — also refuses the plain-http package registry, failing a download with <code>refusing non-https url</code> instead of using it",
+     "row": "i-security-require-https-downloads"
+    },
+    {
+     "tag": "ADD",
+     "item": "plugins.auto_apply",
+     "html": "<code>plugins.auto_apply</code> settings key — catalog plugin re-pins now apply automatically on a schedule (<code>plugins.auto_update_check_hours</code>, default 24h); <code>hermes plugins auto-update off</code> turns it off",
+     "row": "i-plugins-auto-apply"
+    },
+    {
+     "tag": "CHG",
+     "item": "/compress",
+     "html": "<code>/compress</code> gains a Responses-API compaction trigger for models that use that API",
+     "row": "i-compress"
+    },
+    {
+     "tag": "CHG",
+     "item": "hermes config",
+     "html": "<code>hermes config</code> — a cross-process lock now serializes concurrent writes to <code>config.yaml</code>",
+     "row": "i-hermes-config"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.0.4 is a patch release rolling up about 146 merged PRs since v1.0.3, covering the desktop apps, Microsoft Store app, CLI, and Docker/Hermes Cloud; curated notes for this window ship with v1.1.0"
+    }
+   ]
+  },
   {
    "version": "v1.0.3",
    "label": "Hermes Agent v1.0.3",
