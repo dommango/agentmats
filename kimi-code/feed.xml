@@ -4,7 +4,14 @@
   <link href="https://dommango.github.io/agentmats/kimi-code/"/>
   <link rel="self" href="https://dommango.github.io/agentmats/kimi-code/feed.xml"/>
   <id>https://dommango.github.io/agentmats/kimi-code/</id>
-  <updated>2026-12-10T09:00:00Z</updated>
+  <updated>2026-12-15T09:00:00Z</updated>
+  <entry>
+    <title>Kimi Code v2.10.1 — 10 placemat changes</title>
+    <id>https://dommango.github.io/agentmats/kimi-code/changelog.html#rel-2-10-1</id>
+    <link href="https://dommango.github.io/agentmats/kimi-code/changelog.html#rel-2-10-1"/>
+    <updated>2026-12-15T09:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/compact&lt;/code&gt; &amp;mdash; sending it during a reply now schedules compaction for the end of the current turn, shown as a status row you can withdraw with Up Arrow or cancel with Esc&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;[watch]&lt;/code&gt; &amp;mdash; MCP servers added, updated, enabled, disabled, or removed during a session now apply automatically, announcing tool changes without &lt;code&gt;/reload&lt;/code&gt; or &lt;code&gt;/new&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;@&lt;/code&gt; &amp;mdash; file completion is now case-insensitive, with exact-case matches ranked first within the same tier&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;[image]&lt;/code&gt; &amp;mdash; pasted and uploaded images keep their original resolution in the session and are fitted to each model&amp;rsquo;s delivery channel only when a request is sent; the default inline cap also rose from 256 KB to 500 KB&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/compact&lt;/code&gt; &amp;mdash; the entire first user message is now kept intact during compaction, with later oversized messages summarized instead of fragmented&lt;/li&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;[[skills.config]]&lt;/code&gt; &amp;mdash; disable discovered skills by name or &lt;code&gt;SKILL.md&lt;/code&gt; path without editing or deleting them&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; &lt;code&gt;/compact&lt;/code&gt; &amp;mdash; fixed context compaction failing repeatedly or triggering unexpectedly&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; &lt;code&gt;[background]&lt;/code&gt; &amp;mdash; fixed background command output crashing detached processes with broken-pipe errors at exit, and tasks being terminated after 16 MiB of output&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; &lt;code&gt;mcp.json&lt;/code&gt; &amp;mdash; fixed certain MCP tools causing persistent session errors on resume&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; &lt;code&gt;tui_mode&lt;/code&gt; &amp;mdash; fixed styling on overly wide lines overflowing onto the next line in fullscreen mode&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Kimi Code v2.10.0 — 8 placemat changes</title>
     <id>https://dommango.github.io/agentmats/kimi-code/changelog.html#rel-2-10-0</id>
@@ -137,12 +144,5 @@
     <link href="https://dommango.github.io/agentmats/kimi-code/changelog.html#rel-2-3-3"/>
     <updated>2026-10-26T09:00:00Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/swarm&lt;/code&gt; &amp;mdash; turning swarm mode on now shows a high-usage warning&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; &lt;code&gt;AgentSwarm&lt;/code&gt; &amp;mdash; rejecting a call before any subagent starts (such as while swarm mode is off) no longer shows as a failed swarm; the agent now points to &lt;code&gt;/swarm&lt;/code&gt; instead&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;/model&lt;/code&gt; &amp;mdash; reworded the model switch confirmation prompts&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; swarm/goal start confirmation &amp;mdash; merged the two repeated permission-mode notice lines into one sentence each&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Kimi Code v2.3.2 — 2 placemat changes</title>
-    <id>https://dommango.github.io/agentmats/kimi-code/changelog.html#rel-2-3-2</id>
-    <link href="https://dommango.github.io/agentmats/kimi-code/changelog.html#rel-2-3-2"/>
-    <updated>2026-10-25T09:00:00Z</updated>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;Agent&lt;/code&gt; — handles tasks directly by default instead of proactively launching subagents; delegation now needs an explicit request in your message, &lt;code&gt;AGENTS.md&lt;/code&gt;, a skill, or an enabled multi-agent mode&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; &lt;code&gt;AgentSwarm&lt;/code&gt; — the agent can no longer launch it on its own; swarms now start only when swarm mode is turned on, so they&amp;rsquo;re unavailable in &lt;code&gt;kimi -p&lt;/code&gt; or ACP clients such as Zed&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

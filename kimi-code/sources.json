@@ -40,8 +40,8 @@
   ],
   "inventory": {
     "source": "https://moonshotai.github.io/kimi-code/en/reference/slash-commands.md, https://moonshotai.github.io/kimi-code/en/reference/kimi-command.md, https://moonshotai.github.io/kimi-code/en/reference/keyboard.md, https://moonshotai.github.io/kimi-code/en/configuration/config-files.md, https://moonshotai.github.io/kimi-code/en/configuration/env-vars.md, https://moonshotai.github.io/kimi-code/en/customization/hooks.md, https://moonshotai.github.io/kimi-code/en/customization/skills.md, https://moonshotai.github.io/kimi-code/en/guides/remote-environment.md, https://moonshotai.github.io/kimi-code/en/guides/interaction.md, https://moonshotai.github.io/kimi-code/en/guides/worktrees.md",
-    "fetched": "2026-12-07",
-    "note": "Extracted from the vendor's own reference/configuration/customization docs (raw .md). release-notes/changelog.md was used only to confirm the current release, never as a source of surface facts. 2026-12-07 re-check of config-files.md/env-vars.md found database.search and database.global_search (and their KIMI_CODE_SEARCH_WORKER / KIMI_CODE_GLOBAL_SEARCH env equivalents) now removed and ignored with a warning — dropped from the settings list below; only database.base remains live.",
+    "fetched": "2026-12-16",
+    "note": "Extracted from the vendor's own reference/configuration/customization docs (raw .md). release-notes/changelog.md was used only to confirm the current release, never as a source of surface facts. 2026-12-07 re-check of config-files.md/env-vars.md found database.search and database.global_search (and their KIMI_CODE_SEARCH_WORKER / KIMI_CODE_GLOBAL_SEARCH env equivalents) now removed and ignored with a warning — dropped from the settings list below; only database.base remains live. 2026-12-16 re-check for v2.10.1 added skills.config.name / skills.config.path / skills.config.enabled, confirmed against configuration/config-files.md's new `skills` section.",
     "slash": [
       "/login", "/logout", "/workspace", "/provider", "/model", "/secondary-model", "/subagent-model",
       "/settings", "/config", "/lab", "/experiments", "/experimental", "/permission", "/editor", "/theme",
@@ -103,6 +103,7 @@
       "permission.rules.decision", "permission.rules.scope", "permission.rules.pattern",
       "permission.rules.reason", "permission.dangerous_command_guard",
       "hooks.event", "hooks.matcher", "hooks.command", "hooks.timeout",
+      "skills.config.name", "skills.config.path", "skills.config.enabled",
       "theme", "render_latex", "disable_paste_burst", "cache_expiry_hint", "follow_up_behavior",
       "transcript.tool_call_density", "transcript.thinking",
       "disable_feedback_survey",

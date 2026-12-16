@@ -1,7 +1,65 @@
 {
- "generated": "2026-12-10",
- "latest": "v2.10.0",
+ "generated": "2026-12-15",
+ "latest": "v2.10.1",
  "releases": [
+  {
+   "version": "v2.10.1",
+   "label": "Kimi Code v2.10.1",
+   "date": "2026-12-15",
+   "id": "rel-2-10-1",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "/compact",
+     "html": "<code>/compact</code> &mdash; sending it during a reply now schedules compaction for the end of the current turn, shown as a status row you can withdraw with Up Arrow or cancel with Esc"
+    },
+    {
+     "tag": "CHG",
+     "item": "[watch]",
+     "html": "<code>[watch]</code> &mdash; MCP servers added, updated, enabled, disabled, or removed during a session now apply automatically, announcing tool changes without <code>/reload</code> or <code>/new</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "@",
+     "html": "<code>@</code> &mdash; file completion is now case-insensitive, with exact-case matches ranked first within the same tier"
+    },
+    {
+     "tag": "CHG",
+     "item": "[image]",
+     "html": "<code>[image]</code> &mdash; pasted and uploaded images keep their original resolution in the session and are fitted to each model&rsquo;s delivery channel only when a request is sent; the default inline cap also rose from 256 KB to 500 KB"
+    },
+    {
+     "tag": "CHG",
+     "item": "/compact",
+     "html": "<code>/compact</code> &mdash; the entire first user message is now kept intact during compaction, with later oversized messages summarized instead of fragmented"
+    },
+    {
+     "tag": "ADD",
+     "item": "[[skills.config]]",
+     "html": "<code>[[skills.config]]</code> &mdash; disable discovered skills by name or <code>SKILL.md</code> path without editing or deleting them"
+    },
+    {
+     "tag": "FIX",
+     "item": "/compact",
+     "html": "<code>/compact</code> &mdash; fixed context compaction failing repeatedly or triggering unexpectedly"
+    },
+    {
+     "tag": "FIX",
+     "item": "[background]",
+     "html": "<code>[background]</code> &mdash; fixed background command output crashing detached processes with broken-pipe errors at exit, and tasks being terminated after 16 MiB of output"
+    },
+    {
+     "tag": "FIX",
+     "item": "mcp.json",
+     "html": "<code>mcp.json</code> &mdash; fixed certain MCP tools causing persistent session errors on resume"
+    },
+    {
+     "tag": "FIX",
+     "item": "tui_mode",
+     "html": "<code>tui_mode</code> &mdash; fixed styling on overly wide lines overflowing onto the next line in fullscreen mode"
+    }
+   ]
+  },
   {
    "version": "v2.10.0",
    "label": "Kimi Code v2.10.0",

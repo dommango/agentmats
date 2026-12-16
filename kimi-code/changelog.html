@@ -163,8 +163,24 @@
                 <h3>Content / Kimi Code Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.9.0 – v2.10.0</span> <span class="month-count">3 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.9.0 – v2.10.1</span> <span class="month-count">4 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-10-1">Kimi Code v2.10.1 <span class="version-date">2026-12-15</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/compact</code> &mdash; sending it during a reply now schedules compaction for the end of the current turn, shown as a status row you can withdraw with Up Arrow or cancel with Esc</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>[watch]</code> &mdash; MCP servers added, updated, enabled, disabled, or removed during a session now apply automatically, announcing tool changes without <code>/reload</code> or <code>/new</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>@</code> &mdash; file completion is now case-insensitive, with exact-case matches ranked first within the same tier</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>[image]</code> &mdash; pasted and uploaded images keep their original resolution in the session and are fitted to each model&rsquo;s delivery channel only when a request is sent; the default inline cap also rose from 256 KB to 500 KB</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/compact</code> &mdash; the entire first user message is now kept intact during compaction, with later oversized messages summarized instead of fragmented</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>[[skills.config]]</code> &mdash; disable discovered skills by name or <code>SKILL.md</code> path without editing or deleting them</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/compact</code> &mdash; fixed context compaction failing repeatedly or triggering unexpectedly</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>[background]</code> &mdash; fixed background command output crashing detached processes with broken-pipe errors at exit, and tasks being terminated after 16 MiB of output</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>mcp.json</code> &mdash; fixed certain MCP tools causing persistent session errors on resume</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>tui_mode</code> &mdash; fixed styling on overly wide lines overflowing onto the next line in fullscreen mode</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-10-0">Kimi Code v2.10.0 <span class="version-date">2026-12-10</span></h3>
