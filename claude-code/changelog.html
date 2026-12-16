@@ -163,8 +163,24 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.347</span> <span class="month-count">10 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.348</span> <span class="month-count">11 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-348">CC v2.1.348 <span class="version-date">2026-12-15</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</code> — set it so <code>claude -p</code> restores a damaged <code>~/.claude.json</code> from its newest backup and keeps running, instead of exiting; changes since that backup are lost</span></li>
+                                <li data-row="i-userpromptsubmit"><span class="tag tag-add">ADD</span><span class="entry"><code>attachments</code> — new <code>UserPromptSubmit</code> hook input field: images and documents sent with the prompt, each with a <code>type</code> and, for a saved image, a <code>file_path</code>; noted on the existing row</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Shift Left</code> (fullscreen) — at an empty prompt, shows a cursor to select text from</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Ctrl ]</code> (fullscreen) — opens the link under the selection cursor</span></li>
+                                <li data-row="i-code-review-level-pr"><span class="tag tag-change">CHG</span><span class="entry"><code>/code-review [level] [pr#]</code> — on Opus 5.5 and Fable, below max effort, Nit and Pre-existing findings are now left out instead of just labeled, and the review looks harder for missed bugs; <code>--include-nits</code> or <code>--include-pre-existing</code> shows them anyway; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>.../memory/MEMORY.md</code> — auto memory is no longer presented to Claude as instructions it must follow exactly; put strict rules in <code>CLAUDE.md</code> instead; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>"$defaults"</code> (autoMode) — the prompt after auto mode blocks a command can now allow it for the session even when it uses pipes or <code>&amp;&amp;</code>, not just once; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/logout</code> — in a container that mounts <code>.credentials.json</code>, now also signs out the host and erases its saved plugin secrets; noted on the existing row</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>axScreenReader</code> — permission prompts gain a note field in screen reader mode; select an option, then press Tab to reach it; noted on the existing row</span></li>
+                                <li data-row="i-otel-log-user-prompts"><span class="tag tag-change">CHG</span><span class="entry"><code>OTEL_LOG_TOOL_DETAILS</code> — signed in to Claude, also names third-party plugins and their skills on cost, token and API request data; set it to <code>0</code> to keep those names out; noted on the existing row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-347">CC v2.1.347 <span class="version-date">2026-12-14</span></h3>
