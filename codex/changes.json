@@ -1,7 +1,76 @@
 {
- "generated": "2026-12-11",
- "latest": "v0.177.1",
+ "generated": "2026-12-15",
+ "latest": "v0.178.0",
  "releases": [
+  {
+   "version": "v0.178.0",
+   "label": "Codex CLI v0.178.0",
+   "date": "2026-12-15",
+   "id": "rel-0-178-0",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "/persistent",
+     "html": "<code>/persistent</code> (<code>card-slash-core</code>) — toggles Persistent mode for the current chat"
+    },
+    {
+     "tag": "CHG",
+     "item": "Tab",
+     "html": "<code>Tab</code> (<code>card-keys</code>) — steers the current turn directly, in supported chats, even while a Persistent turn sleeps"
+    },
+    {
+     "tag": "CHG",
+     "item": "/goal",
+     "html": "<code>/goal</code> (<code>card-slash-core</code>) — can be run alone, in supported chats, then sends your next message as the task"
+    },
+    {
+     "tag": "CHG",
+     "item": "/statusline",
+     "html": "<code>/statusline</code> (<code>card-keys</code>) — choosing a custom MCP footer in local chats no longer needs an experimental setting or a restart"
+    },
+    {
+     "tag": "CHG",
+     "item": "tui_extensions_statusline",
+     "html": "<code>tui_extensions_statusline</code> (<code>card-settings</code>) — release notes: no longer needed to choose a custom MCP footer from <code>/statusline</code> in local chats; still <code>unverified</code>",
+     "row": "i-tui-extensions-statusline"
+    },
+    {
+     "tag": "CHG",
+     "item": "/status",
+     "html": "<code>/status</code> (<code>card-slash-core</code>) — shows monthly spending for supported providers and gateways, warning at 70% and 85% of the limit"
+    },
+    {
+     "tag": "FIX",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — <code>resume</code>/<code>fork</code> retain the saved model, provider and reasoning effort, and append piped input to an explicit prompt"
+    },
+    {
+     "tag": "FIX",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — waits for an active goal's follow-up turns to finish before returning the final answer"
+    },
+    {
+     "tag": "CHG",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — <code>--json</code> also reports tool calls, hook prompts and subagent activity it previously missed, and labels warnings separately from errors"
+    },
+    {
+     "tag": "FIX",
+     "item": "approval_policy",
+     "html": "<code>approval_policy</code> (<code>card-settings</code>) — switching, resuming or forking chats now also preserves workspace folders, and queued prompts hold until a permission change is confirmed after reconnecting"
+    },
+    {
+     "tag": "FIX",
+     "item": "sandbox_workspace_write.writable_roots",
+     "html": "<code>sandbox_workspace_write.writable_roots</code> (<code>card-settings</code>) — Linux and macOS sandboxes keep protected workspace metadata read-only when writable folders overlap it"
+    },
+    {
+     "tag": "FIX",
+     "item": "mcp_servers.<id>.command",
+     "html": "<code>mcp_servers.&lt;id&gt;.command</code> (<code>card-settings</code>) — on Unix, Codex now stops child processes left behind by a local server during shutdown or after a failed startup"
+    }
+   ]
+  },
   {
    "version": "v0.177.1",
    "label": "Codex CLI v0.176.0–v0.177.1",
