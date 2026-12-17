@@ -1,7 +1,61 @@
 {
- "generated": "2026-12-15",
- "latest": "v2.1.348",
+ "generated": "2026-12-16",
+ "latest": "v2.1.349",
  "releases": [
+  {
+   "version": "v2.1.349",
+   "label": "CC v2.1.349",
+   "date": "2026-12-16",
+   "id": "rel-2-1-349",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1",
+     "html": "<code>CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1</code> — opt-in beta: subscribe to an event an MCP server offers, such as a finished build, and Claude starts working when it arrives"
+    },
+    {
+     "tag": "ADD",
+     "item": "Claude Platform",
+     "html": "<code>Claude Platform</code> (built-in plugin) — searches the Claude API docs as you build, in interactive terminal sessions on Pro, Max, and Ultra; turn it off in <code>/plugin</code>"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_WEB_SEARCH_MODEL",
+     "html": "<code>CLAUDE_CODE_WEB_SEARCH_MODEL</code> — choose the model that runs WebSearch searches and summarizes the results in local sessions"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS",
+     "html": "<code>CLAUDE_CODE_DISABLE_BACKGROUND_TASKS</code> — given its first placemat row: removes the <code>run_in_background</code> parameter and Ctrl B, and stops Claude Code moving subagents, long MCP tool calls, and timed-out shell commands to the background on its own"
+    },
+    {
+     "tag": "ADD",
+     "item": "Ctrl X O",
+     "html": "<code>Ctrl X O</code> / <code>Ctrl X Y</code> — on the sandbox's new network-denied card, allow a blocked site once this session or always, and Claude retries"
+    },
+    {
+     "tag": "ADD",
+     "item": "/design-sync [hint]",
+     "html": "<code>/design-sync [hint]</code> — given its first placemat row: publishes your repo's React design system to claude.ai as a Design System artifact; now the only way to do so, since standalone Claude Design has closed and <code>/design-login</code>, <code>/design consent</code>, and <code>/design revoke</code> are removed"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS",
+     "html": "<code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS</code> — default raised from 20 to 64, or 32 with 4 GB of memory or less; noted on the existing row",
+     "row": "i-claude-code-max-concurrent-subagents"
+    },
+    {
+     "tag": "CHG",
+     "item": "PostToolUse",
+     "html": "<code>PostToolUse</code> — a command with a long <code>sleep</code> that moves to the background now gives this hook little or no output; <code>CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1</code> avoids this but turns off all background tasks; noted on the existing row"
+    },
+    {
+     "tag": "CHG",
+     "item": "extraKnownMarketplaces",
+     "html": "<code>extraKnownMarketplaces</code> — interactive sessions now stop loading an uninstalled plugin from a project's <code>enabledPlugins</code> once the project's own marketplaces here are set up, and startup stops downloading a plugin from your own <code>enabledPlugins</code> when only the project declares its marketplace here or sets custom environment variables; noted on the existing row"
+    }
+   ]
+  },
   {
    "version": "v2.1.348",
    "label": "CC v2.1.348",
