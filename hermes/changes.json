@@ -16,7 +16,7 @@
     {
      "tag": "FIX",
      "item": null,
-     "html": "A gateway timeout message now names what didn&rsquo;t respond instead of showing an internal method name"
+     "html": "A gateway timeout message now names what didn't respond instead of showing an internal method name"
     },
     {
      "tag": "CHG",

@@ -10,7 +10,7 @@
     <id>https://dommango.github.io/agentmats/hermes/changelog.html#rel-1-0-6</id>
     <link href="https://dommango.github.io/agentmats/hermes/changelog.html#rel-1-0-6"/>
     <updated>2026-12-16T09:00:00Z</updated>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; A chat shrinks inline images before retrying, instead of resetting the session, when a provider rejects an oversized request&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; A gateway timeout message now names what didn&amp;rsquo;t respond instead of showing an internal method name&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; v1.0.6 is a patch release rolling up 246 non-merge commits since v1.0.5, covering the desktop apps, CLI, Docker and Hermes Cloud; curated notes for this window ship with v1.1.0&lt;/li&gt;&lt;/ul&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; A chat shrinks inline images before retrying, instead of resetting the session, when a provider rejects an oversized request&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; A gateway timeout message now names what didn't respond instead of showing an internal method name&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; v1.0.6 is a patch release rolling up 246 non-merge commits since v1.0.5, covering the desktop apps, CLI, Docker and Hermes Cloud; curated notes for this window ship with v1.1.0&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Hermes Agent v1.0.5 — 1 placemat change</title>
