@@ -1,7 +1,43 @@
 {
- "generated": "2026-12-14",
- "latest": "v1.0.4",
+ "generated": "2026-12-16",
+ "latest": "v1.0.6",
  "releases": [
+  {
+   "version": "v1.0.6",
+   "label": "Hermes Agent v1.0.6",
+   "date": "2026-12-16",
+   "id": "rel-1-0-6",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "A chat shrinks inline images before retrying, instead of resetting the session, when a provider rejects an oversized request"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "A gateway timeout message now names what didn&rsquo;t respond instead of showing an internal method name"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.0.6 is a patch release rolling up 246 non-merge commits since v1.0.5, covering the desktop apps, CLI, Docker and Hermes Cloud; curated notes for this window ship with v1.1.0"
+    }
+   ]
+  },
+  {
+   "version": "v1.0.5",
+   "label": "Hermes Agent v1.0.5",
+   "date": "2026-12-16",
+   "id": "rel-1-0-5",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.0.5 is a patch release rolling up about 358 merged PRs since v1.0.4, covering the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud; its own notes cover Desktop, Hermes Cloud and media-generation surface outside this placemat's CLI/TUI coding scope, with curated notes for this window shipping with v1.1.0"
+    }
+   ]
+  },
   {
    "version": "v1.0.4",
    "label": "Hermes Agent v1.0.4",
