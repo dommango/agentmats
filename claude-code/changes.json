@@ -1,7 +1,112 @@
 {
- "generated": "2026-12-16",
- "latest": "v2.1.349",
+ "generated": "2026-12-17",
+ "latest": "v2.1.352",
  "releases": [
+  {
+   "version": "v2.1.352",
+   "label": "CC v2.1.352",
+   "date": "2026-12-17",
+   "id": "rel-2-1-352",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "pluginRedirects",
+     "html": "<code>pluginRedirects</code> — managed setting: move users from a plugin to a vetted copy in an organization marketplace, keeping its enabled state and non-secret options"
+    },
+    {
+     "tag": "ADD",
+     "item": "sandbox.network.allowLocalPorts",
+     "html": "<code>sandbox.network.allowLocalPorts</code> — let sandboxed commands on macOS connect to specific localhost ports"
+    },
+    {
+     "tag": "ADD",
+     "item": "ANTHROPIC_DEFAULT_OPUS_MODEL",
+     "html": "<code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> / <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> — given their first placemat row: the model ID the <code>opus</code> or <code>sonnet</code> alias, and <code>opusplan</code>, resolves to; set either to stay on an older Opus or Sonnet after a Claude apps gateway's default model changes"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CONFIG_DIR",
+     "html": "<code>CLAUDE_CONFIG_DIR</code> — given its first placemat row: override the configuration directory; a new startup warning fires when it starts with <code>~</code>, since that isn't expanded"
+    },
+    {
+     "tag": "ADD",
+     "item": "OTEL_LOG_TOOL_NAMES",
+     "html": "<code>OTEL_LOG_TOOL_NAMES</code> — log MCP, skill and plugin names, without tool inputs, on OpenTelemetry's <code>tool</code>, <code>skill_activated</code> and <code>plugin_loaded</code> events"
+    },
+    {
+     "tag": "CHG",
+     "item": "/code-review --stack",
+     "html": "<code>/code-review --stack</code> — reviews a branch and those it is stacked on in one run, with findings grouped by branch; with <code>--comment</code>, each finding goes to its own branch's pull request. The existing Opus 5.5/Fable note was also rewritten to say it applies in <code>claude -p</code> and VS Code specifically; noted on the existing row",
+     "row": "i-code-review-level-pr"
+    },
+    {
+     "tag": "CHG",
+     "item": "Tool(param:value)",
+     "html": "<code>Tool(param:value)</code> — settings files now also support deny and ask rules on one parameter of an MCP tool, such as <code>mcp__github__create_pull_request(repo:acme*)</code>; noted on the existing row",
+     "row": "i-tool-param-value"
+    },
+    {
+     "tag": "CHG",
+     "item": "/diff",
+     "html": "<code>/diff</code> — gains a tab per session repository, such as one added with <code>/add-dir</code>, and now works in a session started in a folder that holds several repositories; noted on the existing row",
+     "row": "i-diff"
+    },
+    {
+     "tag": "CHG",
+     "item": "/fast [on/off]",
+     "html": "<code>/fast [on/off]</code> — added on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable, falling back to standard speed if refused; noted on the existing row",
+     "row": "i-fast-on-off"
+    },
+    {
+     "tag": "CHG",
+     "item": "/claude-api",
+     "html": "<code>/claude-api</code> — in Rust projects, now uses the Anthropic SDK for Rust instead of suggesting cURL; noted on the existing row",
+     "row": "i-claude-api"
+    },
+    {
+     "tag": "CHG",
+     "item": "/doctor",
+     "html": "<code>/doctor</code> — warns, alongside <code>claude doctor</code>, when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files; noted on the existing row",
+     "row": "i-doctor"
+    },
+    {
+     "tag": "CHG",
+     "item": "wheelScrollAccelerationEnabled",
+     "html": "<code>wheelScrollAccelerationEnabled</code> — off by default in Terminal.app, Ghostty and Rex; set to <code>true</code> to turn it back on there; noted on the existing row",
+     "row": "i-wheelscrollaccelerationenabled"
+    },
+    {
+     "tag": "CHG",
+     "item": "claude ultrareview [target]",
+     "html": "<code>claude ultrareview [target]</code> — the folder-trust question, when asked, is now a menu that starts on No, in both this command and <code>claude remote-control</code>; noted on the existing row",
+     "row": "i-claude-ultrareview-target"
+    },
+    {
+     "tag": "CHG",
+     "item": "autoCompactWindow",
+     "html": "<code>autoCompactWindow</code> — in Claude Desktop's Claude tab on third-party providers, auto-compact now defaults to a 500K window on Sonnet 5.5 and Haiku 5.5 instead of 1M; this setting can still override it; noted on the existing row",
+     "row": "i-autocompactwindow"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1",
+     "html": "<code>CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1</code> — its event subscriptions no longer end after 30 minutes in Remote Control, VS Code and Claude Desktop sessions; noted on the existing row",
+     "row": "i-claude-code-experimental-mcp-events-1"
+    },
+    {
+     "tag": "CHG",
+     "item": "PostToolUse",
+     "html": "<code>PostToolUse</code> — a command that moves to the background, including one over a minute old when a subagent has a message on Bedrock, Vertex, Foundry, or with telemetry off, now gets an empty success with no output; <code>CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1</code> avoids this but turns off all background tasks; noted on the existing row",
+     "row": "i-pretooluse"
+    },
+    {
+     "tag": "FIX",
+     "item": "PreToolUse",
+     "html": "<code>PreToolUse</code> — a managed-settings hook's <code>updatedInput</code> naming a field the tool doesn't have no longer wrongly refuses the built-in tool call; the field is dropped as usual; noted on the existing row",
+     "row": "i-pretooluse"
+    }
+   ]
+  },
   {
    "version": "v2.1.349",
    "label": "CC v2.1.349",
