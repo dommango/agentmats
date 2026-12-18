@@ -163,8 +163,24 @@
                 <h3>Content / Codex CLI Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.178.0</span> <span class="month-count">8 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.179.0</span> <span class="month-count">9 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-179-0">Codex CLI v0.179.0 <span class="version-date">2026-12-17</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/tui</code> (<code>card-keys</code>) — adds a <code>Ctrl+X o</code> shortcut that hides both sidebars and focuses the conversation without losing the draft, lets vim-style motions copy transcript text with <code>Enter</code> opening links in select mode, and lets individual commands expand within grouped transcript entries</span></li>
+                                <li data-row="i-codex-agents"><span class="tag tag-change">CHG</span><span class="entry"><code>codex agents</code> (<code>card-cli</code>) — Cloud tasks can now be pinned here too, falling back to device-local pins when shared pin sections are unavailable</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>features.tui_workspace</code> (<code>card-settings</code>) — files in this sidebar can be opened and revealed in the desktop file manager, on macOS and Linux</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>approval_policy</code> (<code>card-settings</code>) — retrying a sandboxed command without sandbox restrictions now requires separate approval</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>sandbox_mode</code> (<code>card-settings</code>) — <code>read-only</code> restrictions now still apply when a directory is accessed through a symlink</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>mcp_servers.&lt;id&gt;.url</code> (<code>card-settings</code>) — tools from an HTTP MCP server now come back on later turns after a temporary startup failure, instead of staying missing</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/mcp</code> (<code>card-slash-tools</code>) — <code>login</code> now autocompletes configured server names</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — mouse-wheel scrolling now works even when TUI mouse capture is disabled</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — pasting a PNG-only clipboard image now works under WSL</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — duplicate or incomplete replies no longer appear after reconnecting to a Cloud thread</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-0-178-0">Codex CLI v0.178.0 <span class="version-date">2026-12-15</span></h3>
