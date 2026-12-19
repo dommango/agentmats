@@ -1,7 +1,92 @@
 {
- "generated": "2026-12-17",
- "latest": "v2.1.352",
+ "generated": "2026-12-18",
+ "latest": "v2.1.353",
  "releases": [
+  {
+   "version": "v2.1.353",
+   "label": "CC v2.1.353",
+   "date": "2026-12-18",
+   "id": "rel-2-1-353",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "Ctrl X D",
+     "html": "<code>Ctrl X D</code> — on a blocked-site or blocked-command card, deny it and show the next prompt"
+    },
+    {
+     "tag": "ADD",
+     "item": "/background [prompt]",
+     "html": "<code>/background [prompt]</code> — given its first placemat row (real command since commands.md, alias <code>/bg</code>): detach the session to run as a background agent and free the terminal; now also asks first when a running sandboxed command would lose its network access by moving to the background"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_IMAGE_THUMBNAILS=0",
+     "html": "<code>CLAUDE_CODE_IMAGE_THUMBNAILS=0</code> — turn off clickable image thumbnails in the fullscreen transcript in Ghostty and kitty (not on third-party providers)"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_DIM_BEHIND_DIALOGS=0",
+     "html": "<code>CLAUDE_CODE_DIM_BEHIND_DIALOGS=0</code> — turn off dimming the transcript behind dialogs such as <code>/model</code> in fullscreen (not on third-party providers)"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0",
+     "html": "<code>CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0</code> — turn off showing invisible characters as <code>U+</code> codes, which copied text otherwise includes (not on third-party providers)"
+    },
+    {
+     "tag": "ADD",
+     "item": "claude self-hosted-agent-proxy",
+     "html": "<code>claude self-hosted-agent-proxy</code> — public beta (Linux): run Claude Tag configurations on self-hosted environments"
+    },
+    {
+     "tag": "ADD",
+     "item": "claude self-hosted-runner --hide-token-from-sandbox",
+     "html": "<code>claude self-hosted-runner --hide-token-from-sandbox</code> — gives commands in the Bash sandbox a stand-in for the session token (not on Windows)"
+    },
+    {
+     "tag": "CHG",
+     "item": "\"$defaults\"",
+     "html": "<code>\"$defaults\"</code> (autoMode) — auto mode now shows Claude the block rules from <code>permissions.deny</code>, <code>autoMode.soft_deny</code> and <code>autoMode.hard_deny</code> on every provider, so it runs into them less often; noted on the existing row",
+     "row": "i-defaults"
+    },
+    {
+     "tag": "CHG",
+     "item": "sandbox.autoAllowBashIfSandboxed",
+     "html": "<code>sandbox.autoAllowBashIfSandboxed</code> — Claude Code now asks for approval when a gateway's managed settings turn it on; noted on the existing row",
+     "row": "i-sandbox-autoallowbashifsandboxed"
+    },
+    {
+     "tag": "CHG",
+     "item": "disableDirectMcpSkills",
+     "html": "<code>disableDirectMcpSkills</code> — skills from MCP servers left beta and became generally available; the row's summary dropped the now-stale \"(beta)\" qualifier, with a note on what changed",
+     "row": "i-disabledirectmcpskills"
+    },
+    {
+     "tag": "CHG",
+     "item": "server:skill",
+     "html": "<code>server:skill</code> — dropped the now-stale \"(beta)\" qualifier now that skills from MCP servers are generally available",
+     "row": "i-server-skill"
+    },
+    {
+     "tag": "CHG",
+     "item": "onFailure: \"block\"",
+     "html": "<code>onFailure: \"block\"</code> (hook field) — an <code>mcp_tool</code> hook now also blocks the action by default if its server's connection or session is lost; set <code>onFailure: \"continue\"</code> to let it go ahead anyway; noted on the existing row",
+     "row": "i-onfailure-block"
+    },
+    {
+     "tag": "CHG",
+     "item": "/mcp",
+     "html": "<code>/mcp</code> — after finishing an MCP sign-in from a link Claude Code gives you, it now asks you to confirm, starting on No; a session that can't ask is sent here instead; noted on the existing row",
+     "row": "i-mcp"
+    },
+    {
+     "tag": "CHG",
+     "item": "/claude-api",
+     "html": "<code>/claude-api</code> — adds guides for Managed Agents in C# and for batches and files in Ruby and Rust; noted on the existing row",
+     "row": "i-claude-api"
+    }
+   ]
+  },
   {
    "version": "v2.1.352",
    "label": "CC v2.1.352",
