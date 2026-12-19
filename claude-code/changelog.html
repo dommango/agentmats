@@ -163,8 +163,28 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.352</span> <span class="month-count">13 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.353</span> <span class="month-count">14 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-353">CC v2.1.353 <span class="version-date">2026-12-18</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Ctrl X D</code> — on a blocked-site or blocked-command card, deny it and show the next prompt</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/background [prompt]</code> — given its first placemat row (real command since commands.md, alias <code>/bg</code>): detach the session to run as a background agent and free the terminal; now also asks first when a running sandboxed command would lose its network access by moving to the background</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_IMAGE_THUMBNAILS=0</code> — turn off clickable image thumbnails in the fullscreen transcript in Ghostty and kitty (not on third-party providers)</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_DIM_BEHIND_DIALOGS=0</code> — turn off dimming the transcript behind dialogs such as <code>/model</code> in fullscreen (not on third-party providers)</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0</code> — turn off showing invisible characters as <code>U+</code> codes, which copied text otherwise includes (not on third-party providers)</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>claude self-hosted-agent-proxy</code> — public beta (Linux): run Claude Tag configurations on self-hosted environments</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>claude self-hosted-runner --hide-token-from-sandbox</code> — gives commands in the Bash sandbox a stand-in for the session token (not on Windows)</span></li>
+                                <li data-row="i-defaults"><span class="tag tag-change">CHG</span><span class="entry"><code>"$defaults"</code> (autoMode) — auto mode now shows Claude the block rules from <code>permissions.deny</code>, <code>autoMode.soft_deny</code> and <code>autoMode.hard_deny</code> on every provider, so it runs into them less often; noted on the existing row</span></li>
+                                <li data-row="i-sandbox-autoallowbashifsandboxed"><span class="tag tag-change">CHG</span><span class="entry"><code>sandbox.autoAllowBashIfSandboxed</code> — Claude Code now asks for approval when a gateway's managed settings turn it on; noted on the existing row</span></li>
+                                <li data-row="i-disabledirectmcpskills"><span class="tag tag-change">CHG</span><span class="entry"><code>disableDirectMcpSkills</code> — skills from MCP servers left beta and became generally available; the row's summary dropped the now-stale "(beta)" qualifier, with a note on what changed</span></li>
+                                <li data-row="i-server-skill"><span class="tag tag-change">CHG</span><span class="entry"><code>server:skill</code> — dropped the now-stale "(beta)" qualifier now that skills from MCP servers are generally available</span></li>
+                                <li data-row="i-onfailure-block"><span class="tag tag-change">CHG</span><span class="entry"><code>onFailure: "block"</code> (hook field) — an <code>mcp_tool</code> hook now also blocks the action by default if its server's connection or session is lost; set <code>onFailure: "continue"</code> to let it go ahead anyway; noted on the existing row</span></li>
+                                <li data-row="i-mcp"><span class="tag tag-change">CHG</span><span class="entry"><code>/mcp</code> — after finishing an MCP sign-in from a link Claude Code gives you, it now asks you to confirm, starting on No; a session that can't ask is sent here instead; noted on the existing row</span></li>
+                                <li data-row="i-claude-api"><span class="tag tag-change">CHG</span><span class="entry"><code>/claude-api</code> — adds guides for Managed Agents in C# and for batches and files in Ruby and Rust; noted on the existing row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-352">CC v2.1.352 <span class="version-date">2026-12-17</span></h3>
