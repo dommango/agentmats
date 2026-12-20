@@ -4,7 +4,14 @@
   <link href="https://dommango.github.io/agentmats/hermes/"/>
   <link rel="self" href="https://dommango.github.io/agentmats/hermes/feed.xml"/>
   <id>https://dommango.github.io/agentmats/hermes/</id>
-  <updated>2026-12-16T09:00:00Z</updated>
+  <updated>2026-12-20T09:00:00Z</updated>
+  <entry>
+    <title>Hermes Agent v1.0.8 — 3 placemat changes</title>
+    <id>https://dommango.github.io/agentmats/hermes/changelog.html#rel-1-0-8</id>
+    <link href="https://dommango.github.io/agentmats/hermes/changelog.html#rel-1-0-8"/>
+    <updated>2026-12-20T09:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;--jitter-seconds &amp;lt;N&amp;gt;&lt;/code&gt; (or a job's &lt;code&gt;jitter_seconds&lt;/code&gt; field) delays a scheduled run by up to that many random seconds, so jobs sharing a schedule don't all fire at once&lt;/li&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; A shell hook's &lt;code&gt;async_rewake: true&lt;/code&gt; runs it in the background and starts a new turn in its session — even an idle one — on exit code 2, bounded by &lt;code&gt;max_consecutive_wakes&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; v1.0.8 is a patch release rolling up 416 merged PRs since v1.0.7, covering the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud. Its own notes also describe custom accent colors and Desktop background tinting, copying agents to a Cloud machine, and distinct webhook event queuing — all outside this placemat's CLI/TUI coding scope. Curated notes for this window ship with v1.1.0&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Hermes Agent v1.0.6 — 3 placemat changes</title>
     <id>https://dommango.github.io/agentmats/hermes/changelog.html#rel-1-0-6</id>
@@ -137,12 +144,5 @@
     <link href="https://dommango.github.io/agentmats/hermes/changelog.html#rel-0-22-3"/>
     <updated>2026-10-21T09:00:00Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;ADD&lt;/b&gt; &lt;code&gt;hermes plugins&lt;/code&gt; — &lt;code&gt;update &amp;lt;name&amp;gt;&lt;/code&gt; re-pins that catalog install to the reviewed SHA; omitting the name updates everything installed (&lt;code&gt;--yes&lt;/code&gt; skips confirmation)&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; MCP tool calls now show live progress notifications in the CLI/TUI while a long-running call is in flight&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; The local runtime adds Nemotron 3.5 Bolt model support and single-slot DFlash draft decoding&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Hermes Agent v0.22.2 — 3 placemat changes</title>
-    <id>https://dommango.github.io/agentmats/hermes/changelog.html#rel-0-22-2</id>
-    <link href="https://dommango.github.io/agentmats/hermes/changelog.html#rel-0-22-2"/>
-    <updated>2026-10-15T09:00:00Z</updated>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; v0.22.2 replaces v0.22.1, which was built from the wrong commit and shipped unreleased gateway work; a session that ran under the v0.22.1 gateway can't be deleted from v0.22.2 (known issue)&lt;/li&gt;&lt;li&gt;&lt;b&gt;FIX&lt;/b&gt; A supervised gateway (systemd, launchd or Docker) could refuse to start after a reboot because of a stale recorded process ID&lt;/li&gt;&lt;li&gt;&lt;b&gt;CHG&lt;/b&gt; Long local-model turns on laptops get clearer progress display, sleep-aware stall timers, retry handling after server recovery, and corrected memory sizing on Windows unified-memory machines&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
