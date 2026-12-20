@@ -23,7 +23,7 @@
     {
      "tag": "CHG",
      "item": null,
-     "html": "v1.0.8 is a patch release rolling up 416 merged PRs since v1.0.7, covering the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud; its own notes also describe custom accent colors and Desktop background tinting, copying agents to a Cloud machine, and distinct webhook event queuing, all outside this placemat's CLI/TUI coding scope, with curated notes for this window shipping with v1.1.0"
+     "html": "v1.0.8 is a patch release rolling up 416 merged PRs since v1.0.7, covering the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud. Its own notes also describe custom accent colors and Desktop background tinting, copying agents to a Cloud machine, and distinct webhook event queuing — all outside this placemat's CLI/TUI coding scope. Curated notes for this window ship with v1.1.0"
     }
    ]
   },
