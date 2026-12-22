@@ -292,5 +292,5 @@ checks a PR must pass, and the workflow. [SECURITY.md](SECURITY.md) and
 - Hand-edit `changes.json` or `feed.xml`
 - Use vendor logos or imply endorsement — text wordmarks and a disclaimer only
 - Write `class="new"` into any `index.html`
-- Read or write the Claude Code placemat's unprefixed localStorage keys
+- Read or write the legacy unprefixed localStorage keys, except in the existing one-time migration
 - Poll PyPI for Hermes, `/releases/latest` for Codex, or `/zh/` docs for Kimi
