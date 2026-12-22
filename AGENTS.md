@@ -111,8 +111,9 @@ deliberately:
 `<agent>` comes from `<html data-agent="…">`; `shared/placemat.js` derives the
 key names, so a page gets the right keys just by declaring its agent.
 
-**The Claude Code placemat owns the unprefixed `placemat-seen-version` and
-`placemat-collapsed` — never read or write those from this repo.** The hub
+**The unprefixed `placemat-seen-version` and `placemat-collapsed` keys are legacy —
+never read or write them from any page.** The one exception is the one-time migration in
+`shared/placemat.js`, which moves old Claude Code visitors to the `pm-claude-code-*` keys. The hub
 never writes any seen-marker at all (D7): only a placemat page marks itself
 seen, so "N new since your last visit" stays true until you actually visit.
 
