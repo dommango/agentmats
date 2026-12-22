@@ -163,8 +163,29 @@
                 <h3>Content / CC Release Updates</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.353</span> <span class="month-count">14 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v2.1.334 – v2.1.355</span> <span class="month-count">15 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-2-1-354">CC v2.1.354 <span class="version-date">2026-12-21</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>sandbox.filesystem.ask</code> — list paths sandboxed commands can't use until you approve them</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>forceLoginOrgUUID</code> — given its first placemat row: pin claude.ai logins to your organization; only managed settings enforce it</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>CLAUDE_CODE_HORIZONTAL_SCROLL=0</code> — turn off mouse horizontal scrolling for wide tables and code blocks in fullscreen, wrapping them instead (not on third-party providers)</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Shift Up</code> / <code>Shift Down</code> — set effort directly, on cloud sessions with the newest models; in Apple Terminal, use <code>Ctrl X</code> then <code>=</code> or <code>-</code> instead</span></li>
+                                <li data-row="i-onfailure-block"><span class="tag tag-change">CHG</span><span class="entry"><code>onFailure: "block"</code> (hook field) — an <code>mcp_tool</code> hook now retries instead of blocking by default when its server restarts or the connection keeps dropping, so it may run twice; this field blocks the action if the retry fails too; noted on the existing row</span></li>
+                                <li data-row="i-pretooluse"><span class="tag tag-change">CHG</span><span class="entry"><code>PostToolUse</code> — a managed hook that rewrites a failed tool call's output now keeps it an error, so it can't turn a failure into a success; noted on the existing row</span></li>
+                                <li data-row="i-rewind"><span class="tag tag-change">CHG</span><span class="entry"><code>/rewind</code> — picking a prompt from before a resume or <code>/branch</code> now keeps the current permission mode instead of resetting it; a plan-mode prompt still turns plan mode on; noted on the existing row</span></li>
+                                <li data-row="i-enforceavailablemodels"><span class="tag tag-change">CHG</span><span class="entry"><code>enforceAvailableModels</code> — a Default that resolves to a model outside the list now keeps the previous default model instead, when the list still allows that previous one, rather than always falling back to the first allowed model; noted on the existing row</span></li>
+                                <li data-row="i-otel-log-assistant-responses"><span class="tag tag-change">CHG</span><span class="entry"><code>OTEL_LOG_ASSISTANT_RESPONSES</code> — set to <code>0</code>, also leaves <code>response.model_output</code> off request spans in detailed beta tracing; noted on the existing row</span></li>
+                                <li data-row="i-claude-code-image-thumbnails-0"><span class="tag tag-change">CHG</span><span class="entry"><code>CLAUDE_CODE_IMAGE_THUMBNAILS=0</code> — thumbnails now also appear in iTerm2 3.7.9 and later, except in tmux; noted on the existing row</span></li>
+                                <li data-row="i-memory-memory-md"><span class="tag tag-change">CHG</span><span class="entry"><code>.../memory/MEMORY.md</code> — a start-up warning and a <code>/status</code> line now appear when it's over its 200-line or 25KB load limit; noted on the existing row</span></li>
+                                <li data-row="i-model-model"><span class="tag tag-change">CHG</span><span class="entry"><code>/model [model]</code> — Opus 5.5 and Sonnet 5.5 picks saved to your account move to 5.6; use <code>/model claude-opus-5-5</code> (or the matching Sonnet id) to go back; noted on the existing row</span></li>
+                                <li data-row="i-disableautomode"><span class="tag tag-change">CHG</span><span class="entry"><code>disableAutoMode</code> — terminal and VS Code sessions moved to Sonnet 5.6 on Amazon Bedrock now also start in auto mode by default when no mode is set; noted on the existing row</span></li>
+                                <li data-row="i-fast-on-off"><span class="tag tag-change">CHG</span><span class="entry"><code>/fast [on/off]</code> — added for Opus 5.6 too, on Vertex and Claude Models on Google Cloud, at double the price there via <code>"fastMode": true</code> in <code>--settings</code>; noted on the existing row</span></li>
+                                <li data-row="i-anthropic-default-opus-model"><span class="tag tag-change">CHG</span><span class="entry"><code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> / <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> — on a self-hosted runner, these don't cover a session sent a model by its exact id, such as <code>claude-opus-5-6</code>; add it to the runner's gateway, or set a <code>"fallbackModel": ["claude-opus-5-5"]</code> in the runner's own settings; noted on the existing row</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-2-1-353">CC v2.1.353 <span class="version-date">2026-12-18</span></h3>

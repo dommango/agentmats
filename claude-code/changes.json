@@ -1,7 +1,101 @@
 {
- "generated": "2026-12-18",
- "latest": "v2.1.353",
+ "generated": "2026-12-21",
+ "latest": "v2.1.354",
  "releases": [
+  {
+   "version": "v2.1.354",
+   "label": "CC v2.1.354",
+   "date": "2026-12-21",
+   "id": "rel-2-1-354",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "sandbox.filesystem.ask",
+     "html": "<code>sandbox.filesystem.ask</code> — list paths sandboxed commands can't use until you approve them"
+    },
+    {
+     "tag": "ADD",
+     "item": "forceLoginOrgUUID",
+     "html": "<code>forceLoginOrgUUID</code> — given its first placemat row: pin claude.ai logins to your organization; only managed settings enforce it"
+    },
+    {
+     "tag": "ADD",
+     "item": "CLAUDE_CODE_HORIZONTAL_SCROLL=0",
+     "html": "<code>CLAUDE_CODE_HORIZONTAL_SCROLL=0</code> — turn off mouse horizontal scrolling for wide tables and code blocks in fullscreen, wrapping them instead (not on third-party providers)"
+    },
+    {
+     "tag": "ADD",
+     "item": "Shift Up",
+     "html": "<code>Shift Up</code> / <code>Shift Down</code> — set effort directly, on cloud sessions with the newest models; in Apple Terminal, use <code>Ctrl X</code> then <code>=</code> or <code>-</code> instead"
+    },
+    {
+     "tag": "CHG",
+     "item": "onFailure: \"block\"",
+     "html": "<code>onFailure: \"block\"</code> (hook field) — an <code>mcp_tool</code> hook now retries instead of blocking by default when its server restarts or the connection keeps dropping, so it may run twice; this field blocks the action if the retry fails too; noted on the existing row",
+     "row": "i-onfailure-block"
+    },
+    {
+     "tag": "CHG",
+     "item": "PostToolUse",
+     "html": "<code>PostToolUse</code> — a managed hook that rewrites a failed tool call's output now keeps it an error, so it can't turn a failure into a success; noted on the existing row",
+     "row": "i-pretooluse"
+    },
+    {
+     "tag": "CHG",
+     "item": "/rewind",
+     "html": "<code>/rewind</code> — picking a prompt from before a resume or <code>/branch</code> now keeps the current permission mode instead of resetting it; a plan-mode prompt still turns plan mode on; noted on the existing row",
+     "row": "i-rewind"
+    },
+    {
+     "tag": "CHG",
+     "item": "enforceAvailableModels",
+     "html": "<code>enforceAvailableModels</code> — a Default that resolves to a model outside the list now keeps the previous default model instead, when the list still allows that previous one, rather than always falling back to the first allowed model; noted on the existing row",
+     "row": "i-enforceavailablemodels"
+    },
+    {
+     "tag": "CHG",
+     "item": "OTEL_LOG_ASSISTANT_RESPONSES",
+     "html": "<code>OTEL_LOG_ASSISTANT_RESPONSES</code> — set to <code>0</code>, also leaves <code>response.model_output</code> off request spans in detailed beta tracing; noted on the existing row",
+     "row": "i-otel-log-assistant-responses"
+    },
+    {
+     "tag": "CHG",
+     "item": "CLAUDE_CODE_IMAGE_THUMBNAILS=0",
+     "html": "<code>CLAUDE_CODE_IMAGE_THUMBNAILS=0</code> — thumbnails now also appear in iTerm2 3.7.9 and later, except in tmux; noted on the existing row",
+     "row": "i-claude-code-image-thumbnails-0"
+    },
+    {
+     "tag": "CHG",
+     "item": ".../memory/MEMORY.md",
+     "html": "<code>.../memory/MEMORY.md</code> — a start-up warning and a <code>/status</code> line now appear when it's over its 200-line or 25KB load limit; noted on the existing row",
+     "row": "i-memory-memory-md"
+    },
+    {
+     "tag": "CHG",
+     "item": "/model [model]",
+     "html": "<code>/model [model]</code> — Opus 5.5 and Sonnet 5.5 picks saved to your account move to 5.6; use <code>/model claude-opus-5-5</code> (or the matching Sonnet id) to go back; noted on the existing row",
+     "row": "i-model-model"
+    },
+    {
+     "tag": "CHG",
+     "item": "disableAutoMode",
+     "html": "<code>disableAutoMode</code> — terminal and VS Code sessions moved to Sonnet 5.6 on Amazon Bedrock now also start in auto mode by default when no mode is set; noted on the existing row",
+     "row": "i-disableautomode"
+    },
+    {
+     "tag": "CHG",
+     "item": "/fast [on/off]",
+     "html": "<code>/fast [on/off]</code> — added for Opus 5.6 too, on Vertex and Claude Models on Google Cloud, at double the price there via <code>\"fastMode\": true</code> in <code>--settings</code>; noted on the existing row",
+     "row": "i-fast-on-off"
+    },
+    {
+     "tag": "CHG",
+     "item": "ANTHROPIC_DEFAULT_OPUS_MODEL",
+     "html": "<code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> / <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> — on a self-hosted runner, these don't cover a session sent a model by its exact id, such as <code>claude-opus-5-6</code>; add it to the runner's gateway, or set a <code>\"fallbackModel\": [\"claude-opus-5-5\"]</code> in the runner's own settings; noted on the existing row",
+     "row": "i-anthropic-default-opus-model"
+    }
+   ]
+  },
   {
    "version": "v2.1.353",
    "label": "CC v2.1.353",
