@@ -1,7 +1,20 @@
 {
- "generated": "2026-12-15",
- "latest": "v2.10.1",
+ "generated": "2026-12-21",
+ "latest": "v2.10.2",
  "releases": [
+  {
+   "version": "v2.10.2",
+   "label": "Kimi Code v2.10.2",
+   "date": "2026-12-21",
+   "id": "rel-2-10-2",
+   "entries": [
+    {
+     "tag": "FIX",
+     "item": "/compact",
+     "html": "<code>/compact</code> &mdash; fixed sessions getting stuck retrying empty or thinking-only replies near the context limit instead of compacting and continuing"
+    }
+   ]
+  },
   {
    "version": "v2.10.1",
    "label": "Kimi Code v2.10.1",
