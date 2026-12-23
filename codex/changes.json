@@ -1,7 +1,80 @@
 {
- "generated": "2026-12-17",
- "latest": "v0.179.0",
+ "generated": "2026-12-23",
+ "latest": "v0.180.0",
  "releases": [
+  {
+   "version": "v0.180.0",
+   "label": "Codex CLI v0.180.0",
+   "date": "2026-12-23",
+   "id": "rel-0-180-0",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "codex exec",
+     "html": "<code>codex exec</code> (<code>card-cli</code>) — adds <code>--effort</code>, <code>--reasoning-summary</code> and <code>--verbosity</code>, plus <code>--web-search</code>, <code>--approvals-reviewer</code>, <code>--service-tier</code> and <code>--read-memories</code>/<code>--no-read-memories</code>, for a new local prompt"
+    },
+    {
+     "tag": "CHG",
+     "item": "codex review",
+     "html": "<code>codex review</code> (<code>card-cli</code>) — adds <code>--effort</code>, <code>--reasoning-summary</code>, <code>--verbosity</code>, <code>--service-tier</code> and <code>--read-memories</code>/<code>--no-read-memories</code> for a new local review"
+    },
+    {
+     "tag": "CHG",
+     "item": "approvals_reviewer",
+     "html": "<code>approvals_reviewer</code> (<code>card-settings</code>) — eligible <code>workspace-write</code> sessions now default to automatic approval review, while still honoring an explicit reviewer choice"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "MCP — can now follow long-running tasks to completion, showing live progress in the TUI and in non-interactive runs"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "TUI — lets you start a new session, resume a thread by name or ID, or open settings while a turn is running"
+    },
+    {
+     "tag": "CHG",
+     "item": "features.tui_workspace",
+     "html": "<code>features.tui_workspace</code> (<code>card-settings</code>) — opens file links from either chat in split view, with local documents and media opening in their desktop apps"
+    },
+    {
+     "tag": "CHG",
+     "item": "/feedback",
+     "html": "<code>/feedback</code> (<code>card-slash-tools</code>) — turns on rotating TUI diagnostic logs by default and includes recent session logs in diagnostic reports"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "TUI — fixed exporting a session silently omitting messages when conversation history was only partially loaded"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "TUI — reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review"
+    },
+    {
+     "tag": "FIX",
+     "item": "model_auto_compact_token_limit",
+     "html": "<code>model_auto_compact_token_limit</code> (<code>card-settings</code>) — now also accounts for incoming prompt text before a turn starts, reducing context overflows"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "TUI — fixed Enter and Backspace not working correctly in external editors on Windows"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "TUI — corrected right-to-left rendering for Markdown tables and prose containing inline hex colors"
+    },
+    {
+     "tag": "FIX",
+     "item": "sandbox_mode",
+     "html": "<code>sandbox_mode</code> (<code>card-settings</code>) — now also enforces permissions correctly across bind mounts, and stops concurrent sandbox runs from removing mount points still in use"
+    }
+   ]
+  },
   {
    "version": "v0.179.0",
    "label": "Codex CLI v0.179.0",
