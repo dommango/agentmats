@@ -1,7 +1,35 @@
 {
- "generated": "2026-12-21",
- "latest": "v2.1.354",
+ "generated": "2026-12-23",
+ "latest": "v2.1.357",
  "releases": [
+  {
+   "version": "v2.1.357",
+   "label": "CC v2.1.355 – v2.1.357",
+   "date": "2026-12-23",
+   "id": "rel-2-1-357",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "/big-bets [area or idea]",
+     "html": "<code>/big-bets [area or idea]</code> — bundled command that starts a cloud session to find the work most likely to make or save you money; already real and documented, given its first placemat row this sync"
+    },
+    {
+     "tag": "ADD",
+     "item": "/buddy",
+     "html": "<code>/buddy</code> — hatch or pick a virtual pet shown beside the message box, December 15 through January 3; already real and documented, given its first placemat row this sync"
+    },
+    {
+     "tag": "ADD",
+     "item": "/notifications",
+     "html": "<code>/notifications</code> — lists this session's notifications, such as an expiring login or an MCP server that needs sign-in; already real and documented, given its first placemat row this sync"
+    },
+    {
+     "tag": "ADD",
+     "item": "/project [id|address|clear] [--save]",
+     "html": "<code>/project [id|address|clear] [--save]</code> — sets the claude.ai Project this session's usage reports count against; already real and documented, given its first placemat row this sync"
+    }
+   ]
+  },
   {
    "version": "v2.1.354",
    "label": "CC v2.1.354",
