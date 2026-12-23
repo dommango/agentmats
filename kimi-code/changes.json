@@ -1,7 +1,107 @@
 {
- "generated": "2026-12-21",
- "latest": "v2.10.2",
+ "generated": "2026-12-23",
+ "latest": "v2.11.0",
  "releases": [
+  {
+   "version": "v2.11.0",
+   "label": "Kimi Code v2.11.0",
+   "date": "2026-12-23",
+   "id": "rel-2-11-0",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "/secondary-model",
+     "html": "<code>/secondary-model</code> &mdash; running it with no argument or an alias now opens a selector that replaces the entire candidate pool; <code>follow</code> (aliases <code>reset</code>, <code>clear</code>, <code>off</code>) clears the section to follow the main model"
+    },
+    {
+     "tag": "CHG",
+     "item": "[secondary_model]",
+     "html": "<code>[secondary_model]</code> &mdash; the pool&rsquo;s fields are now <code>models</code>, <code>providers</code>, <code>follow_main</code>, and <code>rule</code>; <code>default_model</code>, <code>force</code>, and <code>default_effort</code> are gone"
+    },
+    {
+     "tag": "ADD",
+     "item": "--stdin",
+     "html": "<code>--stdin</code> / <code>--file &lt;file-path&gt;</code> &mdash; read the <code>-p</code> prompt from stdin or a UTF-8 text file instead of inline text"
+    },
+    {
+     "tag": "ADD",
+     "item": "/plugins install",
+     "html": "<code>/plugins install</code> &mdash; also installs from a Git repository URL, or a GitHub/GitLab monorepo subdirectory URL",
+     "row": "i-plugins-2"
+    },
+    {
+     "tag": "CHG",
+     "item": "kimi acp",
+     "html": "<code>kimi acp</code> &mdash; accepts follow-up messages sent mid-turn instead of only between turns",
+     "row": "i-kimi-acp"
+    },
+    {
+     "tag": "CHG",
+     "item": "[background]",
+     "html": "<code>[background]</code> &mdash; removed the default 10-minute timeout for background <code>Bash</code> tasks; <code>bash_task_timeout_s</code> now defaults to <code>0</code> (no timeout)"
+    },
+    {
+     "tag": "CHG",
+     "item": "theme",
+     "html": "<code>theme</code> &mdash; <code>auto</code> now also switches automatically when the terminal&rsquo;s own light/dark mode changes"
+    },
+    {
+     "tag": "CHG",
+     "item": "/goal pause",
+     "html": "<code>/goal pause</code> &mdash; sending <code>/goal resume</code> during a running turn, or from a foreground <code>!</code> command, now queues the goal to continue once it finishes"
+    },
+    {
+     "tag": "ADD",
+     "item": "[model_overrides]",
+     "html": "<code>[model_overrides]</code> &mdash; override <code>temperature</code>, <code>top_p</code>, <code>thinking_keep</code>, and <code>stream</code> for every request to the active model; set <code>stream = false</code> for non-streaming requests"
+    },
+    {
+     "tag": "ADD",
+     "item": "auto_review",
+     "html": "<code>auto_review</code> / <code>KIMI_CODE_EXPERIMENTAL_AUTO_REVIEW</code> &mdash; experimental: route unmatched <code>Bash</code> and MCP tool calls in Ask When Needed and Never Ask modes through an independent review model"
+    },
+    {
+     "tag": "ADD",
+     "item": "KIMI_CODE_EXPERIMENTAL_TUI_DOM",
+     "html": "<code>KIMI_CODE_EXPERIMENTAL_TUI_DOM</code> &mdash; experimental: Beta rendering engine for fullscreen mode, improving modal model/status panels, mouse interaction, and image previews"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "Reduced memory usage from heavy streaming tool output in long sessions"
+    },
+    {
+     "tag": "FIX",
+     "item": "mcp.json",
+     "html": "<code>mcp.json</code> &mdash; fixed incomplete tool-list pagination and duplicate tool calls after a dropped or malformed MCP response"
+    },
+    {
+     "tag": "FIX",
+     "item": "/compact",
+     "html": "<code>/compact</code> &mdash; fixed losing the latest instruction when reopening or forking a session that compacted right after an interrupted tool call"
+    },
+    {
+     "tag": "FIX",
+     "item": "[providers.\"<id>\"]",
+     "html": "<code>[providers.\"&lt;id&gt;\"]</code> &mdash; fixed empty error messages on non-JSON provider gateway error pages"
+    },
+    {
+     "tag": "FIX",
+     "item": "[image]",
+     "html": "<code>[image]</code> &mdash; auto-compacts oversized images before retrying a request instead of failing"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "Fixed occasional crashes exiting the CLI right after a reply"
+    },
+    {
+     "tag": "FIX",
+     "item": "Ctrl-V",
+     "html": "<code>Ctrl-V</code> &mdash; fixed pixel misalignment pasting images with <code>Alt-V</code> on Windows"
+    }
+   ]
+  },
   {
    "version": "v2.10.2",
    "label": "Kimi Code v2.10.2",
