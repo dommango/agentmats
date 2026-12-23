@@ -163,8 +163,27 @@
                 <h3>Content / Codex CLI Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.179.0</span> <span class="month-count">9 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.180.0</span> <span class="month-count">10 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-0-180-0">Codex CLI v0.180.0 <span class="version-date">2026-12-23</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>codex exec</code> (<code>card-cli</code>) — adds <code>--effort</code>, <code>--reasoning-summary</code> and <code>--verbosity</code>, plus <code>--web-search</code>, <code>--approvals-reviewer</code>, <code>--service-tier</code> and <code>--read-memories</code>/<code>--no-read-memories</code>, for a new local prompt</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>codex review</code> (<code>card-cli</code>) — adds <code>--effort</code>, <code>--reasoning-summary</code>, <code>--verbosity</code>, <code>--service-tier</code> and <code>--read-memories</code>/<code>--no-read-memories</code> for a new local review</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>approvals_reviewer</code> (<code>card-settings</code>) — eligible <code>workspace-write</code> sessions now default to automatic approval review, while still honoring an explicit reviewer choice</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">MCP — can now follow long-running tasks to completion, showing live progress in the TUI and <code>codex exec</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">TUI — lets you start a new session, resume a thread by name or ID, or open settings while a turn is running</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>features.tui_workspace</code> (<code>card-settings</code>) — opens file links from either chat in split view, with local documents and media opening in their desktop apps</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/feedback</code> (<code>card-slash-tools</code>) — turns on rotating TUI diagnostic logs by default and includes recent session logs in diagnostic reports</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — fixed exporting a session silently omitting messages when conversation history was only partially loaded</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>model_auto_compact_token_limit</code> (<code>card-settings</code>) — now also accounts for incoming prompt text before a turn starts, reducing context overflows</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — fixed Enter and Backspace not working correctly in external editors on Windows</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">TUI — corrected right-to-left rendering for Markdown tables and prose containing inline hex colors</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>sandbox_mode</code> (<code>card-settings</code>) — now also enforces permissions correctly across bind mounts, and stops concurrent sandbox runs from removing mount points still in use</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-0-179-0">Codex CLI v0.179.0 <span class="version-date">2026-12-17</span></h3>
