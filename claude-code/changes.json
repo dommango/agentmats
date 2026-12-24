@@ -1,7 +1,21 @@
 {
- "generated": "2026-12-23",
- "latest": "v2.1.357",
+ "generated": "2026-12-24",
+ "latest": "v2.1.358",
  "releases": [
+  {
+   "version": "v2.1.358",
+   "label": "CC v2.1.358",
+   "date": "2026-12-24",
+   "id": "rel-2-1-358",
+   "entries": [
+    {
+     "tag": "CHG",
+     "item": "\"$defaults\"",
+     "html": "<code>\"$defaults\"</code> (autoMode) — on Windows, now checks an <code>rm</code> command in Git Bash whose target isn't written out, such as <code>cd out &amp;&amp; rm -rf *</code>, instead of asking or refusing; noted on the existing row",
+     "row": "i-defaults"
+    }
+   ]
+  },
   {
    "version": "v2.1.357",
    "label": "CC v2.1.355 – v2.1.357",
