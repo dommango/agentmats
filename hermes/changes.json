@@ -1,7 +1,104 @@
 {
- "generated": "2026-12-20",
- "latest": "v1.0.8",
+ "generated": "2026-12-23",
+ "latest": "v1.1.0",
  "releases": [
+  {
+   "version": "v1.1.0",
+   "label": "Hermes Agent v1.1.0 — The Marquee Release",
+   "date": "2026-12-23",
+   "id": "rel-1-1-0",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "hermes connectors",
+     "html": "<code>hermes connectors</code> — manage hosted connector accounts (Gmail and other apps) through the Nous tool gateway: <code>list</code>, <code>connect</code>, <code>enable</code>/<code>disable</code> per agent, and a scriptable read-only <code>connectors call &lt;app&gt; &lt;tool&gt;</code>",
+     "row": "i-hermes-connectors"
+    },
+    {
+     "tag": "ADD",
+     "item": "cron.proactive",
+     "html": "<code>cron.proactive</code> settings key — whether Hermes creates scheduled jobs on its own from things you mention; also gates unsolicited <code>/suggestions</code> entries",
+     "row": "i-cron-proactive"
+    },
+    {
+     "tag": "ADD",
+     "item": "display.prompt_suggestions",
+     "html": "<code>display.prompt_suggestions</code> settings key — ghost-text guess at your next message in the empty composer, on by default in Desktop, TUI and CLI",
+     "row": "i-display-prompt-suggestions"
+    },
+    {
+     "tag": "ADD",
+     "item": "display.answer_wrap",
+     "html": "<code>display.answer_wrap</code> settings key — set to <code>terminal</code> to print each answer line whole and let the terminal wrap it instead of Hermes",
+     "row": "i-display-answer-wrap"
+    },
+    {
+     "tag": "ADD",
+     "item": "agent.offline_wait_minutes",
+     "html": "<code>agent.offline_wait_minutes</code> settings key — minutes a turn waits out a dead network before giving up (default 360), once retries and any fallback chain are exhausted",
+     "row": "i-agent-offline-wait-minutes"
+    },
+    {
+     "tag": "ADD",
+     "item": "lsp.enabled",
+     "html": "<code>lsp.enabled</code> settings key — the language-server integration behind <code>hermes lsp</code> is now off by default, reset once even if previously on",
+     "row": "i-lsp-enabled"
+    },
+    {
+     "tag": "CHG",
+     "item": "goals.max_turns",
+     "html": "<code>goals.max_turns</code> default rises from 20 to 250",
+     "row": "i-goals-max-turns"
+    },
+    {
+     "tag": "ADD",
+     "item": "hermes migrate xai --apply",
+     "html": "<code>hermes migrate xai --apply</code> rewrites <code>config.yaml</code> references to xAI models retiring May 15, 2026 to their official replacements; dry-run by default",
+     "row": "i-hermes-migrate"
+    },
+    {
+     "tag": "ADD",
+     "item": "hermes update --check-state-compat",
+     "html": "<code>hermes update --check-state-compat</code> — read-only diagnostic checking every profile's <code>state.db</code> against this build's supported saved-state features",
+     "row": "i-hermes-update"
+    },
+    {
+     "tag": "DEL",
+     "item": "hermes skills",
+     "html": "<code>hermes skills</code> no longer sources from <code>--source skills-sh</code> or <code>--source clawhub</code>; the same skills install via a plain GitHub <code>owner/repo/skill</code> identifier instead",
+     "row": "i-hermes-skills"
+    },
+    {
+     "tag": "CHG",
+     "item": "hermes chat",
+     "html": "<code>hermes chat</code> no longer runs the agent inside the terminal process — it attaches to the agent's gateway over a local WebSocket, the same session Desktop, the TUI or a messaging platform can have open too",
+     "row": "i-hermes-chat"
+    },
+    {
+     "tag": "CHG",
+     "item": "terminal.env_passthrough",
+     "html": "Resolved provider-credential variables are always stripped from the terminal and subprocess environments, even when <code>terminal.env_passthrough</code> lists them",
+     "row": "i-terminal-env-passthrough"
+    },
+    {
+     "tag": "ADD",
+     "item": "/approvals preapproved",
+     "html": "<code>/approvals preapproved</code> — for this chat only, refuses and lists anything that would otherwise prompt",
+     "row": "i-approvals"
+    },
+    {
+     "tag": "ADD",
+     "item": "/goal continue [N]",
+     "html": "<code>/goal continue [N]</code>, <code>/goal gate add &lt;cmd&gt;</code> and <code>/goal wait &lt;pid&gt;</code>/<code>unwait</code> — a fresh-round resume alias, a quality gate the goal must pass before finishing, and parking the loop around a background process",
+     "row": "i-goal"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.1.0 — The Marquee Release — rolls up and fully documents the v1.0.1–v1.0.8 patch window (Dec 11–20) and ships its own large feature set; most of it (the beta Python plugin SDK, video generation, Computer Use planning, Voice Chat, Hermes Cloud machine management, and the Desktop App and Webapp) is outside this placemat's CLI/TUI coding scope"
+    }
+   ]
+  },
   {
    "version": "v1.0.8",
    "label": "Hermes Agent v1.0.8",
