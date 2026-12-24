@@ -163,8 +163,29 @@
                 <h3>Content / Hermes Agent Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.0.8</span> <span class="month-count">9 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.1.0</span> <span class="month-count">10 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-1-0">Hermes Agent v1.1.0 — The Marquee Release <span class="version-date">2026-12-23</span></h3>
+                            <ul class="change-list">
+                                <li data-row="i-hermes-connectors"><span class="tag tag-add">ADD</span><span class="entry"><code>hermes connectors</code> — manage hosted connector accounts (Gmail and other apps) through the Nous tool gateway: <code>list</code>, <code>connect</code>, <code>enable</code>/<code>disable</code> per agent, and a scriptable read-only <code>connectors call &lt;app&gt; &lt;tool&gt;</code></span></li>
+                                <li data-row="i-cron-proactive"><span class="tag tag-add">ADD</span><span class="entry"><code>cron.proactive</code> settings key — whether Hermes creates scheduled jobs on its own from things you mention; also gates unsolicited <code>/suggestions</code> entries</span></li>
+                                <li data-row="i-display-prompt-suggestions"><span class="tag tag-add">ADD</span><span class="entry"><code>display.prompt_suggestions</code> settings key — ghost-text guess at your next message in the empty composer, on by default in Desktop, TUI and CLI</span></li>
+                                <li data-row="i-display-answer-wrap"><span class="tag tag-add">ADD</span><span class="entry"><code>display.answer_wrap</code> settings key — set to <code>terminal</code> to print each answer line whole and let the terminal wrap it instead of Hermes</span></li>
+                                <li data-row="i-agent-offline-wait-minutes"><span class="tag tag-add">ADD</span><span class="entry"><code>agent.offline_wait_minutes</code> settings key — minutes a turn waits out a dead network before giving up (default 360), once retries and any fallback chain are exhausted</span></li>
+                                <li data-row="i-lsp-enabled"><span class="tag tag-add">ADD</span><span class="entry"><code>lsp.enabled</code> settings key — the language-server integration behind <code>hermes lsp</code> is now off by default, reset once even if previously on</span></li>
+                                <li data-row="i-goals-max-turns"><span class="tag tag-change">CHG</span><span class="entry"><code>goals.max_turns</code> default rises from 20 to 250</span></li>
+                                <li data-row="i-hermes-migrate"><span class="tag tag-add">ADD</span><span class="entry"><code>hermes migrate xai --apply</code> rewrites <code>config.yaml</code> references to xAI models retiring May 15, 2026 to their official replacements; dry-run by default</span></li>
+                                <li data-row="i-hermes-update"><span class="tag tag-add">ADD</span><span class="entry"><code>hermes update --check-state-compat</code> — read-only diagnostic checking every profile's <code>state.db</code> against this build's supported saved-state features</span></li>
+                                <li data-row="i-hermes-skills"><span class="tag tag-remove">DEL</span><span class="entry"><code>hermes skills</code> no longer sources from <code>--source skills-sh</code> or <code>--source clawhub</code>; the same skills install via a plain GitHub <code>owner/repo/skill</code> identifier instead</span></li>
+                                <li data-row="i-hermes-chat"><span class="tag tag-change">CHG</span><span class="entry"><code>hermes chat</code> no longer runs the agent inside the terminal process — it attaches to the agent's gateway over a local WebSocket, the same session Desktop, the TUI or a messaging platform can have open too</span></li>
+                                <li data-row="i-terminal-env-passthrough"><span class="tag tag-change">CHG</span><span class="entry">Resolved provider-credential variables are always stripped from the terminal and subprocess environments, even when <code>terminal.env_passthrough</code> lists them</span></li>
+                                <li data-row="i-approvals"><span class="tag tag-add">ADD</span><span class="entry"><code>/approvals preapproved</code> — for this chat only, refuses and lists anything that would otherwise prompt</span></li>
+                                <li data-row="i-goal"><span class="tag tag-add">ADD</span><span class="entry"><code>/goal continue [N]</code>, <code>/goal gate add &lt;cmd&gt;</code> and <code>/goal wait &lt;pid&gt;</code>/<code>unwait</code> — a fresh-round resume alias, a quality gate the goal must pass before finishing, and parking the loop around a background process</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v1.1.0 — The Marquee Release — rolls up and fully documents the v1.0.1–v1.0.8 patch window (Dec 11–20) and ships its own large feature set; most of it (the beta Python plugin SDK, video generation, Computer Use planning, Voice Chat, Hermes Cloud machine management, and the Desktop App and Webapp) is outside this placemat's CLI/TUI coding scope</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-1-0-8">Hermes Agent v1.0.8 <span class="version-date">2026-12-20</span></h3>
@@ -524,7 +545,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-20<br>
+            Template v1.0 · Content synced 2026-12-23<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>
