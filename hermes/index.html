@@ -51,7 +51,7 @@
             <span class="header-tagline">Unofficial · auto-updated reference</span>
         </div>
         <div class="global-controls">
-            <span class="release-tag">As of release: v1.1.0 (2026.12.23)</span>
+            <span class="release-tag">As of release: v1.1.1 (2026.12.24)</span>
             <a href="changelog.html" class="header-link">Changelog →</a>
             <a href="feed.xml" class="header-link" title="Subscribe to placemat changes (RSS)">RSS</a>
             <button type="button" class="header-link print-btn" id="printBtn" title="Print or save as PDF (Ctrl P)">⎙ Print</button>
@@ -88,7 +88,7 @@
 
         <div class="print-head" aria-hidden="true">
             <span class="print-head-title">Hermes Agent <b>PLACEMAT</b></span>
-            <span>As of release v1.1.0 (2026.12.23)</span>
+            <span>As of release v1.1.1 (2026.12.24)</span>
             <span>■ = new &nbsp; □ = unverified</span>
             <span>dommango.github.io/agentmats/hermes</span>
         </div>
@@ -447,6 +447,7 @@
                     <tr class="search-item" id="i-delegation-backend"><td><a class="row-link" href="#i-delegation-backend" tabindex="-1" title="Copy link to this entry (or press l on the row)" aria-label="Copy link to this entry">#</a><code>delegation.backend</code></td><td class="desc"><span class="summary">Routing strategy for subagent delegation</span> <button type="button" class="notes-btn" aria-expanded="false">+2</button><ul class="notes" hidden><li><code>default</code> needs no plugin — each child uses <code>delegation.model</code> / <code>delegation.provider</code>, or inherits the parent's.</li><li><code>model_map</code> and <code>profile_routes</code> come from the official <code>advanced-delegation</code> plugin, which also adds a session <code>/delegation &lt;backend&gt;</code> switch.</li></ul></td></tr>
                     <tr class="search-item" id="i-delegation-max-iterations"><td><a class="row-link" href="#i-delegation-max-iterations" tabindex="-1" title="Copy link to this entry (or press l on the row)" aria-label="Copy link to this entry">#</a><code>delegation.max_iterations</code></td><td class="desc"><span class="summary">Step cap for a subagent; unlimited by default</span> <button type="button" class="notes-btn" aria-expanded="false">+1</button><ul class="notes" hidden><li>Accepts the same values as <code>agent.max_turns</code>; a positive integer caps each child, and <code>none</code>, <code>0</code> or <code>-1</code> mean no limit.</li></ul></td></tr>
                     <tr class="search-item" id="i-delegation-auto-resume"><td><a class="row-link" href="#i-delegation-auto-resume" tabindex="-1" title="Copy link to this entry (or press l on the row)" aria-label="Copy link to this entry">#</a><code>delegation.auto_resume</code></td><td class="desc"><span class="summary">Let the gateway resume a subagent stopped by a limit or a crash</span> <button type="button" class="notes-btn" aria-expanded="false">+3</button><ul class="notes" hidden><li>Off by default; on, it resumes a stopped child at most twice each, unattended and spending tokens without asking — stop it with <code>/stop</code> or <code>/new</code>.</li><li><code>delegation.auto_resume_deadline_minutes</code> (default 360) gives up this long after a child's first stop and reports one failure to the parent.</li><li>A stopped child stays continuable via <code>delegate_task(action="continue")</code> for <code>delegation.resumable_ttl_hours</code> (default 48); <code>delegation.max_resumable</code> (default 32) caps how many keep their worktree pinned per profile.</li></ul></td></tr>
+                    <tr class="search-item" id="i-delegation-max-concurrent-children"><td><a class="row-link" href="#i-delegation-max-concurrent-children" tabindex="-1" title="Copy link to this entry (or press l on the row)" aria-label="Copy link to this entry">#</a><code>delegation.max_concurrent_children</code></td><td class="desc"><span class="summary">Caps how many subagents one <code>delegate_task</code> call runs at once</span> <button type="button" class="notes-btn" aria-expanded="false">+3</button><ul class="notes" hidden><li><code>max_tasks_per_call</code> (default 0 = same as the concurrency cap) lets a call queue more tasks than can run at once; without it, a longer list is refused rather than queued.</li><li><code>max_cost_usd_per_call</code> (default 0 = no ceiling) stops starting queued tasks once finished subagents' estimated spend reaches it; running tasks finish, and each skipped task comes back cancelled.</li><li>A call-level <code>fail_fast: true</code> option is for batches where every task is required, alongside a per-task <code>key</code> for tracking which one failed.</li></ul></td></tr>
                 </table>
             </details>
 
@@ -630,7 +631,7 @@
         <div class="no-results search-exclude" id="noResults">No matches — clear search to see everything.</div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-23<br>
+            Template v1.0 · Content synced 2026-12-24<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>

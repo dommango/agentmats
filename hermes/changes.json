@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-23",
- "latest": "v1.1.0",
+ "generated": "2026-12-24",
+ "latest": "v1.1.1",
  "releases": [
+  {
+   "version": "v1.1.1",
+   "label": "Hermes Agent v1.1.1",
+   "date": "2026-12-24",
+   "id": "rel-1-1-1",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "delegation.max_concurrent_children",
+     "html": "<code>delegation.max_concurrent_children</code> settings key — caps how many subagents one <code>delegate_task</code> call runs at once, with a companion <code>max_tasks_per_call</code> queue length and <code>max_cost_usd_per_call</code> spend ceiling",
+     "row": "i-delegation-max-concurrent-children"
+    },
+    {
+     "tag": "FIX",
+     "item": null,
+     "html": "Mobile app sign-in against a v1.1.0 gateway: the login id mobile clients need now comes back in a response header instead of a place only desktop clients could read"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.1.1 is a patch release fixing the mobile sign-in regression above and bundling 45 PRs since v1.1.0 across the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud — large subagent fan-out queuing with a spend ceiling, a browser-and-profile choice for real-profile browsing, video/audio files staying available across turns, and several Desktop-only items are outside this placemat's CLI/TUI coding scope or unconfirmed against the vendor reference. Curated notes for this window ship with v1.2.0"
+    }
+   ]
+  },
   {
    "version": "v1.1.0",
    "label": "Hermes Agent v1.1.0 — The Marquee Release",
