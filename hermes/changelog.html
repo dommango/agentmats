@@ -163,8 +163,17 @@
                 <h3>Content / Hermes Agent Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.1.0</span> <span class="month-count">10 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v0.23.6 – v1.1.1</span> <span class="month-count">11 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-1-1">Hermes Agent v1.1.1 <span class="version-date">2026-12-24</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>delegation.max_concurrent_children</code> settings key — caps how many subagents one <code>delegate_task</code> call runs at once, with a companion <code>max_tasks_per_call</code> queue length and <code>max_cost_usd_per_call</code> spend ceiling</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry">Mobile app sign-in against a v1.1.0 gateway: the login id mobile clients need now comes back in a response header instead of a place only desktop clients could read</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry">v1.1.1 is a patch release fixing the mobile sign-in regression above and bundling 45 PRs since v1.1.0 across the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud — large subagent fan-out queuing with a spend ceiling, a browser-and-profile choice for real-profile browsing, video/audio files staying available across turns, and several Desktop-only items are outside this placemat's CLI/TUI coding scope or unconfirmed against the vendor reference. Curated notes for this window ship with v1.2.0</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-1-1-0">Hermes Agent v1.1.0 — The Marquee Release <span class="version-date">2026-12-23</span></h3>
@@ -545,7 +554,7 @@
         </div>
 
         <footer class="global-footer">
-            Template v1.0 · Content synced 2026-12-23<br>
+            Template v1.0 · Content synced 2026-12-24<br>
             <span class="disclaimer">Unofficial community reference — not affiliated with or endorsed by Nous Research.
             Condensed from the official docs; always confirm against
             <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com/docs</a>.</span><br>
