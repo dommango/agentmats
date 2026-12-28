@@ -1,7 +1,32 @@
 {
- "generated": "2026-12-24",
- "latest": "v1.1.1",
+ "generated": "2026-12-27",
+ "latest": "v1.1.2",
  "releases": [
+  {
+   "version": "v1.1.2",
+   "label": "Hermes Agent v1.1.2",
+   "date": "2026-12-27",
+   "id": "rel-1-1-2",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "fallback.on_usage_window",
+     "html": "<code>fallback.on_usage_window</code> settings key — opt-in: a Nous usage-window plan limit (402) now walks the fallback chain like a rate limit instead of ending the turn, benching the primary provider until its reset time",
+     "row": "i-fallback-on-usage-window"
+    },
+    {
+     "tag": "CHG",
+     "item": "cron.proactive",
+     "html": "<code>cron.proactive</code> also gates a trial offer to turn a just-finished task into a cron job, shown at most once per chat to a random half of new installs sharing usage metrics",
+     "row": "i-cron-proactive"
+    },
+    {
+     "tag": "CHG",
+     "item": null,
+     "html": "v1.1.2 is a patch release rolling up 343 PRs since v1.1.1 across the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud — Desktop file version history, SSH machine saving, cross-machine group chats, and approval-card change previews are outside this placemat's CLI/TUI coding scope. Curated notes for this window ship with v1.2.0"
+    }
+   ]
+  },
   {
    "version": "v1.1.1",
    "label": "Hermes Agent v1.1.1",
