@@ -1,7 +1,51 @@
 {
- "generated": "2026-12-23",
- "latest": "v2.11.0",
+ "generated": "2026-12-30",
+ "latest": "v2.12.0",
  "releases": [
+  {
+   "version": "v2.12.0",
+   "label": "Kimi Code v2.12.0",
+   "date": "2026-12-30",
+   "id": "rel-2-12-0",
+   "entries": [
+    {
+     "tag": "ADD",
+     "item": "language",
+     "html": "<code>language</code> &mdash; switch the terminal UI to Simplified Chinese, selectable from the Language setting in <code>/settings</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "[prompt_prediction]",
+     "html": "<code>[prompt_prediction]</code> replaces the experimental <code>KIMI_CODE_EXPERIMENTAL_PROMPT_PREDICTION</code> flag; <code>enabled</code> is on by default"
+    },
+    {
+     "tag": "ADD",
+     "item": "[permission].sensitive_file_guard",
+     "html": "<code>[permission].sensitive_file_guard</code> &mdash; opt-in confirmation (default <code>false</code>) before <code>Bash</code> or file tools touch sensitive paths such as <code>.env</code> or SSH keys; overridden by <code>KIMI_CODE_SENSITIVE_FILE_GUARD</code>"
+    },
+    {
+     "tag": "CHG",
+     "item": "/reload",
+     "html": "<code>/reload</code> &mdash; no longer reloads <code>tui.toml</code> or plugins; use <code>/reload-tui</code> or <code>/plugins reload</code> instead"
+    },
+    {
+     "tag": "CHG",
+     "item": "ReadMediaFile",
+     "html": "<code>ReadMediaFile</code> &mdash; permission-rule patterns and hook matchers written for it should now target <code>Read</code>, since media reads in new sessions go through <code>Read</code>",
+     "row": "i-permission-rules"
+    },
+    {
+     "tag": "CHG",
+     "item": "[background]",
+     "html": "<code>[background]</code> &mdash; on macOS and Linux, processes left behind by <code>&amp;</code> or <code>nohup</code> are now stopped when the session closes or Kimi Code exits, unless <code>keep_alive_on_exit</code> is set"
+    },
+    {
+     "tag": "CHG",
+     "item": "KIMI_CODE_SESSION_LOCK",
+     "html": "<code>KIMI_CODE_SESSION_LOCK</code> &mdash; a session takeover is now a cooperative handoff request instead of forced, with confirmation before ending another instance&rsquo;s background tasks"
+    }
+   ]
+  },
   {
    "version": "v2.11.0",
    "label": "Kimi Code v2.11.0",
