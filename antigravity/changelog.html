@@ -162,8 +162,126 @@
                 <h3>Content / Antigravity CLI Releases</h3>
                 <!-- December 2026 -->
                 <details class="month-group" open>
-                    <summary>December 2026 <span class="version-date">v1.5.21 – v1.5.30</span> <span class="month-count">10 releases</span></summary>
+                    <summary>December 2026 <span class="version-date">v1.5.21 – v1.6.7</span> <span class="month-count">20 releases</span></summary>
                     <div class="month-content">
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-7">Antigravity CLI v1.6.7 <span class="version-date">2026-12-31</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy conversations &lt;cmd&gt;</code> (<code>card-cli</code>) — noted <code>--hidden</code> and <code>--agent &lt;names&gt;</code> filters added to <code>clean</code>, which now also skips conversations modified in the last 10 minutes by default</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/swarm &lt;task&gt;</code> (<code>card-slash-tools</code>) — changed this to drop automatic low-quota warnings and stop instructing members to switch models on their own when quota runs out</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>Ctrl+G</code> (<code>card-keys</code>) — noted tool-approval prompts now rendering control characters as visible escapes, opening a read-only Expanded Command Viewer when a target contains them</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>hooks.json</code> (<code>card-hooks</code>) — noted <code>agy plugin validate</code> and the <code>--hub</code> Web UI now explaining that this file does not support top-level <code>entries</code>, <code>exclude</code>, or <code>inherits</code> keys</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>allowNonWorkspaceAccess</code> (<code>card-settings</code>) — fixed Auto mode on non-root local workspaces shadowing workspace file-write permissions with a catch-all default ask rule</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/upgrade</code> (<code>card-slash-core</code>) — fixed this showing the new account's plan, or reporting upgrades unavailable, when you switch accounts or sign out during the plan check</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-6">Antigravity CLI v1.6.6 <span class="version-date">2026-12-30</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>notifications</code> (<code>card-settings</code>) — noted terminal notifications now waiting for non-daemon background work before the ready alert, and no longer firing on auto-approved subagent steps</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>allowNonWorkspaceAccess</code> (<code>card-settings</code>) — fixed local workspaces opened through symlinks or Windows directory junctions being treated as outside the workspace, blocking correct auto-approval in accept-edits and auto modes</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/remote-control [on/off]</code> (<code>card-slash-tools</code>) — fixed multiple persistent Remote Control hosts sharing an app data directory repeatedly disconnecting each other</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-5">Antigravity CLI v1.6.5 <span class="version-date">2026-12-29</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/statusline</code> (<code>card-slash-core</code>) — noted <code>model.quota_bucket</code> added to the status line JSON, reporting the tightest enabled quota bucket for the selected model</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>PreToolUse</code> (<code>card-hooks</code>) — noted denials from this event with an empty or whitespace-only reason now reporting which hook blocked the call</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>GEMINI_API_KEY</code> (<code>card-env</code>) — fixed sessions using this key dropping prior-turn thinking on thinking-capable Gemini models when a thought signature was attached only to a tool call</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/mcp</code> (<code>card-slash-tools</code>) — fixed a race where multiple standalone CLI processes starting at once could drop a server's instructions and force its lazy-loaded tools to load eagerly</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-4">Antigravity CLI v1.6.4 <span class="version-date">2026-12-24</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>terminalTitle</code> (<code>card-settings</code>) — new unverified setting (off by default) showing Agent status, session name, and project in the terminal tab title</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>showHeadlessSessions</code> (<code>card-settings</code>) — new unverified setting (on by default) controlling whether headless CLI runs appear in <code>/resume</code> and Agent View before you resume them</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted <code>agy plugin validate</code> now checking a plugin's <code>auth.json</code> and custom theme plugins under <code>themes/*.json</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy plugin &lt;cmd&gt;</code> (<code>card-cli</code>) — noted <code>validate</code> now checking a plugin's <code>auth.json</code> and custom theme plugins under <code>themes/*.json</code></span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/hooks</code> (<code>card-slash-tools</code>) — fixed <code>ask_question</code> prompts hanging when a permission check runs first on the same step, such as from a <code>PreToolUse</code> hook</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-3">Antigravity CLI v1.6.3 <span class="version-date">2026-12-23</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/diff</code> (<code>card-slash-tools</code>) — noted this added to <code>--remote-agent</code> sessions, showing All Changes for remote Git repositories and Per Turn diffs without waking a stopped environment</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>--dangerously-skip-permissions</code> (<code>card-cli</code>) — fixed a startup race where this flag could override already-loaded admin controls, or a later admin policy refresh could clear <code>--sandbox</code></span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — fixed agent replies sometimes disappearing from the transcript when a tool call followed a thinking step and reply</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-2">Antigravity CLI v1.6.2 <span class="version-date">2026-12-22</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/rewind</code> / <code>/undo</code> (<code>card-slash-core</code>) — noted this and <code>Esc Esc</code> rewind added to <code>--remote-agent</code> sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/plugin</code> (<code>card-slash-tools</code>) — noted a review step added showing a plugin's hooks and the commands they run before install, plus a needs-review badge</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>toolPermission</code> (<code>card-settings</code>) — changed permission rules so a saved allow rule no longer overrides an ask rule for the same target: ask now always wins unless approved for the current conversation</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agentMode</code> (<code>card-settings</code>) — changed the default option shown in <code>/config</code> to <code>request review</code>, since <code>auto</code> is the actual default mode; saved behavior is unchanged</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy</code> (<code>card-cli</code>) — noted agent speed improved by running up to 16 consecutive parallel-safe tool calls from the same turn at once</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed changing any setting silently removing some valid allow and deny permission rules from <code>settings.json</code>, such as rules for multi-line commands</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-1">Antigravity CLI v1.6.1 <span class="version-date">2026-12-18</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/upgrade</code> (<code>card-slash-core</code>) — new unverified command opening an upgrade link for your plan from inside the CLI, with a <code>PLAN</code> section in <code>/usage</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>hooks.json</code> (<code>card-hooks</code>) — noted support added for loading Agent Plugins 1.1.0 plugins' portable <code>hooks.json</code> files, running <code>SessionStart</code>/<code>UserPromptSubmit</code>/<code>PreToolUse</code>/<code>PostToolUse</code>/<code>Stop</code> hooks in local sessions</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>AGY_CLI_OSC94=on|off</code> (<code>card-env</code>) — noted this auto-detection turned on inside tmux by default, including SSH sessions started from a local tmux pane</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>AGY_CLI_OSC7501</code> (<code>card-env</code>) — noted status reports now sending the conversation title on every state instead of only in working reports</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>--sandbox</code> (<code>card-cli</code>) — fixed commands routed through the sandbox or plugin credential proxy failing TLS verification in Windows tools that use <code>schannel</code>, such as <code>curl.exe</code> and Git for Windows</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>toolPermission</code> (<code>card-settings</code>) — fixed command permission checks matching a prefix allow rule for additional inline environment variables that select programs, configs, or launchers</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-6-0">Antigravity CLI v1.6.0 <span class="version-date">2026-12-17</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agy agentview [--needs-you]</code> (<code>card-cli</code>) — new subcommand launching Agent View, a full-screen pane listing conversations beside the live transcript</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>Alt+[</code> / <code>Alt+]</code> (<code>card-keys</code>) — new shortcut opening Agent View and stepping between its list-only, split, and conversation-only layouts</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agentViewOnStart</code> (<code>card-settings</code>) — new setting that opens bare interactive sessions directly in Agent View, off by default</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>agy server &lt;cmd&gt;</code> (<code>card-cli</code>) — new subcommand running a shared local CLI server (<code>start</code>, <code>status</code>, <code>stop</code>, <code>restart</code>, <code>run</code>) that interactive sessions can attach to</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>/detach</code> (<code>card-slash-core</code>) — new command detaching from the terminal while the session's turns keep running in the background</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>--server</code> / <code>--no-server</code> (<code>card-cli</code>) — new flags forcing attachment to, or skipping, the shared local CLI server for a launch</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>sharedServer</code> (<code>card-settings</code>) — new setting (<code>off</code>/<code>attach</code>/<code>auto-start</code>) controlling whether local sessions join the shared local CLI server by default</span></li>
+                                <li><span class="tag tag-add">ADD</span><span class="entry"><code>--hub</code> / <code>--hub-port &lt;port&gt;</code> (<code>card-cli</code>) — new flags serving the embedded Web UI on a local port instead of the terminal UI</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/theme [scheme]</code> (<code>card-slash-core</code>) — noted <code>/theme import</code>, <code>/theme new</code>, and <code>/theme delete</code> added for user-defined custom color schemes</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agentMode</code> (<code>card-settings</code>) — noted subagents and hidden <code>run_workflow</code> workers now running non-interactively by default, omitting prompt tools such as <code>ask_question</code></span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/agents</code> (<code>card-slash-tools</code>) — noted the default maximum subagent nesting depth in local sessions lowered from 10 to 5</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/swarm &lt;task&gt;</code> (<code>card-slash-tools</code>) — fixed forked <code>/swarm</code> workers failing to start with executor-busy errors and leaving duplicate workers running</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-5-32">Antigravity CLI v1.5.32 <span class="version-date">2026-12-16</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/remote-control [on/off]</code> (<code>card-slash-tools</code>) — noted live WebRTC sessions now enforcing a 2-minute lost-contact grace window, keeping sessions open across brief signaling or configuration blips</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>Esc</code> (<code>card-keys</code>) — noted pressing this now exits <code>!</code> shell mode or closes focused active items before interrupting a running turn</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>toolPermission</code> (<code>card-settings</code>) — noted permission wildcard checks tightened to treat all <code>regex:</code> command allow grants as wildcards and catch more filesystem-root spellings</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/permissions</code> (<code>card-slash-core</code>) — fixed workspace rule files (<code>AGENTS.md</code>, <code>GEMINI.md</code>, <code>.agents/rules/*.md</code>) pulling in files outside the workspace via <code>@[label](path)</code> includes</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/mcp</code> (<code>card-slash-tools</code>) — fixed custom headers configured for a server (such as API keys) being forwarded to a different host when the server responded with a redirect</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="change-section">
+                            <h3 id="rel-1-5-31">Antigravity CLI v1.5.31 <span class="version-date">2026-12-15</span></h3>
+                            <ul class="change-list">
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — noted <code>/usage</code> support added here, returning live session context usage and refreshed account quota without a model call</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/model</code> (<code>card-slash-core</code>) — noted model selection now honoring each model family's server-configured default reasoning effort instead of always falling back to medium</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>toolPermission</code> (<code>card-settings</code>) — noted safety checks tightened to reject overly broad persistent wildcard command and file allow grants on exact-match prompts</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>/swarm &lt;task&gt;</code> (<code>card-slash-tools</code>) — noted worker model switching improved to target all managed workers at once or a numbered worker group prefix</span></li>
+                                <li><span class="tag tag-change">CHG</span><span class="entry"><code>-p</code> / <code>--print</code> / <code>--prompt</code> (<code>card-cli</code>) — noted headless text reports hardened by stripping ANSI escapes and control characters, and enforcing valid <code>https://</code> upgrade links</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/mcp</code> (<code>card-slash-tools</code>) — fixed active MCP server connections and cached server states persisting across <code>/logout</code>, account switches, and plan or license changes</span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>/add-dir &lt;path&gt;</code> (<code>card-slash-tools</code>) — fixed path resolution expanding arbitrary <code>~</code>-prefixed relative names into the home directory instead of only <code>~</code> and <code>~/</code></span></li>
+                                <li><span class="tag tag-fix">FIX</span><span class="entry"><code>agy acp [flags]</code> (<code>card-cli</code>) — fixed this leaving active turns hung and pending prompts orphaned across authentication rebinds or server shutdown</span></li>
+                            </ul>
+                        </div>
 
                         <div class="change-section">
                             <h3 id="rel-1-5-30">Antigravity CLI v1.5.30 <span class="version-date">2026-12-12</span></h3>
